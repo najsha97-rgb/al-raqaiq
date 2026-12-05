@@ -8,13 +8,13 @@ window.ALRAQAIQ_DATA = {
     "layers": {
       "layer1": "Versi Penuh Terjemahan Lengkap (100 Subtajuk Kanonikal + 1 Epigraf Pembuka)",
       "layer2": "Ringkasan Bab & Intisari Ilmiah",
-      "layer3": "Mutiara Kata Hikmah & Fiqh Haraki (117 Mutiara)"
+      "layer3": "Mutiara Kata Hikmah & Fiqh Haraki (118 Mutiara)"
     },
     "total_chapters": 14,
     "total_subtopics": 101,
     "total_paragraphs": 919,
     "total_footnotes": 181,
-    "total_quotes": 117,
+    "total_quotes": 118,
     "last_updated": "2026-10-31"
   },
   "chapters": [
@@ -5578,6 +5578,24 @@ window.ALRAQAIQ_DATA = {
       "chapterTitle": "KISAH-KISAH \"HIBURAN\" PARA DA'I",
       "subtopicIndex": 0,
       "subtopicTitle": "Pengenalan & Permulaan Bab"
+    },
+    {
+      "id": 118,
+      "number": 118,
+      "speaker": "Nasyid Kebangkitan Para Da'i (Bab 12 al-Raqā'iq)",
+      "tokoh": "Nasyid Kebangkitan Para Da'i (Bab 12 al-Raqā'iq)",
+      "category": "syair",
+      "arabic": "فِي ضَمِيرِي دَائِمًا صَوْتُ النَّبِي ... آمِرًا : جَاهِدْ ، وَكَابِدْ ، وَاتْعَبِ\nصَائِحًا : غَالِبْ ، وَطَالِبْ ، وَادْأَبِ ... صَارِخًا : كُنْ أَبَدًا حُرًّا أَبِي",
+      "translation": "“Di dalam sanubariku sentiasa bergema suara Nabi ... memerintahkan: berjuanglah, hadapilah kepayahan, dan berpenat-lelah! Melaungkan: tundukkanlah musuh, tuntutlah hak, dan berterusanlah! Menyerukan: jadilah selamanya insan yang bebas lagi bermaruah teguh!”",
+      "dimensi": "Semboyan peneguh langkah penutup kitab al-Raqā'iq: membebaskan jiwa da'i daripada kelalaian dan kerehatan duniawi agar teguh bermaruah, istiqamah menempuh mujahadah, dan bersiap siaga menggalas amanah dakwah.",
+      "dimensi_haraki": "Semboyan peneguh langkah penutup kitab al-Raqā'iq: membebaskan jiwa da'i daripada kelalaian dan kerehatan duniawi agar teguh bermaruah, istiqamah menempuh mujahadah, dan bersiap siaga menggalas amanah dakwah.",
+      "quote": "«فِي ضَمِيرِي دَائِمًا صَوْتُ النَّبِي ... آمِرًا : جَاهِدْ ، وَكَابِدْ ، وَاتْعَبِ\nصَائِحًا : غَالِبْ ، وَطَالِبْ ، وَادْأَبِ ... صَارِخًا : كُنْ أَبَدًا حُرًّا أَبِي»\n\n“Di dalam sanubariku sentiasa bergema suara Nabi ... memerintahkan: berjuanglah, hadapilah kepayahan, dan berpenat-lelah! Melaungkan: tundukkanlah musuh, tuntutlah hak, dan berterusanlah! Menyerukan: jadilah selamanya insan yang bebas lagi bermaruah teguh!”\n\n⚔️ Fiqh Tarbawi Haraki: Semboyan peneguh langkah penutup kitab al-Raqā'iq: membebaskan jiwa da'i daripada kelalaian dan kerehatan duniawi agar teguh bermaruah, istiqamah menempuh mujahadah, dan bersiap siaga menggalas amanah dakwah.",
+      "chapterIndex": 13,
+      "chapter_id": 13,
+      "chapterNumber": "BAB 12",
+      "chapterTitle": "KISAH-KISAH \"HIBURAN\" PARA DA'I",
+      "subtopicIndex": 0,
+      "subtopicTitle": "Kemuliaan dalam Kehidupan..."
     }
   ],
   "summary": {

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alraqaiq-v80-edisi-sempurna-tetralogi';
+const CACHE_NAME = 'alraqaiq-v81-mutiara-118-tts-fasal73';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

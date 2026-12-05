@@ -1,5 +1,5 @@
 # MUTIARA KATA-KATA HIKMAH KITAB AL-RAQĀ'IQ (الرقائق)
-## Pelembut-pelembut Hati: Himpunan Emas 117 Mutiara Kata Tokoh, Kalam Salaf & Puisi Dakwah
+## Pelembut-pelembut Hati: Himpunan Emas 118 Mutiara Kata Tokoh, Kalam Salaf & Puisi Dakwah
 **Karya Asal:** Al-Fadhil Syeikh Muhammad Ahmad al-Rasyid *rahimahullah*  
 **Penyelarasan & Himpunan Emas:** Projek Terjemahan Akademik Lengkap *Al-Raqā'iq* (Mukadimah hingga Bab 12)
 
@@ -1483,5 +1483,20 @@ Pengurusan minda tanpa henti: waktu rehat fizikal dimanfaatkan untuk mencanai st
 
 **⚔️ Dimensi Fiqh Tarbawi Haraki & Pengajaran:**
 Potret rijal dakwah moden: lambang kesempurnaan seorang kader rabbani yang menggabungkan qiamullail, infaq harta, mujahadah fikiran, dan tajarrud mutlak semata-mata mencari keredhaan Allah Taala.
+
+---
+
+---
+
+### 💎 Mutiara 118: Nasyid Kebangkitan Para Da'i (Bab 12 al-Raqā'iq)
+
+> **«فِي ضَمِيرِي دَائِمًا صَوْتُ النَّبِي ... آمِرًا : جَاهِدْ ، وَكَابِدْ ، وَاتْعَبِ
+> صَائِحًا : غَالِبْ ، وَطَالِبْ ، وَادْأَبِ ... صَارِخًا : كُنْ أَبَدًا حُرًّا أَبِي»**
+
+**Terjemahan:**
+*“Di dalam sanubariku sentiasa bergema suara Nabi ... memerintahkan: berjuanglah, hadapilah kepayahan, dan berpenat-lelah! Melaungkan: tundukkanlah musuh, tuntutlah hak, dan berterusanlah! Menyerukan: jadilah selamanya insan yang bebas lagi bermaruah teguh!”*
+
+**⚔️ Dimensi Fiqh Tarbawi Haraki & Pengajaran:**
+Semboyan peneguh langkah penutup kitab al-Raqā'iq: membebaskan jiwa da'i daripada kelalaian dan kerehatan duniawi agar teguh bermaruah, istiqamah menempuh mujahadah, dan bersiap siaga menggalas amanah dakwah.
 
 ---
