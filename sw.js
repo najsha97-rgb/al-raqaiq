@@ -1,8 +1,10 @@
-const CACHE_NAME = 'alraqaiq-v81-mutiara-118-tts-fasal73';
+const CACHE_NAME = 'alraqaiq-v82-backdrop-light-dark';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './manifest.json',
+  './images/hero-bg.jpg',
+  './images/hero-bg-dark.jpg',
   './css/style.css',
   './js/app.js',
   './data/alraqaiq_data.js',
