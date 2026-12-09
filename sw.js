@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alraqaiq-v88-clean';
+const CACHE_NAME = 'alraqaiq-v89-lightcontrast';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
