@@ -1,13 +1,14 @@
-const CACHE_NAME = 'alraqaiq-v90-richcontrast';
+const CACHE_NAME = 'alraqaiq-v91-quiz5jenis';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './manifest.json',
   './images/hero-bg.jpg',
   './images/hero-bg-dark.jpg',
-  './css/style.css',
-  './js/app.js',
-  './data/alraqaiq_data.js',
+  './css/style.css?v=20261209_v91_quiz5jenis',
+  './js/app.js?v=20261209_v91_quiz5jenis',
+  './data/alraqaiq_data.js?v=20261209_v91_quiz5jenis',
+  './data/alraqaiq_quiz.js?v=20261209_v91_quiz5jenis',
   './data/alraqaiq_quotes.js',
   './images/epigraf_penjara_harapan.svg',
   './images/epigraf_penjara_harapan.png',
