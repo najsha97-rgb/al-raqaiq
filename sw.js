@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alraqaiq-v84-credit-persistent';
+const CACHE_NAME = 'alraqaiq-v86-baqarah';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -13,7 +13,8 @@ const ASSETS_TO_CACHE = [
   './images/epigraf_penjara_harapan.png',
   './icons/favicon.png',
   './icons/icon-192.png',
-  './icons/icon-512.png'
+  './icons/icon-512.png',
+  './js/baqarah-player.js?v=1',
 ];
 
 self.addEventListener('install', (event) => {
@@ -35,6 +36,7 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
+  if (event.request.headers.has('range') || /\.mp3(\?|$)/i.test(event.request.url)) return;
   event.respondWith(
     caches.match(event.request).then((cachedResponse) => {
       return cachedResponse || fetch(event.request);
