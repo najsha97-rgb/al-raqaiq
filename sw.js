@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alraqaiq-v91-quiz5jenis';
+const CACHE_NAME = 'alraqaiq-v91-quiz5jenis-v2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
