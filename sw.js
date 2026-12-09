@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alraqaiq-v86-baqarah';
+const CACHE_NAME = 'alraqaiq-v87-bilingual';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
