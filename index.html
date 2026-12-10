@@ -4,29 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta name="theme-color" content="#052e16">
-  <meta name="description" content="Aplikasi PWA Al-Raqaiq (الرَّقَـائِق) - Tazkiah Jiwa, Pelembut Hati & Bekalan Rohani Para Da'i Harakah Islamiyah karya As-Syeikh Muhammad Ahmad ar-Rasyid rahimahullah.">
+  <meta name="description" content="Aplikasi PWA Al-Raqā’iq (الرَّقَـائِق) - Tazkiyah Jiwa, Pelembut Hati & Bekalan Rohani Para Da'i Harakah Islamiyah karya As-Syeikh Muhammad Ahmad ar-Rasyid rahimahullah.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <title>Al-Raqaiq | Pelembut-pelembut Hati Para Da'i</title>
+  <title>Al-Raqā’iq | Pelembut-pelembut Hati Para Da‘i</title>
 
   <!-- Open Graph / Facebook / WhatsApp / Telegram Preview -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://najsha97-rgb.github.io/al-raqaiq/">
-  <meta property="og:title" content="Al-Raqaiq | Pelembut-pelembut Hati Para Da'i">
-  <meta property="og:description" content="Aplikasi PWA Al-Raqaiq (الرَّقَـائِق) - Tazkiah Jiwa, Pelembut Hati & Bekalan Rohani Para Da'i Harakah Islamiyah karya As-Syeikh Muhammad Ahmad ar-Rasyid rahimahullah.">
+  <meta property="og:title" content="Al-Raqā’iq | Pelembut-pelembut Hati Para Da‘i">
+  <meta property="og:description" content="Aplikasi PWA Al-Raqā’iq (الرَّقَـائِق) - Tazkiyah Jiwa, Pelembut Hati & Bekalan Rohani Para Da‘i Harakah Islāmiyyah karya al-Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh.">
   <meta property="og:image" content="https://najsha97-rgb.github.io/al-raqaiq/alraqaiq_islamic_icon.jpg">
 
   <!-- Twitter / X Card Preview -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://najsha97-rgb.github.io/al-raqaiq/">
-  <meta name="twitter:title" content="Al-Raqaiq | Pelembut-pelembut Hati Para Da'i">
-  <meta name="twitter:description" content="Aplikasi PWA Al-Raqaiq (الرَّقَـائِق) - Tazkiah Jiwa, Pelembut Hati & Bekalan Rohani Para Da'i Harakah Islamiyah karya As-Syeikh Muhammad Ahmad ar-Rasyid rahimahullah.">
+  <meta name="twitter:title" content="Al-Raqā’iq | Pelembut-pelembut Hati Para Da‘i">
+  <meta name="twitter:description" content="Aplikasi PWA Al-Raqā’iq (الرَّقَـائِق) - Tazkiyah Jiwa, Pelembut Hati & Bekalan Rohani Para Da‘i Harakah Islāmiyyah karya al-Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh.">
   <meta name="twitter:image" content="https://najsha97-rgb.github.io/al-raqaiq/alraqaiq_islamic_icon.jpg">
   
   <link rel="icon" type="image/jpeg" href="./alraqaiq_islamic_icon.jpg">
   <link rel="apple-touch-icon" href="./alraqaiq_islamic_icon.jpg">
   <link rel="manifest" href="./manifest.json">
-  <link rel="stylesheet" href="./css/style.css?v=20261209_v91_quiz5jenis">
+  <link rel="stylesheet" href="./css/style.css?v=20261210_v92_translit">
 
   <!-- Google Fonts: Premium Manuscript Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -262,7 +262,7 @@ window.togglePeradabanModal = function(show) {
       <img src="./alraqaiq_islamic_icon.jpg" alt="Logo Al-Raqaiq" class="brand-logo">
       <div class="brand-text">
         <h1>AL-RAQĀ'IQ <span class="ar-badge">الرَّقَـائِق</span></h1>
-        <div class="brand-subtitle">Pelembut-pelembut Hati Para Da'i</div>
+        <div class="brand-subtitle">Pelembut-pelembut Hati Para Da‘i</div>
       </div>
     </div>
 
@@ -283,6 +283,9 @@ window.togglePeradabanModal = function(show) {
         </button>
         <button class="layer-btn" id="btnHeaderPeradaban" role="tab" aria-selected="false" title="Wawasan Ummah Fadhilah &amp; PBI" onclick="openPeradabanModal()">
           🌍 <span>Ummah &amp; PBI</span>
+        </button>
+        <button class="layer-btn" id="openTranslitBtn" role="button" aria-label="Buka Kaedah Transliterasi Arab–Rumi" title="Panduan Kaedah Transliterasi Arab–Rumi Aplikasi" onclick="openTranslitModal()">
+          <svg style="width:15px;height:15px;vertical-align:-2px;margin-right:4px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>Transliterasi</span>
         </button>
       </div>
 
@@ -310,7 +313,7 @@ window.togglePeradabanModal = function(show) {
         <div class="hikmah-promo-icon">💎</div>
         <div class="hikmah-promo-info">
           <span class="hikmah-promo-title">Mutiara Kata Hikmah</span>
-          <span class="hikmah-promo-sub">(Hadis Nabi SAW + Tokoh & Da'i)</span>
+          <span class="hikmah-promo-sub">(Hadis Nabi SAW + Tokoh & Da‘i)</span>
         </div>
         <span class="hikmah-promo-badge">Rawak</span>
       </div>
@@ -351,9 +354,9 @@ window.togglePeradabanModal = function(show) {
       <div class="hero-card" id="heroCard">
         <span class="hero-badge">— SIRI IHYA' FIQH AL-DA'WAH (Tazkiyah & Tarbiah Harakiah) —</span>
         <h2 class="hero-title">AL-RAQĀ'IQ <span class="hero-ar-title">(الرَّقَـائِق)</span></h2>
-        <div style="font-size: 1.15rem; font-weight: 700; color: var(--gold-light); margin: -4px 0 10px 0; letter-spacing: 0.5px;">Pelembut-pelembut Hati Para Da'i</div>
+        <div style="font-size: 1.15rem; font-weight: 700; color: var(--gold-light); margin: -4px 0 10px 0; letter-spacing: 0.5px;">Pelembut-pelembut Hati Para Da‘i</div>
         <p class="hero-desc">
-          Karya agung As-Syeikh Muhammad Ahmad ar-Rasyid (رحمه الله) yang menyuburkan kelembutan jiwa dengan zikir, tilawah, tahajud, dan ukhuwah fillah serta mengingati kematian dan Hari Akhirat sebagai bekalan rohani peneguh langkah para pejuang di medan amal Islami.
+          Karya agung Al-Syeikh Muḥammad Aḥmad al-Rāsyid (رحمه الله) yang menyuburkan kelembutan jiwa dengan zikir, tilawah, tahajud, dan ukhuwah fillah serta mengingati kematian dan Hari Akhirat sebagai bekalan rohani peneguh langkah para pejuang di medan amal Islami.
         </p>
         <div class="hero-stats">
           <div class="stat-item">
@@ -506,6 +509,21 @@ window.togglePeradabanModal = function(show) {
     </div>
   </div>
 
+  <!-- Modal Kaedah Transliterasi -->
+  <div class="search-results-overlay" id="translitModal" style="display:none;align-items:center;justify-content:center;" role="dialog" aria-modal="true" aria-labelledby="translitModalTitle">
+    <div class="translit-modal-card">
+      <div class="translit-modal-head">
+        <div class="translit-modal-title" id="translitModalTitle">Kaedah Transliterasi Arab–Rumi Aplikasi</div>
+        <button type="button" class="fq-btn" id="closeTranslitModal" onclick="closeTranslitModal()" aria-label="Tutup Kaedah Transliterasi">✕</button>
+      </div>
+      <div class="translit-modal-body" id="translitModalBody"></div>
+      <div class="translit-modal-foot">
+        <span class="translit-foot-note">Piawaian Akademik · JAKIM / DBP — <em>Al-Raqā’iq</em></span>
+        <button type="button" class="fq-btn primary" id="footerCloseTranslitModal" onclick="closeTranslitModal()">✕ Tutup</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div class="toast-notice" id="toastNotice">
     <span id="toastIcon">ℹ️</span>
@@ -513,11 +531,11 @@ window.togglePeradabanModal = function(show) {
   </div>
 
   <!-- Data Scripts (Offline Direct Access) -->
-  <script src="./data/alraqaiq_quotes.js?v=20261205_v81_mutiara_118_tts_fasal73"></script>
-  <script src="./data/alraqaiq_data.js?v=20261209_v91_quiz5jenis"></script>
-  <script src="./data/alraqaiq_quiz.js?v=20261209_v91_quiz5jenis"></script>
+  <script src="./data/alraqaiq_quotes.js?v=20261210_v92_translit"></script>
+  <script src="./data/alraqaiq_data.js?v=20261210_v92_translit"></script>
+  <script src="./data/alraqaiq_quiz.js?v=20261210_v92_translit"></script>
   <!-- Application Core Script -->
-  <script src="./js/app.js?v=20261209_v91_quiz5jenis"></script>
+  <script src="./js/app.js?v=20261210_v92_translit"></script>
 
   <!-- ================= SEKILAS TONGGAK AMALAN TARBIAH MODAL ================= -->
   <div class="tarbiah-modal-overlay" id="modalTarbiahSpotlight" style="display: none;">
@@ -527,7 +545,7 @@ window.togglePeradabanModal = function(show) {
         <button class="icon-btn tarbiah-modal-close" id="btnCloseTarbiahModal" aria-label="Tutup">✕</button>
       </div>
       <h3 class="tarbiah-modal-title">Sekilas Tonggak Amalan Tarbiah</h3>
-      <p class="tarbiah-modal-subtitle">Tiga Tonggak Pembinaan Jiwa Salafussoleh Prasyarat Kelembutan Hati dalam Kitab Al-Raqā'iq</p>
+      <p class="tarbiah-modal-subtitle">Tiga Tonggak Pembinaan Jiwa Salafussoleh Prasyarat Kelembutan Hati dalam Kitab Al-Raqā’iq</p>
 
       <div class="tarbiah-modal-body">
         <!-- Tonggak 1: Tilawah al-Quran -->
@@ -542,7 +560,7 @@ window.togglePeradabanModal = function(show) {
           <div class="tarbiah-quote-box" dir="rtl">
             <span class="arabic-text-amiri-gold">لَمْ يَبْقَ مِنْ رَوْحِ الدُّنْيَا إِلاَّ ثَلاَثَةٌ: لِقَاءُ الإِخْوَانِ، وَالتَّهَجُّدُ بِالقُرْآنِ، وَبَيْتٌ خَالٍ يُذْكَرُ اللهُ فِيهِ</span>
           </div>
-          <p class="tarbiah-quote-trans"><em>“Tidak berbaki lagi daripada ketenangan jiwa di dunia ini melainkan tiga perkara: bertemu saudara seakidah, bertahajud dengan al-Quran, dan berada di rumah yang sunyi di mana Allah diingati.”</em> <small style="color: var(--gold-light);">(Malik bin Dinar rahimahullah, Bab 5)</small></p>
+          <p class="tarbiah-quote-trans"><em>“Tidak berbaki lagi daripada ketenangan jiwa di dunia ini melainkan tiga perkara: bertemu saudara seakidah, bertahajud dengan al-Quran, dan berada di rumah yang sunyi di mana Allah diingati.”</em> <small style="color: var(--gold-light);">(Malik bin Dinar raḥimahullāh, Bab 5)</small></p>
           <ul class="tarbiah-checklist">
             <li><strong>Wirid Harian:</strong> Melazimi pembacaan al-Quran sekurang-kurangnya 1 juzuk sehari.</li>
             <li><strong>Tadabbur Malam:</strong> Menghidupkan ayat-ayat pelembut hati dalam solat tahajud dan qiamullail.</li>
@@ -580,7 +598,7 @@ window.togglePeradabanModal = function(show) {
           <div class="tarbiah-quote-box" dir="rtl">
             <span class="arabic-text-amiri-gold">مَا نَعْلَمُ عَمَلاً أَشَدَّ مِنْ مُكَابَدَةِ هَذَا اللَّيْلِ، وَنَفَقَةِ هَذَا المَالِ</span>
           </div>
-          <p class="tarbiah-quote-trans"><em>“Kami tidak mengetahui suatu amal pun yang lebih sukar dan berat ke atas jiwa melainkan bersungguh-sungguh mengharungi malam (qiamullail) dan menafkahkan harta ini.”</em> <small style="color: var(--gold-light);">(Imam Hasan al-Basri rahimahullah, Bab 2)</small></p>
+          <p class="tarbiah-quote-trans"><em>“Kami tidak mengetahui suatu amal pun yang lebih sukar dan berat ke atas jiwa melainkan bersungguh-sungguh mengharungi malam (qiamullail) dan menafkahkan harta ini.”</em> <small style="color: var(--gold-light);">(Imam Hasan al-Basri raḥimahullāh, Bab 2)</small></p>
           <ul class="tarbiah-checklist">
             <li><strong>Infaq Istiqamah:</strong> Memperuntukkan sumbangan tetap bulanan untuk kebajikan dan aktiviti dakwah.</li>
             <li><strong>Sifat Al-I'tsar:</strong> Mendahulukan keperluan saudara seiman yang memerlukan melebihi diri sendiri.</li>
@@ -602,7 +620,7 @@ window.togglePeradabanModal = function(show) {
         <button class="icon-btn tarbiah-modal-close" id="btnClosePeradabanModal" onclick="closePeradabanModal()" aria-label="Tutup">✕</button>
       </div>
       <h3 class="tarbiah-modal-title peradaban-modal-title">Ummah Fadhilah &amp; Peradaban Baru Islam</h3>
-      <p class="tarbiah-modal-subtitle peradaban-modal-subtitle">Sumbangan Kitab Al-Raqā'iq (As-Syeikh Muhammad Ahmad al-Rasyid) Sebagai Enjin Ruhiyah &amp; Moral Membina Kuasa Watan</p>
+      <p class="tarbiah-modal-subtitle peradaban-modal-subtitle">Sumbangan Kitab Al-Raqā’iq (Al-Syeikh Muḥammad Aḥmad al-Rāsyid) Sebagai Enjin Ruhiyah &amp; Moral Membina Kuasa Watan</p>
 
       <!-- Pautan Fail Dokumen Sedia Digunakan (Word & PDF) -->
       <!-- Pautan Fail Dokumen PDF Sedia Digunakan (Satu Baris Sahaja) -->
@@ -620,7 +638,7 @@ window.togglePeradabanModal = function(show) {
             <span class="doc-icon">📕</span>
             <div class="doc-info">
               <span class="doc-main-text">Dokumen Khas PDF (.pdf)</span>
-              <span class="doc-sub-text">Sumbangan Al-Raqā'iq (4.3 MB)</span>
+              <span class="doc-sub-text">Sumbangan Al-Raqā’iq (4.3 MB)</span>
             </div>
           </a>
         </div>
@@ -632,21 +650,21 @@ window.togglePeradabanModal = function(show) {
           <div class="peradaban-card-header">
             <span class="peradaban-card-icon">🧭</span>
             <div>
-              <h4 style="margin:0; font-size:1.05rem; color:var(--gold-light);">Kedudukan Al-Raqā'iq dalam Kitaran 100 Tahun Kedua</h4>
+              <h4 style="margin:0; font-size:1.05rem; color:var(--gold-light);">Kedudukan Al-Raqā’iq dalam Kitaran 100 Tahun Kedua</h4>
               <span style="font-size:0.75rem; color:#93c5fd;">Jantung Rohani, Enjin Batin &amp; Benteng Moral</span>
             </div>
           </div>
           <p class="peradaban-desc-text">
-            Kitab <strong>Al-Raqā'iq</strong> (Pelembut-pelembut Hati) adalah <strong>enjin batin dan benteng moral</strong> kepada seluruh pembinaan Kuasa Nasional. Jika <em>Al-Masār</em> adalah seni bina perancangan fizikal negara, maka <em>Al-Raqā'iq</em> adalah roh dan perisian rohaniahnya.
+            Kitab <strong>Al-Raqā’iq</strong> (Pelembut-pelembut Hati) adalah <strong>enjin batin dan benteng moral</strong> kepada seluruh pembinaan Kuasa Nasional. Jika <em>Al-Masār</em> adalah seni bina perancangan fizikal negara, maka <em>Al-Raqā’iq</em> adalah roh dan perisian rohaniahnya.
           </p>
           <p class="peradaban-desc-text" style="color:#cbd5e1; margin-top:0.5rem;">
-            Ia merawat barah terbesar yang melumpuhkan gerakan Islam pada akhir 100 Tahun Pertama (1924–2024): <strong>kekeringan rohani dan mabuk kuasa (<em>ghuluw siasah</em>)</strong>. Al-Raqā'iq memastikan kedaulatan yang dibangunkan tidak menjadi rejim sekular baharu, sebaliknya menegakkan ubudiah mutlak kepada Allah SWT.
+            Ia merawat barah terbesar yang melumpuhkan gerakan Islam pada akhir 100 Tahun Pertama (1924–2024): <strong>kekeringan rohani dan mabuk kuasa (<em>ghuluw siasah</em>)</strong>. Al-Raqā’iq memastikan kedaulatan yang dibangunkan tidak menjadi rejim sekular baharu, sebaliknya menegakkan ubudiah mutlak kepada Allah SWT.
           </p>
         </div>
 
         <!-- 2. Enam Pilar Al-Raqaiq -->
         <h4 style="color:var(--gold-light); margin:0.5rem 0 0.25rem 0; font-size:1rem; display:flex; align-items:center; gap:6px;">
-          <span>📌</span> <span>Enam Teras Sumbangan Al-Raqā'iq dalam Kuasa Nasional</span>
+          <span>📌</span> <span>Enam Teras Sumbangan Al-Raqā’iq dalam Kuasa Nasional</span>
         </h4>
 
         <!-- Pilar 1 -->
@@ -673,7 +691,7 @@ window.togglePeradabanModal = function(show) {
             </div>
           </div>
           <p class="peradaban-desc-text">
-            Kemenangan dakwah di siang hari ditentukan oleh rintihan air mata para pejuang di keheningan malam. Da'i yang gagal menakluk selimut tidurnya tidak akan mampu memimpin pembebasan watan mahupun menerajui peradaban agung.
+            Kemenangan dakwah di siang hari ditentukan oleh rintihan air mata para pejuang di keheningan malam. Da‘i yang gagal menakluk selimut tidurnya tidak akan mampu memimpin pembebasan watan mahupun menerajui peradaban agung.
           </p>
         </div>
 
@@ -701,7 +719,7 @@ window.togglePeradabanModal = function(show) {
             </div>
           </div>
           <p class="peradaban-desc-text">
-            Membebaskan da'i daripada 'belenggu bumi' (<em>quyūd al-arḍ</em>) seperti ketakutan kehilangan pendapatan, cinta kemewahan, dan kedudukan. Pemimpin yang terbelenggu dengan keselesaan dunia tidak akan memiliki keberanian untuk mempertahankan kedaulatan negara.
+            Membebaskan da‘i daripada 'belenggu bumi' (<em>quyūd al-arḍ</em>) seperti ketakutan kehilangan pendapatan, cinta kemewahan, dan kedudukan. Pemimpin yang terbelenggu dengan keselesaan dunia tidak akan memiliki keberanian untuk mempertahankan kedaulatan negara.
           </p>
         </div>
 
@@ -768,11 +786,11 @@ window.togglePeradabanModal = function(show) {
 
         <!-- 4. Harmonisasi Tetralogi Syeikh Muhammad Ahmad al-Rasyid -->
         <div class="tetralogi-summary-box">
-          <h4 style="margin:0 0 0.5rem 0; color:var(--gold-light); font-size:0.95rem;">📚 Harmonisasi 4 Karya Tetralogi Syeikh Muhammad Ahmad al-Rasyid:</h4>
+          <h4 style="margin:0 0 0.5rem 0; color:var(--gold-light); font-size:0.95rem;">📚 Harmonisasi 4 Karya Tetralogi Syeikh Muḥammad Aḥmad al-Rāsyid:</h4>
           <ul class="tetralogi-list">
-            <li><strong>Al-Muntalaq:</strong> Menetapkan titik mula kesedaran, memurnikan tauhid, dan membentuk minda dakwah komprehensif.</li>
+            <li><strong>Al-Munṭalaq:</strong> Menetapkan titik mula kesedaran, memurnikan tauhid, dan membentuk minda dakwah komprehensif.</li>
             <li><strong>Al-‘Awā’iq:</strong> Mengesan ranjau nafsu, halangan keperibadian, dan penyakit fitnah di jalan dakwah.</li>
-            <li><strong>Al-Raqā'iq:</strong> Menyiram roh pejuang dengan tazkiyah, ukhuwah, dan tawaduk demi mengelakkan ghuluw siasah.</li>
+            <li><strong>Al-Raqā’iq:</strong> Menyiram roh pejuang dengan tazkiyah, ukhuwah, dan tawaduk demi mengelakkan ghuluw siasah.</li>
             <li><strong>Al-Masār:</strong> Merangka seni bina perancangan, polisi pentadbiran, dan strategi peradaban watan.</li>
           </ul>
         </div>

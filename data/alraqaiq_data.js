@@ -1,8 +1,8 @@
 window.ALRAQAIQ_DATA = {
   "metadata": {
-    "title": "Al-Raqā'iq (الرقائق)",
-    "subtitle": "Pelembut-pelembut Hati Para Da'i",
-    "author": "As-Syeikh Muhammad Ahmad ar-Rasyid (رحمه الله)",
+    "title": "Al-Raqā’iq (الرقائق)",
+    "subtitle": "Pelembut-pelembut Hati Para Da‘i",
+    "author": "Al-Syeikh Muḥammad Aḥmad al-Rāsyid (رحمه الله)",
     "translator": "Edisi Bahasa Melayu Akademik Rasmi",
     "version": "2.0 (Edisi Lengkap 100 Subtajuk Kanonikal + 1 Epigraf Pembuka)",
     "layers": {
@@ -32,11 +32,11 @@ window.ALRAQAIQ_DATA = {
           "title": "Sebuah Lukisan Seni Lukisan Abstrak Islam",
           "paragraphs": [
             "<div class=\"epigraf-art-presentation-card\" style=\"text-align: center; margin: 20px auto 35px auto; max-width: 540px; background: var(--bg-card, #ffffff); border: 1px solid var(--border-subtle, #cbd5e1); border-radius: 16px; padding: 24px; box-shadow: var(--shadow-glow, 0 10px 30px rgba(0,0,0,0.1));\">\n  <div class=\"art-viewer-wrap\" style=\"position: relative; border-radius: 12px; overflow: hidden; background: #fafaf9; border: 2px solid #1c1917; padding: 10px; box-shadow: inset 0 2px 6px rgba(0,0,0,0.1);\">\n    <img id=\"epigrafMainArt\" src=\"images/epigraf_penjara_harapan.svg\" alt=\"Epigraf: Kepungan Angan-angan - Sebuah Lukisan Seni Lukisan Abstrak Islam\" style=\"max-width: 100%; height: auto; display: block; margin: 0 auto; border-radius: 4px;\" />\n  </div>\n  <div class=\"art-view-switch-bar\" style=\"display: flex; justify-content: center; gap: 10px; margin-top: 14px;\">\n    <button type=\"button\" class=\"art-toggle-btn active-art-btn\" onclick=\"document.getElementById('epigrafMainArt').src='images/epigraf_penjara_harapan.svg'; this.classList.add('active-art-btn'); this.nextElementSibling.classList.remove('active-art-btn');\" style=\"cursor: pointer; padding: 6px 14px; border-radius: 20px; border: 1px solid var(--emerald-primary); background: var(--emerald-primary); color: #fff; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;\">\n      <span>🎨</span> <span>Lukisan Vektor (Tajam HD)</span>\n    </button>\n    <button type=\"button\" class=\"art-toggle-btn\" onclick=\"document.getElementById('epigrafMainArt').src='images/epigraf_penjara_harapan.png'; this.classList.add('active-art-btn'); this.previousElementSibling.classList.remove('active-art-btn');\" style=\"cursor: pointer; padding: 6px 14px; border-radius: 20px; border: 1px solid var(--border-card, #94a3b8); background: var(--bg-input, #e2e8f0); color: var(--text-main, #0f172a); font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;\">\n      <span>📜</span> <span>Imbasan Asal Kitab Arab</span>\n    </button>\n  </div>\n  <div class=\"art-caption-box\" style=\"margin-top: 22px; padding-top: 18px; border-top: 1px dashed var(--border-subtle, #cbd5e1);\">\n    <div style=\"font-family: 'Amiri', serif; font-size: 2.6rem; font-weight: 700; color: var(--text-gold, #fde047); line-height: 1.35; text-shadow: 0 2px 12px rgba(253, 224, 71, 0.25);\">حِصَارُ الأَمَلِ</div>\n    <div style=\"font-family: 'Outfit', 'Times New Roman', serif; font-size: 1.6rem; font-weight: 800; color: var(--text-main, #f0f6fc); margin: 6px 0 6px 0; letter-spacing: 0.5px;\">Kepungan Angan-angan</div>\n    <div style=\"font-family: 'Amiri', serif; font-size: 1.7rem; font-weight: 400; color: var(--text-light, #cde0f7); margin-top: 6px; line-height: 1.35;\">لَوْحَةٌ مِنَ الفَنِّ التَّجْرِيدِيِّ الإِسْلَامِيِّ</div>\n    <div style=\"font-family: 'Outfit', 'Times New Roman', serif; font-size: 1.15rem; font-style: italic; color: var(--text-gold, #fde047); margin-top: 4px;\">Sebuah Lukisan Seni Lukisan Abstrak Islam</div>\n  </div>\n</div>\n</div>",
-            "Kitab *Al-Raqā'iq* didahului oleh sebuah epigraf berupa lakaran seni lukisan abstrak Islam yang masyhur bertajuk **\"Kepungan Angan-angan\"** (*Ḥiṣār al-Amal*). Lakaran ini diilhamkan daripada hadis sahih Rasulullah SAW yang diriwayatkan oleh Abdullah bin Mas'ud RA:",
+            "Kitab *Al-Raqā’iq* didahului oleh sebuah epigraf berupa lakaran seni lukisan abstrak Islam yang masyhur bertajuk **\"Kepungan Angan-angan\"** (*Ḥiṣār al-Amal*). Lakaran ini diilhamkan daripada hadis sahih Rasulullah SAW yang diriwayatkan oleh Abdullah bin Mas‘ūd RA:",
             "« خَطَّ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خَطًّا مُرَبَّعًا ، وَخَطَّ خَطًّا فِي الوَسَطِ خَارِجًا مِنْهُ ، وَخَطَّ خُطَطًا صِغَارًا إِلَى هَذَا الَّذِي فِي الوَسَطِ ، مِنْ جَانِبِهِ الَّذِي فِي الوَسَطِ ، وَقَالَ : هَذَا الإِنْسَانُ ، وَهَذَا أَجَلُهُ مُحِيطٌ بِهِ ـ أَوْ : قَدْ أَحَاطَ بِهِ ـ وَهَذَا الَّذِي هُوَ خَارِجٌ : أَمَلُهُ ، وَهَذِهِ الخُطَطُ الصِّغَارُ : الأَعْرَاضُ ، فَإِنْ أَخْطَأَهُ هَذَا نَهَشَهُ هَذَا ، وَإِنْ أَخْطَأَهُ هَذَا نَهَشَهُ هَذَا » <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"*Ṣaḥīḥ al-Bukhārī*, no. 6417 (*Kitāb al-Riqāq*, *Bāb fī al-Amal wa Ṭūlih*).\">[1]</span>",
-            "*Daripada Abdullah bin Mas'ud RA katanya: “Nabi SAW pernah melakarkan satu garisan segi empat, dan melakarkan satu garisan di tengah-tengahnya yang terkeluar melangkaui garisan segi empat itu. Baginda juga melakarkan beberapa garisan kecil yang menghala ke garisan tengah ini dari sisi garisan tengah itu, lalu baginda bersabda: ‘Ini adalah manusia, dan ini pula ajalnya yang mengepungnya — atau telah sedia mengepungnya — manakala garisan yang terkeluar panjang ini adalah angan-angannya. Garisan-garisan kecil ini pula ialah rintangan dan penyakit; sekiranya dia terlepas daripada rintangan yang ini, rintangan yang itu akan menerkamnya, dan sekiranya dia terlepas daripada rintangan yang itu, rintangan yang ini pula akan menerkamnya.’”*",
+            "*Daripada Abdullah bin Mas‘ūd RA katanya: “Nabi SAW pernah melakarkan satu garisan segi empat, dan melakarkan satu garisan di tengah-tengahnya yang terkeluar melangkaui garisan segi empat itu. Baginda juga melakarkan beberapa garisan kecil yang menghala ke garisan tengah ini dari sisi garisan tengah itu, lalu baginda bersabda: ‘Ini adalah manusia, dan ini pula ajalnya yang mengepungnya — atau telah sedia mengepungnya — manakala garisan yang terkeluar panjang ini adalah angan-angannya. Garisan-garisan kecil ini pula ialah rintangan dan penyakit; sekiranya dia terlepas daripada rintangan yang ini, rintangan yang itu akan menerkamnya, dan sekiranya dia terlepas daripada rintangan yang itu, rintangan yang ini pula akan menerkamnya.’”*",
             "**Mutiara Tadabbur Simbolik & Fiqh Haraki Lukisan:**\n1. **Lembaga Manusia di Tengah Segi Empat:** Melambangkan seorang insan beriman yang hidup di alam fana dalam serba keterbatasan.\n2. **Kandang Bingkai Segi Empat Kaku:** Melambangkan **Ajal Maut** yang mengepung manusia dari segenap sudut; tiada sesiapapun yang berdaya melangkah keluar melangkaui batas ketetapan Allah SWT.\n3. **Pancaran Garisan Menjulur ke Luar Bingkai:** Melambangkan **Angan-angan & Harapan Palsu (Al-Amal)** yang menjangkau jauh melintasi sempadan usia, seolah-olah dia akan terus hidup tanpa pengakhiran.\n4. **Anak Panah & Pusaran di Sekeliling Manusia:** Melambangkan **Rintangan & Sebab Kematian (Al-A'rādh)** yang sentiasa mengintai mangsanya: penyakit, wabak, keuzuran usia, dan bencana mengejut.",
-            "Melalui epigraf ini, Syeikh Muhammad Ahmad ar-Rasyid membuka gerbang kitab *Al-Raqā'iq* agar para da'i sentiasa menyedari bahawa tempoh kehidupan di dunia ini tersangat singkat dalam kepungan ajal, lalu membakar azam haraki untuk segera beramal dan memenangkan dakwah Islam sebelum tiba saat dipanggil Ilahi."
+            "Melalui epigraf ini, Syeikh Muḥammad Aḥmad al-Rāsyid membuka gerbang kitab *Al-Raqā’iq* agar para da‘i sentiasa menyedari bahawa tempoh kehidupan di dunia ini tersangat singkat dalam kepungan ajal, lalu membakar azam haraki untuk segera beramal dan memenangkan dakwah Islam sebelum tiba saat dipanggil Ilahi."
           ],
           "footnotes": [
             {
@@ -53,7 +53,7 @@ window.ALRAQAIQ_DATA = {
           "text": "*Ṣaḥīḥ al-Bukhārī*, no. 6417 (*Kitāb al-Riqāq*, *Bāb fī al-Amal wa Ṭūlih*)."
         }
       ],
-      "summary": "EPILOG / EPIGRAF: KEPUNGAN ANGAN-ANGAN\n### *(Ḥiṣār al-Amal - حِصَارُ الأَمَلِ)*\n\n* **Ringkasan Epilog / Epigraf:**\n  Kitab *Al-Raqā'iq* didahului oleh sebuah epigraf berupa lakaran seni lukisan abstrak Islam bertajuk **\"Kepungan Angan-angan\"** (*Ḥiṣār al-Amal*). Lakaran ini diilhamkan daripada hadis sahih Rasulullah SAW (riwayat Abdullah bin Mas'ud RA dalam Sahih al-Bukhari) mengenai manusia yang terkurung dalam kepungan ajal maut, sementara angan-angan kosongnya melangkaui sempadan usia.\n\n* **Intisari Subtajuk:**\n  * **• Sebuah Lukisan Seni Lukisan Abstrak Islam:**\n    * Mengupas empat elemen lukisan Nabawi: lembaga insan di tengah, kotak segi empat ajal maut yang mengepung, garisan angan-angan panjang menjulur keluar, dan anak-anak panah pelbagai rintangan penyakit/musibah yang sedia menerkam. Menjadi pencetus muhasabah ruhiyah dan pemangkin tajdid niat sebelum melangkah masuk ke dalam taman rohani *Al-Raqā'iq*.\n    * 🔑 **Kunci Amal:** Jadikan seni dan metafora dakwah sebagai cermin yang melembutkan hati nurani sebelum memikul beban amanah ummah.\n---"
+      "summary": "EPILOG / EPIGRAF: KEPUNGAN ANGAN-ANGAN\n### *(Ḥiṣār al-Amal - حِصَارُ الأَمَلِ)*\n\n* **Ringkasan Epilog / Epigraf:**\n  Kitab *Al-Raqā’iq* didahului oleh sebuah epigraf berupa lakaran seni lukisan abstrak Islam bertajuk **\"Kepungan Angan-angan\"** (*Ḥiṣār al-Amal*). Lakaran ini diilhamkan daripada hadis sahih Rasulullah SAW (riwayat Abdullah bin Mas‘ūd RA dalam Sahih al-Bukhārī) mengenai manusia yang terkurung dalam kepungan ajal maut, sementara angan-angan kosongnya melangkaui sempadan usia.\n\n* **Intisari Subtajuk:**\n  * **• Sebuah Lukisan Seni Lukisan Abstrak Islam:**\n    * Mengupas empat elemen lukisan Nabawi: lembaga insan di tengah, kotak segi empat ajal maut yang mengepung, garisan angan-angan panjang menjulur keluar, dan anak-anak panah pelbagai rintangan penyakit/musibah yang sedia menerkam. Menjadi pencetus muhasabah ruhiyah dan pemangkin tajdid niat sebelum melangkah masuk ke dalam taman rohani *Al-Raqā’iq*.\n    * 🔑 **Kunci Amal:** Jadikan seni dan metafora dakwah sebagai cermin yang melembutkan hati nurani sebelum memikul beban amanah ummah.\n---"
     },
     {
       "id": 2,
@@ -69,13 +69,13 @@ window.ALRAQAIQ_DATA = {
           "title": "Pengenalan: Jiwa Yang Beriman",
           "paragraphs": [
             "Memilih dan menghimpunkan unsur-unsur pemuda yang menyerlah dengan kecerdasan serta keberanian, kemudian mendidik mereka dengan tarbiah yang mendalam, syumul, dan kental: merupakan dua rukun asasi dalam perancangan gerakan Islam.",
-            "Sesungguhnya—sebagaimana yang diungkapkan oleh Abu al-Hasan al-Nadwi:",
+            "Sesungguhnya—sebagaimana yang diungkapkan oleh Abu al-Ḥasan al-Nadwī:",
             "> *“Mestilah melahirkan tokoh-tokoh yang memikul bebanan dakwah dan mengemudi bahteranya, mentarbiah generasi seterusnya, serta mengisi setiap kekosongan. Mana-mana gerakan, dakwah, mahupun institusi—sekukuh mana pun keadaannya atau sekaya mana pun ia dengan tokoh-tokoh—tetap terdedah kepada bahaya. Tokoh-tokohnya tidak mustahil akan lenyap seorang demi seorang, lalu pada suatu hari nanti ia akan mengalami kebankrapan kader.”* <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"Abu al-Hasan al-Nadwi, *Muzakkirat Sa&#39;ih fi al-&#39;Alam al-&#39;Arabi*, hlm. 79.\">[1]</span>"
           ],
           "footnotes": [
             {
               "id": 1,
-              "text": "Abu al-Hasan al-Nadwi, *Muzakkirat Sa'ih fi al-'Alam al-'Arabi*, hlm. 79."
+              "text": "Abu al-Ḥasan al-Nadwī, *Muzakkirat Sa'ih fi al-'Alam al-'Arabi*, hlm. 79."
             }
           ],
           "summary": "### *(Pengenalan: Jiwa Yang Beriman)*\n\n* Kewajipan melahirkan tokoh pemikul dakwah yang mengemudi bahtera perjuangan bagi mengelakkan bahaya kebankrapan kader (pesanan Syeikh Abu al-Hasan al-Nadwi).\n    * 🔑 **Kunci Amal:** Mulakan setiap gerak kerja dakwah dengan penyucian jiwa (*tazkiyatun nafs*) agar langkah tidak tersadung oleh penyakit hati."
@@ -85,7 +85,7 @@ window.ALRAQAIQ_DATA = {
           "title": "Firasat Meneliti Diri dan Neraca Tarbiah Harakiah",
           "paragraphs": [
             "Namun tarbiah ini bukanlah diceduk secara semberono. Ciri paling khusus bagi tarbiah ini ialah ia menyahut seruan keperluan mengikut tahap fasa dan merawat realiti semasa. Pada setiap adab yang dibimbing oleh Islam terkandung kebaikan. Namun kemampuan insan yang berniat ikhlas tetap terbatas. Oleh itu, wajib menetapkan keutamaan (*al-mufadhalah*) antara bahagian-bahagian kebaikan ini; memulakan dengan perkara yang lebih afdal serta perkara yang dapat menampung keperluan fasa tersebut setelah mengenal pasti lompang kekurangannya.",
-            "Hal itulah yang menuntut gerakan Islam masa kini—selepas fasa pengenalpastian tersebut—untuk meneliti dirinya sendiri dengan firasat yang berpengalaman dalam ruang tafakur yang mendalam; lalu menentukan kekurangannya dan menghitung aset kekuatannya. Semoga dengan itu, Allah SWT mengizinkan firasatnya terhadap masyarakat luar menepati sasaran, sekali gus memperkemas laluannya dalam kancah pertarungan yang sengit ini. Hal ini sama seperti yang diungkapkan oleh seorang ahli zuhud yang bijaksana, Samnun rahimahullah ketika ditanya tentang firasat dan hakikatnya, lalu beliau menjawab:",
+            "Hal itulah yang menuntut gerakan Islam masa kini—selepas fasa pengenalpastian tersebut—untuk meneliti dirinya sendiri dengan firasat yang berpengalaman dalam ruang tafakur yang mendalam; lalu menentukan kekurangannya dan menghitung aset kekuatannya. Semoga dengan itu, Allah SWT mengizinkan firasatnya terhadap masyarakat luar menepati sasaran, sekali gus memperkemas laluannya dalam kancah pertarungan yang sengit ini. Hal ini sama seperti yang diungkapkan oleh seorang ahli zuhud yang bijaksana, Samnun raḥimahullāh ketika ditanya tentang firasat dan hakikatnya, lalu beliau menjawab:",
             "> *“Sesungguhnya sesiapa yang memiliki firasat meneliti dirinya lalu mengenali hakikat dirinya, nescaya firasatnya terhadap orang lain menjadi benar dan tepat.”* <span class=\"fn-ref\" data-fn-id=\"2\" role=\"button\" tabindex=\"0\" title=\"Al-Khatib al-Baghdadi, *Tarikh Baghdad*, jld. 9, hlm. 236.   ---\">[2]</span>",
             "Sesungguhnya ia suatu pengertian yang sangat tinggi nilainya yang disingkap oleh Samnun melalui untaian kata yang serba ringkas ini. Beliau seolah-olah memberikan autoriti kepada kita untuk menjadikannya sebagai titik tolak bagi firasat kritikal; yang melaluinya kita menilai diri kita sendiri dan menentukan kekurangan kita. Seterusnya, kita menukarkan firasat tersebut menjadi satu kajian terperinci yang kita alirkan sebagai mata air ke dalam saf para pendakwah dengan izin Allah SWT, agar daripadanya lahir kader-kader pendakwah yang cakna, mempercayai kebenaran yang datang daripada Tuhan mereka, serta memelihara segala perintah-Nya.",
             "Sejarah terdekat telah menyaksikan sebahagian daripada gerakan dakwah ini tersasar daripada neraca keseimbangan dalam kaedah pembentukan dan tarbiah. Terdapat kecenderungan melampau pada satu sudut sehingga menenggelamkan sudut yang lain. Anda dapat melihat di suatu kawasan, aspek ibadah dan penyucian jiwa terlalu dominan; di kawasan lain pula sarat dengan kemewahan wacana intelektual semata-mata; manakala di kawasan ketiga terlalu ghairah menyertai pergolakan politik harian. Akhirnya, acuan pembentukan peribadi menjadi berbeza-beza.",
@@ -98,7 +98,7 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 2,
-              "text": "Al-Khatib al-Baghdadi, *Tarikh Baghdad*, jld. 9, hlm. 236.   ---"
+              "text": "Al-Khatib al-Baghdādī, *Tarikh Baghdad*, jld. 9, hlm. 236.   ---"
             }
           ],
           "summary": "### *(Firasat Meneliti Diri dan Neraca Tarbiah Harakiah)*\n\n* **Firasat Dalaman Mendahului Firasat Luaran:** Menuruti mutiara kata Samnun al-Muhibb, sesiapa yang celik meneliti aib dan kelemahan dirinya, firasatnya terhadap orang lain dan musuh akan menjadi tajam dan tepat.\n    * **Keutamaan Amal (*Al-Mufadhalah*):** Mengelakkan tarbiah semberono; harakah mesti mendahulukan perkara yang paling mendesak mengikut tuntutan fasa perjuangan.\n    * **Sepuluh Disiplin Asas Kader Rabbani:** \n      1. Menjaga solat dan memperkukuh akidah.\n      2. Beriltizam dengan adab persaudaraan (*ukhuwwah*).\n      3. Bergembira dengan keletihan dan pengorbanan harian.\n      4. Rindu kepada jihad dan syahid tanpa terburu-buru.\n      5. Berdisiplin dengan ketaatan jemaah.\n      6. Memadai dengan dunia yang sedikit dan mencari keringanan beban di akhirat.\n      7. Mengintai kedatangan maut dan mematikan angan-angan palsu.\n      8. Mencintai Allah SWT yang dikawal oleh rasa takut (*khawf*).\n      9. Bersikap tegas memisahkan diri (*al-mufāṣalah*) daripada kekufuran dan nifak.\n      10. Bersabar menempuh mehnah dan ujian.\n    * 🔑 **Kunci Amal:** Asah firasat iman melalui muhasabah harian yang teliti terhadap kecenderungan hawa nafsu dan kelemahan diri."
@@ -157,7 +157,7 @@ window.ALRAQAIQ_DATA = {
             "**وَيَصِيرُ الغَبِيُّ تَحْتَ ثَرَى الأَرْضِ كَمَا صَارَ تَحْتَهَا اللَّوْذَعِي**  \n*Orang yang dungu akan bersemadi di bawah tanah, persis dengan orang yang cerdik di bawahnya.*",
             "**فَسَلِ الأَرْضَ عَنْهُمَا إِنْ أَزَالَ الشَّكَّ وَالشُّبْهَةَ السُّؤَالُ الخَفِي**  \n*Maka tanyalah kepada bumi perihal kedua-duanya, jika pertanyaan yang tersembunyi itu mampu melenyapkan keraguan dan syubhah.*",
             "Amat jelas di sini bahawa penyair ateis tersebut mendakwa bahawa makna-makna yang benar itu kononnya ialah hujah ahli falsafah, bukannya nasihat pendakwah Muslim; kononnya bagi mengelak dirinya daripada dituduh murtad terkeluar daripada agama.",
-            "Abu Hayan al-Tauhidi berkata: Abu Sulaiman Muhammad bin Tahir al-Sijistani al-Mantiqi pernah mendengar bait-bait syair ini lalu beliau mengulas:",
+            "Abu Hayan al-Tawḥīdī berkata: Abu Sulaiman Muhammad bin Tahir al-Sijistani al-Mantiqi pernah mendengar bait-bait syair ini lalu beliau mengulas:",
             "> *“Corak pemikiran seperti ini merosakkan para pemuda yang masih mentah, iaitu mereka yang belum memiliki pandangan mata hati yang tajam dalam menilai sesuatu urusan. Mereka menjadi hamba kepada perasaan yang datang daripada adat resam yang rosak, serta iktikad yang buruk hasil doktrin rakan-rakan yang jahat. Orang yang mengungkapkannya telah menentang agama, mencabut tali rasa malu, menzahirkan kerosakan, berpaling daripada hikmah, dan menyalakan api syubhah ke dalam jiwa yang lemah serta akal yang cetek.*\n>\n> *Wahai insan yang malang! Adakah hanya kerana orang yang soleh, orang yang jahat, orang yang berilmu, dan orang yang jahil semuanya terkubur di bawah tanah, lalu mereka dianggap sama pada kesudahannya?*\n>\n> *Tidakkah sama seperti sekumpulan manusia yang bermusafir dari sebuah negeri ke sebuah negeri yang lain; lalu apabila sampai ke destinasi tujuan, setiap orang ditempatkan di kedudukan yang telah disediakan untuknya, serta disambut dengan layanan yang berbeza daripada sahabatnya?*\n>\n> *Tidakkah sama seperti sekumpulan orang yang memasuki sebuah istana; lalu setiap orang didudukkan di tempat tertentu, dan si fulan disambut dengan sesuatu penghormatan manakala yang lain menerima layanan yang berbeza?*\n>\n> *Kemudian engkau dengan mudah berkata: ‘Tanyalah kepada bumi perihal kedua-duanya!’*\n>\n> *Sesungguhnya kami telah bertanya kepada bumi dan bumi telah memberitahu kami: bahawa bumi hanya membalut jasad, bangkai, dan tubuh kasar mereka; bukannya membalut kekufuran mahupun keimanan mereka, bukan keturunan dan maruah mereka, bukan kebijaksanaan dan kedunguan mereka, bukan ketaatan dan maksiat mereka, bukan tutur kata dan perbuatan mereka, bukan keyakinan dan keraguan mereka, bukan kezuhudan dan tasbih mereka, bukan makrifat dan tauhid mereka, bukan kebaikan dan kejahatan mereka, dan bukan pula kezaliman dan keadilan mereka.”*",
             "Melalui dua contoh bait puisi ini berserta ulasannya, terserlah sebahagian daripada kancah pertembungan yang berterusan antara keimanan dengan pelbagai rupa kesesatan.",
             "Dalam kitab seperti inilah terkandung nasihat-nasihat pelembut hati, ketundukan jiwa, dan penambahan keyakinan...."
@@ -169,14 +169,14 @@ window.ALRAQAIQ_DATA = {
       "footnotes": [
         {
           "id": 1,
-          "text": "Abu al-Hasan al-Nadwi, *Muzakkirat Sa'ih fi al-'Alam al-'Arabi*, hlm. 79."
+          "text": "Abu al-Ḥasan al-Nadwī, *Muzakkirat Sa'ih fi al-'Alam al-'Arabi*, hlm. 79."
         },
         {
           "id": 2,
-          "text": "Al-Khatib al-Baghdadi, *Tarikh Baghdad*, jld. 9, hlm. 236.   ---"
+          "text": "Al-Khatib al-Baghdādī, *Tarikh Baghdad*, jld. 9, hlm. 236.   ---"
         }
       ],
-      "summary": "MUKADIMAH: JIWA YANG BERIMAN\n### *(Al-Nafs al-Mu’minah - النَّفْسُ المُؤْمِنَةُ)*\n\n* **Ringkasan Am Mukadimah:**\n  Gerakan dakwah Islam berdiri di atas dua rukun utama: memilih pemuda yang berani dan cerdas, serta mentarbiah mereka dengan tarbiah yang mendalam, syumul dan kental. Syeikh al-Rasyid menegaskan bahawa bahaya terbesar sesebuah harakah adalah \"kebankrapan kader\" apabila tokoh-tokohnya lenyap seorang demi seorang tanpa pengganti yang setaraf. Jiwa yang beriman adalah benteng pertahanan terakhir; tanpa penyucian jiwa dan pelembut hati (*al-raqā'iq*), gerakan akan menjadi jasad kaku yang kehilangan roh perjuangan.\n\n* **Intisari Subtajuk:**\n  * **• Pengenalan: Jiwa Yang Beriman:**\n    * Kewajipan melahirkan tokoh pemikul dakwah yang mengemudi bahtera perjuangan bagi mengelakkan bahaya kebankrapan kader (pesanan Syeikh Abu al-Hasan al-Nadwi).\n    * 🔑 **Kunci Amal:** Mulakan setiap gerak kerja dakwah dengan penyucian jiwa (*tazkiyatun nafs*) agar langkah tidak tersadung oleh penyakit hati.\n  * **• Firasat Meneliti Diri dan Neraca Tarbiah Harakiah:**\n    * **Firasat Dalaman Mendahului Firasat Luaran:** Menuruti mutiara kata Samnun al-Muhibb, sesiapa yang celik meneliti aib dan kelemahan dirinya, firasatnya terhadap orang lain dan musuh akan menjadi tajam dan tepat.\n    * **Keutamaan Amal (*Al-Mufadhalah*):** Mengelakkan tarbiah semberono; harakah mesti mendahulukan perkara yang paling mendesak mengikut tuntutan fasa perjuangan.\n    * **Sepuluh Disiplin Asas Kader Rabbani:** \n      1. Menjaga solat dan memperkukuh akidah.\n      2. Beriltizam dengan adab persaudaraan (*ukhuwwah*).\n      3. Bergembira dengan keletihan dan pengorbanan harian.\n      4. Rindu kepada jihad dan syahid tanpa terburu-buru.\n      5. Berdisiplin dengan ketaatan jemaah.\n      6. Memadai dengan dunia yang sedikit dan mencari keringanan beban di akhirat.\n      7. Mengintai kedatangan maut dan mematikan angan-angan palsu.\n      8. Mencintai Allah SWT yang dikawal oleh rasa takut (*khawf*).\n      9. Bersikap tegas memisahkan diri (*al-mufāṣalah*) daripada kekufuran dan nifak.\n      10. Bersabar menempuh mehnah dan ujian.\n    * 🔑 **Kunci Amal:** Asah firasat iman melalui muhasabah harian yang teliti terhadap kecenderungan hawa nafsu dan kelemahan diri.\n  * **• Ketenangan Jiwa dan Daya Lajakan Asal:**\n    * Menghuraikan bait Ahmad al-Mukhtar al-Wazir tentang keindahan sifat jiwa beriman: *Sākinatun fī samtihā* (tenang dalam diam, lebih fasih berbicara daripada mereka yang berkata-kata) dan *Al-Munṭalaq* (daya lajakan asal yang segera menyegerakan kembali jika terhenti seketika). Jeda rehat bukanlah kelesuan, dan godaan syaitan tidak mampu memperdaya bashirah mukmin.\n    * 🔑 **Kunci Amal:** Pelihara momentum rohani awal hijrah dengan terus berpaut pada keheningan zikir dan tilawah al-Quran.\n  * **• Kilauan Bayang di Permukaan Tasik:**\n    * Drama alegori rama-rama yang berlegar di sekitar bayangannya di permukaan air: terpesona melihat kilauan bintang di kaki langit air, melayang merenung hingga hampir binasa lemas, namun diselamatkan oleh benteng keimanan (*Lākinna-hā mu'minatun, la tastahmiq*).\n    * 🔑 **Kunci Amal:** Jangan terpedaya dengan kilauan pujian duniawi yang fana; carilah keredaan Allah yang kekal abadi di lubuk keikhlasan.\n  * **• Simpang Petunjuk dan Keperluan Amaran Pelembut Hati:**\n    * Membezakan antara hakikat kebenaran dengan getaran fatamorgana riak air (*Baina adh-Dhalāl wa al-Hudā*). Kepentingan kitab *Al-Raqā'iq* sebagai loceng amaran sebelum jiwa tersungkur lemas ke lembah fitnah.\n    * 🔑 **Kunci Amal:** Peka terhadap amaran pelembut hati (*al-raqaiq*) tatkala berada di persimpangan jalan antara tuntutan dakwah dan godaan kerehatan.\n  * **• Ketinggian Iman Mendepani Falsafah Bahimiah (Kehaiwanan):**\n    * Menelanjangi kesesatan penyair ateis yang menyeru kepada kelazatan syahwat haiwani (*bahimiyah*) dan mendakwa tanah kubur menyamakan orang dungu dan orang genius.\n    * Hujah mantik Abu Sulaiman al-Sijistani (riwayat Abu Hayan al-Tauhidi): bumi hanya membalut jasad dan bangkai kasar manusia, bukan membalut iman, tauhid, kezuhudan, ketaatan, dan makrifat mereka.\n\n    * 🔑 **Kunci Amal:** Angkat martabat kemanusiaan dengan cahaya iman dan tolak falsafah kebendaan yang merendahkan jiwa ke darjat kehaiwanan.\n---"
+      "summary": "MUKADIMAH: JIWA YANG BERIMAN\n### *(Al-Nafs al-Mu’minah - النَّفْسُ المُؤْمِنَةُ)*\n\n* **Ringkasan Am Mukadimah:**\n  Gerakan dakwah Islam berdiri di atas dua rukun utama: memilih pemuda yang berani dan cerdas, serta mentarbiah mereka dengan tarbiah yang mendalam, syumul dan kental. Syeikh al-Rāsyid menegaskan bahawa bahaya terbesar sesebuah harakah adalah \"kebankrapan kader\" apabila tokoh-tokohnya lenyap seorang demi seorang tanpa pengganti yang setaraf. Jiwa yang beriman adalah benteng pertahanan terakhir; tanpa penyucian jiwa dan pelembut hati (*al-raqā'iq*), gerakan akan menjadi jasad kaku yang kehilangan roh perjuangan.\n\n* **Intisari Subtajuk:**\n  * **• Pengenalan: Jiwa Yang Beriman:**\n    * Kewajipan melahirkan tokoh pemikul dakwah yang mengemudi bahtera perjuangan bagi mengelakkan bahaya kebankrapan kader (pesanan Syeikh Abu al-Ḥasan al-Nadwī).\n    * 🔑 **Kunci Amal:** Mulakan setiap gerak kerja dakwah dengan penyucian jiwa (*tazkiyatun nafs*) agar langkah tidak tersadung oleh penyakit hati.\n  * **• Firasat Meneliti Diri dan Neraca Tarbiah Harakiah:**\n    * **Firasat Dalaman Mendahului Firasat Luaran:** Menuruti mutiara kata Samnun al-Muhibb, sesiapa yang celik meneliti aib dan kelemahan dirinya, firasatnya terhadap orang lain dan musuh akan menjadi tajam dan tepat.\n    * **Keutamaan Amal (*Al-Mufadhalah*):** Mengelakkan tarbiah semberono; harakah mesti mendahulukan perkara yang paling mendesak mengikut tuntutan fasa perjuangan.\n    * **Sepuluh Disiplin Asas Kader Rabbani:** \n      1. Menjaga solat dan memperkukuh akidah.\n      2. Beriltizam dengan adab persaudaraan (*ukhuwwah*).\n      3. Bergembira dengan keletihan dan pengorbanan harian.\n      4. Rindu kepada jihad dan syahid tanpa terburu-buru.\n      5. Berdisiplin dengan ketaatan jemaah.\n      6. Memadai dengan dunia yang sedikit dan mencari keringanan beban di akhirat.\n      7. Mengintai kedatangan maut dan mematikan angan-angan palsu.\n      8. Mencintai Allah SWT yang dikawal oleh rasa takut (*khawf*).\n      9. Bersikap tegas memisahkan diri (*al-mufāṣalah*) daripada kekufuran dan nifak.\n      10. Bersabar menempuh mehnah dan ujian.\n    * 🔑 **Kunci Amal:** Asah firasat iman melalui muhasabah harian yang teliti terhadap kecenderungan hawa nafsu dan kelemahan diri.\n  * **• Ketenangan Jiwa dan Daya Lajakan Asal:**\n    * Menghuraikan bait Ahmad al-Mukhtar al-Wazir tentang keindahan sifat jiwa beriman: *Sākinatun fī samtihā* (tenang dalam diam, lebih fasih berbicara daripada mereka yang berkata-kata) dan *Al-Munṭalaq* (daya lajakan asal yang segera menyegerakan kembali jika terhenti seketika). Jeda rehat bukanlah kelesuan, dan godaan syaitan tidak mampu memperdaya bashirah mukmin.\n    * 🔑 **Kunci Amal:** Pelihara momentum rohani awal hijrah dengan terus berpaut pada keheningan zikir dan tilawah al-Quran.\n  * **• Kilauan Bayang di Permukaan Tasik:**\n    * Drama alegori rama-rama yang berlegar di sekitar bayangannya di permukaan air: terpesona melihat kilauan bintang di kaki langit air, melayang merenung hingga hampir binasa lemas, namun diselamatkan oleh benteng keimanan (*Lākinna-hā mu'minatun, la tastahmiq*).\n    * 🔑 **Kunci Amal:** Jangan terpedaya dengan kilauan pujian duniawi yang fana; carilah keredaan Allah yang kekal abadi di lubuk keikhlasan.\n  * **• Simpang Petunjuk dan Keperluan Amaran Pelembut Hati:**\n    * Membezakan antara hakikat kebenaran dengan getaran fatamorgana riak air (*Baina adh-Dhalāl wa al-Hudā*). Kepentingan kitab *Al-Raqā’iq* sebagai loceng amaran sebelum jiwa tersungkur lemas ke lembah fitnah.\n    * 🔑 **Kunci Amal:** Peka terhadap amaran pelembut hati (*al-raqaiq*) tatkala berada di persimpangan jalan antara tuntutan dakwah dan godaan kerehatan.\n  * **• Ketinggian Iman Mendepani Falsafah Bahimiah (Kehaiwanan):**\n    * Menelanjangi kesesatan penyair ateis yang menyeru kepada kelazatan syahwat haiwani (*bahimiyah*) dan mendakwa tanah kubur menyamakan orang dungu dan orang genius.\n    * Hujah mantik Abu Sulaiman al-Sijistani (riwayat Abu Hayan al-Tawḥīdī): bumi hanya membalut jasad dan bangkai kasar manusia, bukan membalut iman, tauhid, kezuhudan, ketaatan, dan makrifat mereka.\n\n    * 🔑 **Kunci Amal:** Angkat martabat kemanusiaan dengan cahaya iman dan tolak falsafah kebendaan yang merendahkan jiwa ke darjat kehaiwanan.\n---"
     },
     {
       "id": 3,
@@ -211,7 +211,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 2,
-              "text": "Al-Rafi'i, *Wahy al-Qalam*, jld. 1, hlm. 357–358."
+              "text": "Al-Rāfi‘ī, *Wahy al-Qalam*, jld. 1, hlm. 357–358."
             },
             {
               "id": 3,
@@ -219,7 +219,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 4,
-              "text": "Yasin Khalil, majalah *al-Tarbiah al-Islamiah* (Iraq), jld. 5, hlm. 600."
+              "text": "Yasin Khalil, majalah *al-Tarbiyah al-Islāmiyyah* (Iraq), jld. 5, hlm. 600."
             }
           ],
           "summary": "### *(Bermula Langkah daripada Masjid)*\n\n* Masjid adalah titik tolak pembinaan masyarakat Islam dan pangkalan penyatuan fikrah harakiah; meneladani langkah Rasulullah SAW memulakan pembinaan Madinah dari masjid.\n    * Melazimi masjid menghimpunkan 8 kurniaan agung menurut athar Al-Hasan bin Ali bin Abi Thalib RA:\n      1. **Ayat al-Quran yang kukuh hukumnya** (*āyah muḥkamah*).\n      2. **Sahabat yang memberi manfaat** (*akh mustafād*).\n      3. **Ilmu pengetahuan yang baharu** (*'ilm mustajad*).\n      4. **Rahmat yang dinanti-nantikan** (*raḥmah muntazharah*).\n      5. **Kalimah yang membimbing kepada petunjuk** (*kalimah tadulluh 'alā hudan*).\n      6. **Kalimah yang mencegah daripada kebinasaan** (*kalimah tarudduh 'an radan*).\n      7. **Meninggalkan dosa kerana dorongan rasa malu** (*tark al-żanb ḥayā'an*).\n      8. **Meninggalkan dosa kerana rasa takut kepada Allah SWT** (*tark al-żanb khasy-yatan*).\n    * 🔑 **Kunci Amal:** Melazimi masjid qaryah dan saf awal sebagai pangkalan penyatuan saf, tarbiah hati, dan kubu ukhuwah para da'i."
@@ -228,12 +228,12 @@ window.ALRAQAIQ_DATA = {
           "id": "c3_s1",
           "title": "Solat, Zikir dan Tasbih",
           "paragraphs": [
-            "Para imam yang terpimpin tidak putus-putus berpesan tentang perkara ini, bermula daripada generasi awal salafussoleh; sama seperti kata-kata Abdullah bin al-Mubarak rahimahullah:",
+            "Para imam yang terpimpin tidak putus-putus berpesan tentang perkara ini, bermula daripada generasi awal salafussoleh; sama seperti kata-kata Abdullah bin al-Mubārak raḥimahullāh:",
             "**اغْتَنِمْ رَكْعَتَيْنِ زُلْفَى إِلَى اللهِ**  \n**إِذَا كُنْتَ فَارِغاً مُسْتَرِيحَا**  \n*Rebutlah peluang menunaikan dua rakaat sebagai jalan mendekatkan diri kepada Allah,*  \n*apabila engkau mempunyai kelapangan waktu lagi berehat.*",
             "**وَإِذَا هَمَمْتَ بِالنُّطْقِ بِالبَاطِلِ**  \n**فَاجْعَلْ مَكَانَهُ تَسْبِيحَا**  \n*Dan apabila engkau terdorong untuk menuturkan kebatilan,*  \n*maka gantikanlah tempatnya dengan tasbih.* <span class=\"fn-ref\" data-fn-id=\"5\" role=\"button\" tabindex=\"0\" title=\"Al-Subki, *Tabaqat al-Syafi&#39;iyah*, jld. 1, hlm. 286.\">[5]</span>",
-            "Peringatan ini berterusan sehinggalah kepada para pemimpin dakwah pada kurun ini, sama seperti pesanan Imam Hasan al-Banna rahimahullah ketika berwasiat:",
+            "Peringatan ini berterusan sehinggalah kepada para pemimpin dakwah pada kurun ini, sama seperti pesanan Imam Ḥasan al-Bannā raḥimahullāh ketika berwasiat:",
             "> *“Wahai saudaraku yang dikasihi! Pada setiap hari, engkau mempunyai satu saat pada waktu pagi, satu saat pada waktu petang, dan satu saat pada waktu sahur; yang melaluinya engkau mampu mengangkat rohmu yang suci menuju ke alam arwah yang tinggi, lalu engkau beroleh kebaikan dunia dan akhirat. Di hadapanmu juga terbentang hari Jumaat dan malamnya, yang engkau berupaya memenuhi kedua-dua tanganmu, hatimu, dan rohmu dengan limpahan rahmat Allah yang mencurah-curah ke atas hamba-hamba-Nya. Di hadapanmu terdapat musim-musim ketaatan, hari-hari ibadah, dan malam-malam taqarrub yang telah diarahkan kepadamu oleh Kitab sucimu yang mulia dan Rasulmu yang agung. Oleh itu, bersungguh-sungguhlah untuk menjadi sebahagian daripada golongan yang sentiasa mengingati Allah dan bukannya daripada golongan yang lalai, serta tergolong dalam kalangan mereka yang beramal dan bukannya daripada mereka yang malas. Rebutlah masa, kerana masa itu ibarat pedang; dan tinggalkanlah sikap berlengah-lengah kerana tiada perkara yang lebih memudaratkan daripadanya.”* <span class=\"fn-ref\" data-fn-id=\"6\" role=\"button\" tabindex=\"0\" title=\"Majalah *al-Da&#39;wah*, keluaran pertama, bil. 8, tahun 1951.\">[6]</span>",
-            "Hal ini sama seperti kata-kata Imam Badi'uzzaman Said al-Nursi rahimahullah ketika berbicara denganmu:",
+            "Hal ini sama seperti kata-kata Imam Badi'uzzaman Sa‘īd al-Nursi raḥimahullāh ketika berbicara denganmu:",
             "> *“Dirimu diciptakan dengan memiliki sifat kekurangan, kefakiran, kelemahan, dan keperluan; agar engkau dapat memandang menerusi teropong kekuranganmu itu kepada tirai kesempurnaan Allah Yang Maha Suci; memandang dengan neraca kefakiranmu kepada tingkatan kekayaan dan rahmat-Nya; memandang dengan timbangan kelemahanmu kepada kekuasaan dan keagungan-Nya; serta memandang daripada kepelbagaian keperluanmu kepada aneka nikmat dan ihsan-Nya.*\n>\n> *Matlamat fitrahmu ialah pengabdian (ubudiah).*\n>\n> *Dan ubudiah itu bererti engkau mengisytiharkan kekuranganmu di pintu rahmat-Nya dengan ucapan ‘Astaghfirullah’ dan ‘Subhanallah’;*\n>\n> *mengisytiharkan kefakiranmu dengan ucapan ‘Hasbunallah’, ‘Alhamdulillah’, serta dengan memohon doa;*\n>\n> *dan mengisytiharkan kelemahanmu dengan ucapan ‘La hawla wa la quwwata illa billah’, ‘Allahu Akbar’, serta dengan memohon pertolongan.*\n>\n> *Maka dengan segala tingkatan ubudiahmu itu, engkau menzahirkan keindahan rububiah-Nya.”* <span class=\"fn-ref\" data-fn-id=\"7\" role=\"button\" tabindex=\"0\" title=\"Badi&#39;uzzaman Said al-Nursi, *al-Mathnawi al-&#39;Arabi*, hlm. 283.\">[7]</span>"
           ],
           "footnotes": [
@@ -243,11 +243,11 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 6,
-              "text": "Majalah *al-Da'wah*, keluaran pertama, bil. 8, tahun 1951."
+              "text": "Majalah *al-Da‘wah*, keluaran pertama, bil. 8, tahun 1951."
             },
             {
               "id": 7,
-              "text": "Badi'uzzaman Said al-Nursi, *al-Mathnawi al-'Arabi*, hlm. 283."
+              "text": "Badi'uzzaman Sa‘īd al-Nursi, *al-Mathnawi al-'Arabi*, hlm. 283."
             }
           ],
           "summary": "### *(Solat, Zikir dan Tasbih)*\n\n* Amalan solat, zikir, dan tasbih merupakan bekal rohani paling utama bagi da'i dalam mengangkat kelemahan dan kefakiran dirinya di hadapan Allah.\n    * Menghayati bait Abdullah bin al-Mubarak: merebut dua rakaat dan menukar kata-kata batil kepada tasbih, serta wasiat Hasan al-Banna tentang saat hening bermunajat harian.\n    * 🔑 **Kunci Amal:** Rebut dua rakaat pada saat lapang dan tukar kalimah lagho kepada tasbih demi menyuburkan roh jihad."
@@ -256,7 +256,7 @@ window.ALRAQAIQ_DATA = {
           "id": "c3_s2",
           "title": "Tahap-Tahap Merealisasikan Matlamat Ubudiah",
           "paragraphs": [
-            "Peringatan ini sama seperti yang ditegaskan oleh Imam al-Maududi rahimahullah ketika membicarakan tentang pengutusan para rasul alaihimussalam bagi merealisasikan matlamat ubudiah di atas muka bumi, di mana beliau berkata:",
+            "Peringatan ini sama seperti yang ditegaskan oleh Imam al-Mawdūdī raḥimahullāh ketika membicarakan tentang pengutusan para rasul alaihimussalam bagi merealisasikan matlamat ubudiah di atas muka bumi, di mana beliau berkata:",
             "> *“Perhatikanlah sejenak kaedah bertahap-tahap (tadarrudj) dan susunan tertib yang dipraktikkan oleh Nabi SAW untuk mencapai matlamat ini. Baginda terlebih dahulu—sebelum melakukan apa-apa perkara—menyeru manusia kepada keimanan, memantapkannya di dalam hati mereka, serta memperkukuhnya di atas asas yang paling luas dan kukuh. Kemudian, daripada kalangan mereka yang beriman itu, bercambahlah pengajaran dan tarbiah Baginda selaras dengan tuntutan keimanan ini secara bertahap-tahap melalui ketaatan praktikal (iaitu Islam), kebersihan akhlak (iaitu takwa), serta kecintaan kepada Allah dan kesetiaan mutlak kepada-Nya (iaitu ihsan).*",
             "> *Selepas itu, barulah bermulanya usaha gigih yang tersusun dan berterusan daripada orang-orang beriman yang ikhlas ini untuk meruntuhkan sistem jahiliah kuno yang rosak, lalu menggantikannya dengan sistem yang soleh yang ditegakkan di atas asas-asas akhlak dan sivil yang dipetik daripada syariat Ilahi yang diturunkan oleh Tuhan Yang Maha Tinggi.*",
             "> *Kemudian, apabila mereka yang beriman dan menyahut seruannya ini telah menjadi Muslim yang bertakwa lagi berbuat kebaikan dalam erti kata yang sebenar dari segenap sudut—sama ada melalui hati, minda, jiwa, akhlak, pemikiran, mahupun amalan mereka—serta mereka menumpukan seluruh jiwa raga kepada tugas yang sepatutnya dilaksanakan oleh hamba-hamba Allah yang ikhlas lagi setia; maka selepas semua perkara itu disempurnakan, barulah Nabi SAW membimbing mereka kepada adab-adab dan tatatertib sopan yang menghiasi kehidupan orang bertakwa dalam aspek penampilan, pakaian, makan, minum, kehidupan seharian, cara berdiri, dan cara duduk, serta perkara-perkara zahir yang lain.*",
@@ -265,7 +265,7 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 8,
-              "text": "Al-Maududi, *al-Usus al-Akhlaqiyah li al-Harakah al-Islamiah*, hlm. 72."
+              "text": "Al-Maududi, *al-Usus al-Akhlaqiyah li al-Harakah al-Islāmiyyah*, hlm. 72."
             }
           ],
           "summary": "### *(Tahap-Tahap Merealisasikan Matlamat Ubudiah)*\n\n* Taujihat agung Imam al-Maududi berkenaan manhaj bertahap-tahap (*al-tadarruj*) Rasulullah SAW dalam merealisasikan ubudiah di muka bumi:\n      1. **Menanam & Memantapkan Keimanan (Akidah):** Menyeru manusia kepada iman dan memancangkannya kukuh di dalam hati sebelum sebarang tuntutan lain.\n      2. **Tarbiah Ketaatan Jiwa (Islam, Takwa & Ihsan):** Membina ketaatan praktikal, kebersihan akhlak, dan kecintaan serta kesetiaan mutlak kepada Allah.\n      3. **Menegakkan Sistem Soleh & Meruntuhkan Jahiliah:** Menggerakkan amal tersusun berasaskan syariat Ilahi bagi menggantikan sistem kebatilan.\n      4. **Penyempurnaan Adab & Syiar Zahir:** Mengatur penampilan luaran dan tatatertib sopan—ibarat meleburkan emas sebelum mencetaknya menjadi dinar, dan melatih perajurit sebelum memakaikan pakaian seragam.\n    * 🔑 **Kunci Amal:** Utamakan pembinaan akidah dan kebersihan jiwa kader sebelum mengejar simbol zahir dan retorik kekuasaan."
@@ -282,7 +282,7 @@ window.ALRAQAIQ_DATA = {
             "أَعْظَمُ النَّاسِ أَجْراً فِي الصَّلاَةِ أَبْعَدُهُمْ فَأَبْعَدُهُمْ مَمْشَى ، وَالَّذِي يَنْتَظِرُ الصَّلاَةَ حَتَّى يُصَلِّيَهَا مَعَ الإِمَامِ أَعْظَمُ أَجْراً مِنَ الَّذِي يُصَلِّي ثُمَّ يَنَامُ\n> *“Orang yang paling besar ganjaran pahalanya dalam solat ialah mereka yang paling jauh perjalanannya, dan orang yang menunggu solat sehingga dia dapat mendirikannya bersama imam lebih besar pahalanya daripada orang yang solat bersendirian kemudian terus tidur.”* <span class=\"fn-ref\" data-fn-id=\"11\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[11]</span>",
             "Daripada Jarir bin Abdullah RA, beliau berkata:",
             "بَايَعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلَى إِقَامِ الصَّلاَةِ\n> *“Aku telah berbaiah kepada Rasulullah SAW untuk mendirikan solat.”* <span class=\"fn-ref\" data-fn-id=\"12\" role=\"button\" tabindex=\"0\" title=\"*Sahih al-Bukhari.*\">[12]</span>",
-            "Ibnu Mas'ud RA pernah bertanya kepada Baginda SAW: *“Apakah amalan yang paling dicintai oleh Allah?”* Baginda SAW menjawab:",
+            "Ibnu Mas‘ūd RA pernah bertanya kepada Baginda SAW: *“Apakah amalan yang paling dicintai oleh Allah?”* Baginda SAW menjawab:",
             "الصَّلاَةُ عَلَى وَقْتِهَا\n> *“Mendirikan solat pada waktunya.”* <span class=\"fn-ref\" data-fn-id=\"13\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[13]</span>",
             "Rasulullah SAW turut bersabda:",
             "مَا مِنِ امْرِىءٍ مُسْلِمٍ تَحْضُرُهُ صَلاَةٌ مَكْتُوبَةٌ فَيُحْسِنُ وُضُوءَهَا وَخُشُوعَهَا وَرُكُوعَهَا إِلاَّ كَانَتْ كَفَّارَةً لِمَا قَبْلَهَا مِنَ الذُّنُوبِ مَا لَمْ يَأْتِ كَبِيرَةً ، وَكَذَلِكَ الدَّهْرَ كُلَّهُ\n> *“Tidak ada seorang Muslim pun yang apabila tiba waktu solat fardu, lalu dia memperelok wuduknya, kekhusyukannya, dan rukuknya; melainkan solat itu menjadi pelebur bagi dosa-dosa yang terdahulu selagi mana dia tidak melakukan dosa besar; dan hal sedemikian berterusan sepanjang masa.”* <span class=\"fn-ref\" data-fn-id=\"14\" role=\"button\" tabindex=\"0\" title=\"*Sahih Muslim*, jld. 1, hlm. 142.\">[14]</span>",
@@ -293,7 +293,7 @@ window.ALRAQAIQ_DATA = {
             "إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ هَذَا القَمَرَ ، لاَ تُضَامُّونَ فِي رُؤْيَتِهِ ، فَإِنِ اسْتَطَعْتُمْ أَنْ لاَ تُغْلَبُوا عَلَى صَلاَةٍ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ غُرُوبِهَا فَافْعَلُوا\n> *“Sesungguhnya kamu akan melihat Tuhan kamu sebagaimana kamu melihat bulan ini; kamu tidak akan bersesak-sesak atau terhalang untuk melihat-Nya. Sekiranya kamu mampu untuk tidak tewas daripada menunaikan solat sebelum terbit matahari (Subuh) dan sebelum terbenamnya (Asar), maka lakukanlah.”*  \n> Kemudian Baginda membaca ayat: *(Dan bertasbihlah memuji Tuhanmu sebelum terbit matahari dan sebelum terbenamnya).* <span class=\"fn-ref\" data-fn-id=\"16\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[16]</span>",
             "Baginda SAW bersabda lagi:",
             "الَّذِي تَفُوتُهُ صَلاَةُ العَصْرِ كَأَنَّمَا وُتِرَ أَهْلَهُ وَمَالَهُ\n> *“Orang yang terlepas solat Asar seolah-olah dia telah kehilangan seluruh keluarga dan hartanya.”*  \n> Dalam riwayat yang lain:  \nمَنْ تَرَكَ صَلاَةَ العَصْرِ فَقَدْ حَبِطَ عَمَلُهُ\n> *“Sesiapa yang meninggalkan solat Asar, maka sesungguhnya telah gugur amalannya.”* <span class=\"fn-ref\" data-fn-id=\"17\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[17]</span>",
-            "Maka engkau wahai pendakwah, berada di antara ancaman keras Nabi SAW yang memberi amaran tentang keguguran amalan, dengan dorongan galakan yang meniupkan kerinduanmu kepada istana-istana syurga dan kenikmatan memandang wajah Allah SWT di dalamnya. Oleh itu, sahutlah seruan ini! Sesungguhnya ia suatu ganjaran bernilai tinggi yang memikat dan menimbulkan ketamakan yang terpuji, serta wajar direbut sebelum berlakunya kerugian. Jadilah seperti sangkaan baik al-Fudhail bin 'Iyadh rahimahullah, kerana beliau pernah mencabar seraya berkata:",
+            "Maka engkau wahai pendakwah, berada di antara ancaman keras Nabi SAW yang memberi amaran tentang keguguran amalan, dengan dorongan galakan yang meniupkan kerinduanmu kepada istana-istana syurga dan kenikmatan memandang wajah Allah SWT di dalamnya. Oleh itu, sahutlah seruan ini! Sesungguhnya ia suatu ganjaran bernilai tinggi yang memikat dan menimbulkan ketamakan yang terpuji, serta wajar direbut sebelum berlakunya kerugian. Jadilah seperti sangkaan baik al-Fuḍayl bin 'Iyadh raḥimahullāh, kerana beliau pernah mencabar seraya berkata:",
             "> *“Syurga tidak dihiaskan untuk mana-mana umat seperti mana ia dihiaskan untuk umat ini; namun kemudiannya engkau tidak melihat seorang pun yang benar-benar jatuh cinta kepadanya!”*",
             "Iaitu pencinta sejati yang keluar demi merebutnya pada dua waktu yang dingin (Subuh dan Asar). Maka katakanlah kepadanya: *“Akulah pencinta sejati itu!”*",
             "Sekiranya engkau mendapati pada dirimu rasa berat dan malas, maka di sana terdapat kaedah berdialog yang halus yang boleh engkau gunakan untuk memujuk dirimu, dengan berkata: *“Kalaulah engkau tergolong dalam kalangan anggota tentera, pekerja bakeri, para nelayan, atau seumpamanya; tidakkah engkau wajib bangun awal pagi mendahului para pegawai dan pelajar demi mematuhi disiplin ketenteraan atau bersaing mencari rezeki? Maka Allah Yang Maha Suci tentu lebih berhak ditaati, dan solat Subuh tentu lebih utama untuk diperlumbakan!”* Melalui dialog peringatan kepada diri seperti inilah, jiwa akan terdorong kembali dengan izin Allah SWT sekiranya ia mula lesu dan asyik dibuai tidur.",
@@ -308,7 +308,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 10,
-              "text": "*Sahih al-Bukhari*, jld. 1, hlm. 157–159."
+              "text": "*Sahih al-Bukhārī*, jld. 1, hlm. 157–159."
             },
             {
               "id": 11,
@@ -316,7 +316,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 12,
-              "text": "*Sahih al-Bukhari.*"
+              "text": "*Sahih al-Bukhārī.*"
             },
             {
               "id": 13,
@@ -328,7 +328,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 15,
-              "text": "*Sahih al-Bukhari*, jld. 1, hlm. 137."
+              "text": "*Sahih al-Bukhārī*, jld. 1, hlm. 137."
             },
             {
               "id": 16,
@@ -351,7 +351,7 @@ window.ALRAQAIQ_DATA = {
           "paragraphs": [
             "Golongan salafussoleh menyukai sifat berhati-hati dan tenang (*al-ana'ah*) dalam segala urusan, melainkan dalam hal solat. Pernah dikatakan kepada al-Ahnaf bin Qais RA: *“Sesungguhnya pada dirimu terdapat sifat tenang yang amat mendalam.”* Lalu beliau menjawab:",
             "> *“Sesungguhnya aku mendapati diriku bersikap gopoh dalam urusan solatku apabila waktunya telah tiba, sehinggalah aku selesai mendirikannya.”* <span class=\"fn-ref\" data-fn-id=\"19\" role=\"button\" tabindex=\"0\" title=\"Ibnu Sa&#39;ad, *Tabaqat Ibnu Sa&#39;ad*, jld. 7, hlm. 96.\">[19]</span>",
-            "Seorang ahli hadis yang thiqah, Bisyr bin al-Hasan digelar sebagai *“al-Shaffi”* (Ahli Saf), kerana beliau melazimi saf pertama di masjid Basrah selama lima puluh tahun. <span class=\"fn-ref\" data-fn-id=\"20\" role=\"button\" tabindex=\"0\" title=\"Ibnu Hajar, *Tahzib al-Tahzib*, jld. 1, hlm. 173; jld. 8, hlm. 424.\">[20]</span>",
+            "Seorang ahli hadis yang thiqah, Bisyr bin al-Ḥasan digelar sebagai *“al-Shaffi”* (Ahli Saf), kerana beliau melazimi saf pertama di masjid Basrah selama lima puluh tahun. <span class=\"fn-ref\" data-fn-id=\"20\" role=\"button\" tabindex=\"0\" title=\"Ibnu Hajar, *Tahzib al-Tahzib*, jld. 1, hlm. 173; jld. 8, hlm. 424.\">[20]</span>",
             "Begitu juga kisahnya dengan Ibrahim bin Maimun al-Marwazi, salah seorang pendakwah dan ahli hadis yang thiqah daripada kalangan sahabat 'Atha' bin Abi Rabah. Pekerjaan hariannya ialah tukang emas yang menempa emas dan perak. Para ulama berkata tentangnya:",
             "> *“Beliau seorang ahli fikah yang memiliki keutamaan, serta tergolong dalam kalangan mereka yang sentiasa menyeru kepada kebaikan. Ibnu Ma'in berkata: Apabila beliau telah mengangkat tukul besinya lalu mendengar seruan azan, beliau tidak sekali-kali menghentakkan tukul itu ke bawah (bahkan terus melepaskannya untuk menuju ke solat).”* <span class=\"fn-ref\" data-fn-id=\"21\" role=\"button\" tabindex=\"0\" title=\"*Ibid*, jld. 1, hlm. 447.\">[21]</span>",
             "Pernah ditanya kepada Katsir bin 'Ubaid al-Himsyi tentang punca beliau tidak pernah terlupa atau tersilap dalam solatnya sama sekali, padahal beliau telah mengimamkan penduduk Hims selama enam puluh tahun genap. Maka beliau menjawab:",
@@ -363,11 +363,11 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 19,
-              "text": "Ibnu Sa'ad, *Tabaqat Ibnu Sa'ad*, jld. 7, hlm. 96."
+              "text": "Ibnu Sa‘d, *Tabaqat Ibnu Sa‘d*, jld. 7, hlm. 96."
             },
             {
               "id": 20,
-              "text": "Ibnu Hajar, *Tahzib al-Tahzib*, jld. 1, hlm. 173; jld. 8, hlm. 424."
+              "text": "Ibnu Hajar, *Tahzib al-Tahdhīb*, jld. 1, hlm. 173; jld. 8, hlm. 424."
             },
             {
               "id": 21,
@@ -411,7 +411,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 2,
-          "text": "Al-Rafi'i, *Wahy al-Qalam*, jld. 1, hlm. 357–358."
+          "text": "Al-Rāfi‘ī, *Wahy al-Qalam*, jld. 1, hlm. 357–358."
         },
         {
           "id": 3,
@@ -419,7 +419,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 4,
-          "text": "Yasin Khalil, majalah *al-Tarbiah al-Islamiah* (Iraq), jld. 5, hlm. 600."
+          "text": "Yasin Khalil, majalah *al-Tarbiyah al-Islāmiyyah* (Iraq), jld. 5, hlm. 600."
         },
         {
           "id": 5,
@@ -427,15 +427,15 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 6,
-          "text": "Majalah *al-Da'wah*, keluaran pertama, bil. 8, tahun 1951."
+          "text": "Majalah *al-Da‘wah*, keluaran pertama, bil. 8, tahun 1951."
         },
         {
           "id": 7,
-          "text": "Badi'uzzaman Said al-Nursi, *al-Mathnawi al-'Arabi*, hlm. 283."
+          "text": "Badi'uzzaman Sa‘īd al-Nursi, *al-Mathnawi al-'Arabi*, hlm. 283."
         },
         {
           "id": 8,
-          "text": "Al-Maududi, *al-Usus al-Akhlaqiyah li al-Harakah al-Islamiah*, hlm. 72."
+          "text": "Al-Maududi, *al-Usus al-Akhlaqiyah li al-Harakah al-Islāmiyyah*, hlm. 72."
         },
         {
           "id": 9,
@@ -443,7 +443,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 10,
-          "text": "*Sahih al-Bukhari*, jld. 1, hlm. 157–159."
+          "text": "*Sahih al-Bukhārī*, jld. 1, hlm. 157–159."
         },
         {
           "id": 11,
@@ -451,7 +451,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 12,
-          "text": "*Sahih al-Bukhari.*"
+          "text": "*Sahih al-Bukhārī.*"
         },
         {
           "id": 13,
@@ -463,7 +463,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 15,
-          "text": "*Sahih al-Bukhari*, jld. 1, hlm. 137."
+          "text": "*Sahih al-Bukhārī*, jld. 1, hlm. 137."
         },
         {
           "id": 16,
@@ -479,11 +479,11 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 19,
-          "text": "Ibnu Sa'ad, *Tabaqat Ibnu Sa'ad*, jld. 7, hlm. 96."
+          "text": "Ibnu Sa‘d, *Tabaqat Ibnu Sa‘d*, jld. 7, hlm. 96."
         },
         {
           "id": 20,
-          "text": "Ibnu Hajar, *Tahzib al-Tahzib*, jld. 1, hlm. 173; jld. 8, hlm. 424."
+          "text": "Ibnu Hajar, *Tahzib al-Tahdhīb*, jld. 1, hlm. 173; jld. 8, hlm. 424."
         },
         {
           "id": 21,
@@ -502,7 +502,7 @@ window.ALRAQAIQ_DATA = {
           "text": "Surah Sad, ayat 20.   ---"
         }
       ],
-      "summary": "BAB 1: TASBIH MENGUKUHKAN KERAJAAN\n### *(Tasbih Yang Mengukuhkan Kerajaan - تَسْبِيحٌ يَشُدُّ المُلْكَ)*\n\n* **Ringkasan Am Bab 1:**\n  Kekuasaan, kepimpinan, dan kemenangan haraki tidak akan teguh dengan kehebatan strategi semata-mata, sebaliknya berpaksi kukuh pada tasbih, istighfar, dan ketundukan sujud di hadapan Allah SWT. Meneladani Nabi Daud AS yang dianugerahkan kerajaan agung kerana sentiasa bertasbih dan bertahajud, aktivis dakwah diingatkan bahawa solat yang khusyuk dan rukuk yang panjang adalah sumber ketahanan empayar Islam.\n\n* **Intisari Subtajuk:**\n  * **• Bermula Langkah daripada Masjid:**\n    * Masjid adalah titik tolak pembinaan masyarakat Islam dan pangkalan penyatuan fikrah harakiah; meneladani langkah Rasulullah SAW memulakan pembinaan Madinah dari masjid.\n    * Melazimi masjid menghimpunkan 8 kurniaan agung menurut athar Al-Hasan bin Ali bin Abi Thalib RA:\n      1. **Ayat al-Quran yang kukuh hukumnya** (*āyah muḥkamah*).\n      2. **Sahabat yang memberi manfaat** (*akh mustafād*).\n      3. **Ilmu pengetahuan yang baharu** (*'ilm mustajad*).\n      4. **Rahmat yang dinanti-nantikan** (*raḥmah muntazharah*).\n      5. **Kalimah yang membimbing kepada petunjuk** (*kalimah tadulluh 'alā hudan*).\n      6. **Kalimah yang mencegah daripada kebinasaan** (*kalimah tarudduh 'an radan*).\n      7. **Meninggalkan dosa kerana dorongan rasa malu** (*tark al-żanb ḥayā'an*).\n      8. **Meninggalkan dosa kerana rasa takut kepada Allah SWT** (*tark al-żanb khasy-yatan*).\n    * 🔑 **Kunci Amal:** Melazimi masjid qaryah dan saf awal sebagai pangkalan penyatuan saf, tarbiah hati, dan kubu ukhuwah para da'i.\n  * **• Solat, Zikir dan Tasbih:**\n    * Amalan solat, zikir, dan tasbih merupakan bekal rohani paling utama bagi da'i dalam mengangkat kelemahan dan kefakiran dirinya di hadapan Allah.\n    * Menghayati bait Abdullah bin al-Mubarak: merebut dua rakaat dan menukar kata-kata batil kepada tasbih, serta wasiat Hasan al-Banna tentang saat hening bermunajat harian.\n    * 🔑 **Kunci Amal:** Rebut dua rakaat pada saat lapang dan tukar kalimah lagho kepada tasbih demi menyuburkan roh jihad.\n  * **• Tahap-Tahap Merealisasikan Matlamat Ubudiah:**\n    * Taujihat agung Imam al-Maududi berkenaan manhaj bertahap-tahap (*al-tadarruj*) Rasulullah SAW dalam merealisasikan ubudiah di muka bumi:\n      1. **Menanam & Memantapkan Keimanan (Akidah):** Menyeru manusia kepada iman dan memancangkannya kukuh di dalam hati sebelum sebarang tuntutan lain.\n      2. **Tarbiah Ketaatan Jiwa (Islam, Takwa & Ihsan):** Membina ketaatan praktikal, kebersihan akhlak, dan kecintaan serta kesetiaan mutlak kepada Allah.\n      3. **Menegakkan Sistem Soleh & Meruntuhkan Jahiliah:** Menggerakkan amal tersusun berasaskan syariat Ilahi bagi menggantikan sistem kebatilan.\n      4. **Penyempurnaan Adab & Syiar Zahir:** Mengatur penampilan luaran dan tatatertib sopan—ibarat meleburkan emas sebelum mencetaknya menjadi dinar, dan melatih perajurit sebelum memakaikan pakaian seragam.\n    * 🔑 **Kunci Amal:** Utamakan pembinaan akidah dan kebersihan jiwa kader sebelum mengejar simbol zahir dan retorik kekuasaan.\n  * **• Sahutlah Seruan Nabimu SAW:**\n    * Menyuburkan jiwa dengan zikir dan doa harian; bukan zikir lisan yang kosong, tetapi zikir yang menghidupkan muraqabah.\n    * Solat fardhu berjemaah di masjid adalah nadi utama yang membezakan pejuang ikhlas dengan penuntut keselesaan duniawi.\n    * 🔑 **Kunci Amal:** Hidupkan doa dan wirid harian sebagai perisai muraqabah daripada penyakit lena dan lalai.\n  * **• Keutamaan Golongan Terdahulu Menjaga Solat:**\n    * Menyorot teladan para sahabat dan tabi'in (seperti Sa'id bin al-Musayab yang tidak pernah terlepas takbiratul ihram selama 40 tahun).\n    * Tangisan para salaf tatkala terlepas solat berjemaah mencerminkan kepekaan hati yang hidup.\n    * 🔑 **Kunci Amal:** Pelihara takbiratul ihram solat berjemaah dan rasai kerugian jiwa tatkala terlepas saf pertama.\n  * **• Dakwah yang Menimba Pengajaran daripada Nabi Daud AS:**\n    * Rahsia kekuatan kerajaan Nabi Daud AS ialah baginda seorang raja yang sentiasa merintih (*awwāb*), banyak bertasbih, dan bangun pada sebahagian malam.\n    * Amaran keras terhadap \"syaitan kelalaian\" yang cuba mencuri waktu-waktu sujud seorang da'i di sebalik kesibukan kerja-kerja teknikal harakah.\n    * 🔑 **Kunci Amal:** Sandarkan keteguhan kuasa dan pengaruh dakwah kepada kehebatan munajat, tasbih, dan sujud kepada Allah SWT.\n\n---"
+      "summary": "BAB 1: TASBIH MENGUKUHKAN KERAJAAN\n### *(Tasbih Yang Mengukuhkan Kerajaan - تَسْبِيحٌ يَشُدُّ المُلْكَ)*\n\n* **Ringkasan Am Bab 1:**\n  Kekuasaan, kepimpinan, dan kemenangan haraki tidak akan teguh dengan kehebatan strategi semata-mata, sebaliknya berpaksi kukuh pada tasbih, istighfar, dan ketundukan sujud di hadapan Allah SWT. Meneladani Nabi Daud AS yang dianugerahkan kerajaan agung kerana sentiasa bertasbih dan bertahajud, aktivis dakwah diingatkan bahawa solat yang khusyuk dan rukuk yang panjang adalah sumber ketahanan empayar Islam.\n\n* **Intisari Subtajuk:**\n  * **• Bermula Langkah daripada Masjid:**\n    * Masjid adalah titik tolak pembinaan masyarakat Islam dan pangkalan penyatuan fikrah harakiah; meneladani langkah Rasulullah SAW memulakan pembinaan Madinah dari masjid.\n    * Melazimi masjid menghimpunkan 8 kurniaan agung menurut athar Al-Hasan bin Ali bin Abi Thalib RA:\n      1. **Ayat al-Quran yang kukuh hukumnya** (*āyah muḥkamah*).\n      2. **Sahabat yang memberi manfaat** (*akh mustafād*).\n      3. **Ilmu pengetahuan yang baharu** (*'ilm mustajad*).\n      4. **Rahmat yang dinanti-nantikan** (*raḥmah muntazharah*).\n      5. **Kalimah yang membimbing kepada petunjuk** (*kalimah tadulluh 'alā hudan*).\n      6. **Kalimah yang mencegah daripada kebinasaan** (*kalimah tarudduh 'an radan*).\n      7. **Meninggalkan dosa kerana dorongan rasa malu** (*tark al-żanb ḥayā'an*).\n      8. **Meninggalkan dosa kerana rasa takut kepada Allah SWT** (*tark al-żanb khasy-yatan*).\n    * 🔑 **Kunci Amal:** Melazimi masjid qaryah dan saf awal sebagai pangkalan penyatuan saf, tarbiah hati, dan kubu ukhuwah para da‘i.\n  * **• Solat, Zikir dan Tasbih:**\n    * Amalan solat, zikir, dan tasbih merupakan bekal rohani paling utama bagi da‘i dalam mengangkat kelemahan dan kefakiran dirinya di hadapan Allah.\n    * Menghayati bait Abdullah bin al-Mubārak: merebut dua rakaat dan menukar kata-kata batil kepada tasbih, serta wasiat Ḥasan al-Bannā tentang saat hening bermunajat harian.\n    * 🔑 **Kunci Amal:** Rebut dua rakaat pada saat lapang dan tukar kalimah lagho kepada tasbih demi menyuburkan roh jihad.\n  * **• Tahap-Tahap Merealisasikan Matlamat Ubudiah:**\n    * Taujihat agung Imam al-Mawdūdī berkenaan manhaj bertahap-tahap (*al-tadarruj*) Rasulullah SAW dalam merealisasikan ubudiah di muka bumi:\n      1. **Menanam & Memantapkan Keimanan (Akidah):** Menyeru manusia kepada iman dan memancangkannya kukuh di dalam hati sebelum sebarang tuntutan lain.\n      2. **Tarbiah Ketaatan Jiwa (Islam, Takwa & Ihsan):** Membina ketaatan praktikal, kebersihan akhlak, dan kecintaan serta kesetiaan mutlak kepada Allah.\n      3. **Menegakkan Sistem Soleh & Meruntuhkan Jahiliah:** Menggerakkan amal tersusun berasaskan syariat Ilahi bagi menggantikan sistem kebatilan.\n      4. **Penyempurnaan Adab & Syiar Zahir:** Mengatur penampilan luaran dan tatatertib sopan—ibarat meleburkan emas sebelum mencetaknya menjadi dinar, dan melatih perajurit sebelum memakaikan pakaian seragam.\n    * 🔑 **Kunci Amal:** Utamakan pembinaan akidah dan kebersihan jiwa kader sebelum mengejar simbol zahir dan retorik kekuasaan.\n  * **• Sahutlah Seruan Nabimu SAW:**\n    * Menyuburkan jiwa dengan zikir dan doa harian; bukan zikir lisan yang kosong, tetapi zikir yang menghidupkan muraqabah.\n    * Solat fardhu berjemaah di masjid adalah nadi utama yang membezakan pejuang ikhlas dengan penuntut keselesaan duniawi.\n    * 🔑 **Kunci Amal:** Hidupkan doa dan wirid harian sebagai perisai muraqabah daripada penyakit lena dan lalai.\n  * **• Keutamaan Golongan Terdahulu Menjaga Solat:**\n    * Menyorot teladan para sahabat dan tābi‘īn (seperti Sa‘īd bin al-Musayab yang tidak pernah terlepas takbiratul ihram selama 40 tahun).\n    * Tangisan para salaf tatkala terlepas solat berjemaah mencerminkan kepekaan hati yang hidup.\n    * 🔑 **Kunci Amal:** Pelihara takbiratul ihram solat berjemaah dan rasai kerugian jiwa tatkala terlepas saf pertama.\n  * **• Dakwah yang Menimba Pengajaran daripada Nabi Daud AS:**\n    * Rahsia kekuatan kerajaan Nabi Daud AS ialah baginda seorang raja yang sentiasa merintih (*awwāb*), banyak bertasbih, dan bangun pada sebahagian malam.\n    * Amaran keras terhadap \"syaitan kelalaian\" yang cuba mencuri waktu-waktu sujud seorang da‘i di sebalik kesibukan kerja-kerja teknikal harakah.\n    * 🔑 **Kunci Amal:** Sandarkan keteguhan kuasa dan pengaruh dakwah kepada kehebatan munajat, tasbih, dan sujud kepada Allah SWT.\n\n---"
     },
     {
       "id": 4,
@@ -522,7 +522,7 @@ window.ALRAQAIQ_DATA = {
             "**جَنَّةُ المُؤْمِنِ فِي مِحْرَابِهِ**  \n*Syurga orang yang beriman terletak di mihrabnya.* <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"Walid al-A&#39;zami, majalah *al-Tarbiah al-Islamiah*, jld. 7, hlm. 637.\">[1]</span>",
             "Sesungguhnya Allah SWT telah melimpahkan kurnia-Nya kepada manusia dengan menghalalkan pelbagai perkara yang mubah. Namun apabila orang yang beriman menghadap Tuhannya dengan kejernihan roh, kelazatan mubah itu mengecil di sampingnya. Lalu dia meninggalkan sebahagian besar daripadanya kerana bimbang mencemari kejernihan yang sedang dinikmatinya.",
             "Hal sedemikian telah dirasai oleh orang-orang beriman pada zaman dahulu, iaitu pada era kehidupan yang serba ringkas; dan ia turut dialami oleh orang-orang beriman pada hari ini, iaitu pada zaman ketamadunan moden yang serba kompleks.",
-            "Bahkan solat pada era ketamadunan hari ini jauh lebih jelas dalam mengurniakan kegembiraan. Tatkala kerumitan hidup memanjangkan tekanan ke atas manusia moden sehingga dia merasa bosan, jemu, dan resah; solat meringkaskan kehidupan tersebut kepada beberapa jam sahaja. Lalu dia dapat hidup dalam ketenangan dan kedamaian jiwa. Sekiranya teori kenisbian masa oleh Einstein mengandungi sebahagian kebenaran, maka dalam solat terkandung bahagian kebenaran tersebut, sebagaimana yang dihuraikan oleh Mustafa Sadiq al-Rafi'i:",
+            "Bahkan solat pada era ketamadunan hari ini jauh lebih jelas dalam mengurniakan kegembiraan. Tatkala kerumitan hidup memanjangkan tekanan ke atas manusia moden sehingga dia merasa bosan, jemu, dan resah; solat meringkaskan kehidupan tersebut kepada beberapa jam sahaja. Lalu dia dapat hidup dalam ketenangan dan kedamaian jiwa. Sekiranya teori kenisbian masa oleh Einstein mengandungi sebahagian kebenaran, maka dalam solat terkandung bahagian kebenaran tersebut, sebagaimana yang dihuraikan oleh Mustafa Sadiq al-Rāfi‘ī:",
             "> *“Alangkah tingginya hikmah Allah mewajibkan ke atas kita solat-solat ini di antara selang waktu dan saat-saat tertentu; agar roh sentiasa sama ada bersambung atau bersiap sedia untuk bersambung dengan Allah. Orang yang paling lemah sekalipun tidak akan berasa sukar—bersama roh agama ini—untuk mengawal dirinya apabila menyedari bahawa sebentar lagi dia akan menghadap Tuhannya, lalu dia berasa takut untuk berdiri di hadapan-Nya dalam keadaan bersalah atau berdosa. Kemudian, apabila dia berjaya mengawal dirinya sehingga selesai menunaikan fardu tersebut, dia teringat pula bahawa selepas itu ada solat fardu yang lain, dan jaraknya hanyalah beberapa jam sahaja.*\n>\n> *Oleh itu, dia sentiasa berada dalam keazaman jiwa dan kesucian hati sepanjang umurnya di atas satu acuan yang tetap, tidak bertukar dan tidak berubah. Seolah-olah seluruh umurnya—walau sepanjang mana sekalipun—hanyalah amalan selama beberapa jam sahaja.”* <span class=\"fn-ref\" data-fn-id=\"2\" role=\"button\" tabindex=\"0\" title=\"Mustafa Sadiq al-Rafi&#39;i, *Wahy al-Qalam*, jld. 1, hlm. 359–364.\">[2]</span>",
             "Panjangnya usia kehidupan manusia itu bersifat relatif.",
             "Bagi orang jahiliah, masa terasa amat panjang, menakutkan, dan gelap-gelita. Namun bagi orang yang mendirikan solat, ia terasa singkat, mudah, dan bercahaya. Kehidupan orang jahiliah diselubungi kejumudan yang berterusan. Sebaliknya, kehidupan orang yang solat sentiasa bergerak aktif; sama ada menambah kebenaran ataupun memperbetul kesilapan.",
@@ -534,20 +534,20 @@ window.ALRAQAIQ_DATA = {
             "Apabila engkau membaca ayat: *(Tunjukkanlah kami jalan yang lurus; iaitu jalan orang-orang yang Engkau kurniakan nikmat kepada mereka, bukan jalan mereka yang dimurkai dan bukan pula jalan mereka yang sesat);* engkau menghayati pada setiap rakaat akan salah satu daripada tiga golongan ini. Engkau mengkhususkan setiap rakaat bagi tokoh yang tergolong dalam kumpulan tersebut pada zaman atau negeri tertentu, lalu dalam rakaat-rakaatmu pada hari itu engkau seolah-olah menjelajah ke seluruh pelusuk dunia Islam serta menyingkap kembali seluruh sejarahnya.",
             "Dalam satu rakaat, engkau mengingati Nabi SAW dan para sahabat Baginda yang suci murni RA sebagai contoh bagi golongan yang diberikan nikmat oleh Allah SWT; dan engkau mengingati Abu Jahal dan Musailamah al-Kazzab sebagai contoh bagi golongan yang dimurkai dan sesat.",
             "Dalam rakaat yang lain, engkau mengingati Nabi Hud AS dan Nabi Saleh AS sebagai contoh bagi mereka yang dikurniakan nikmat; serta kaum 'Ad dan Thamud daripada kalangan mereka yang dibinasakan.",
-            "Dalam rakaat yang lain pula, engkau mengingati al-Hasan al-Basri, Ibnu Sirin, dan Ibnu al-Musayib daripada kalangan mereka yang diberikan nikmat; serta golongan murtad, al-Jahm bin Safwan, dan al-Ja'd bin Dirham daripada kalangan mereka yang sesat terkapai-kapai.",
+            "Dalam rakaat yang lain pula, engkau mengingati al-Ḥasan al-Baṣrī, Ibnu Sirin, dan Ibnu al-Musayib daripada kalangan mereka yang diberikan nikmat; serta golongan murtad, al-Jahm bin Safwan, dan al-Ja'd bin Dirham daripada kalangan mereka yang sesat terkapai-kapai.",
             "Dalam rakaat yang lain, engkau mengingati Imam Ahmad bin Hanbal bersama kelompok ahli hadis yang dipimpin taufik; serta Bisyr al-Marisi dan Ibnu Abi Daud daripada kalangan golongan yang zalim.",
-            "Dalam rakaat yang lain, engkau mengingati Ibnu Taimiyah, Ibnu al-Qayyim, dan Ibnu al-Jauzi daripada kalangan tokoh pembaharu (*muslihin*); serta golongan penganut *wahdatul wujud*, fana khayalan, ucapan melampau (*syathahat*), dan bid'ah daripada kalangan pemalsu agama.",
-            "Dalam rakaat yang lain, engkau mengingati Imam Hasan al-Banna, Abdul Qadir 'Audah, dan Sayid Qutb, serta keteguhan mereka mendepani para thaghut yang sombong menindas.",
+            "Dalam rakaat yang lain, engkau mengingati Ibnu Taimiyah, Ibnu al-Qayyim, dan Ibnu al-Jawzī daripada kalangan tokoh pembaharu (*muslihin*); serta golongan penganut *wahdatul wujud*, fana khayalan, ucapan melampau (*syathahat*), dan bid‘ah daripada kalangan pemalsu agama.",
+            "Dalam rakaat yang lain, engkau mengingati Imam Ḥasan al-Bannā, Abdul Qadir 'Audah, dan Sayyid Quṭb, serta keteguhan mereka mendepani para thaghut yang sombong menindas.",
             "Dengan cara ini, engkau benar-benar memikirkan solatmu—kerana seseorang insan tidak memperoleh bahagian daripada solatnya melainkan apa yang difahaminya. Engkau memperbaharui janjimu bersama generasi orang-orang beriman, serta menolak golongan perosak. Itulah hakikat pergerakan iman, kerana keimanan yang hakiki tidak akan mengambil kesetiaanmu melainkan ia turut meninggalkanmu di atas prinsip berlepas diri (*al-mufashalah*)."
           ],
           "footnotes": [
             {
               "id": 1,
-              "text": "Walid al-A'zami, majalah *al-Tarbiah al-Islamiah*, jld. 7, hlm. 637."
+              "text": "Walid al-A‘ẓamī, majalah *al-Tarbiyah al-Islāmiyyah*, jld. 7, hlm. 637."
             },
             {
               "id": 2,
-              "text": "Mustafa Sadiq al-Rafi'i, *Wahy al-Qalam*, jld. 1, hlm. 359–364."
+              "text": "Mustafa Sadiq al-Rāfi‘ī, *Wahy al-Qalam*, jld. 1, hlm. 359–364."
             },
             {
               "id": 3,
@@ -566,13 +566,13 @@ window.ALRAQAIQ_DATA = {
             "**يَا رِجَالَ اللَّيْلِ جِدُّوا**  \n**رُبَّ صَوْتٍ لاَ يُرَدُّ**  \n*Wahai perwira-perwira malam, bersungguh-sungguhlah!*  \n*Betapa banyak doa yang tidak akan ditolak.*",
             "**مَا يَقُومُ اللَّيْلَ إِلاَّ**  \n**مَنْ لَهُ عَزْمٌ وَجِدُّ**  \n*Tidak akan bangun mendirikan malam melainkan*  \n*insan yang memiliki keazaman dan kesungguhan.*",
             "Sesungguhnya ia benar-benar suatu madrasah; yang melaluinya sahaja para anggotanya mampu menyalakan obor semangat mereka, lalu memancarkan cahaya ke segenap pelusuk alam yang telah diselubungi kegelapan jahiliah.",
-            "Inilah pengalaman penyair Muhammad Iqbal yang diringkaskannya seraya berkata:",
+            "Inilah pengalaman penyair Muḥammad Iqbāl yang diringkaskannya seraya berkata:",
             "**نَائِحٌ وَاللَّيْلُ سَاجٍ سَادِلُ**  \n**يَهْجَعُ النَّاسُ وَدَمْعِي هَاطِلُ**  \n*Aku merintih menangis ketika malam hening melabuhkan tirainya,*  \n*manusia sedang nyenyak tidur sedang air mataku mencurah-curah.*",
             "**تَصْطَلِي رُوحِي بِحُزْنٍ وَأَلَمْ**  \n**وِرْدُ «يَا قَيُّومُ» أُنْسِي فِي الظُّلَمْ**  \n*Rohku membara dengan kedukaan dan keperitan,*  \n*wirid «Ya Qayyum» menjadi penemanku dalam kegelapan.*",
             "**أَنَا كَالشَّمْعِ دُمُوعِي غُسْلِي**  \n**فِي ظَلاَمِ اللَّيْلِ أُذْكِي شُعَلِي**  \n*Aku ibarat lilin, titisan lelehan air mataku membasuh diriku,*  \n*dalam kepekatan malam kunyalakan apiku.*",
             "**مَحْفِلُ النَّاسِ بِنُورِي يُشْرِقُ**  \n**أَنْشُرُ النُّورَ وَنَفْسِي أُحْرَقُ**  \n*Perhimpunan manusia berseri-seri dengan cahayaku,*  \n*aku menyebarkan cahaya sedang diriku sendiri terbakar lebur.* <span class=\"fn-ref\" data-fn-id=\"4\" role=\"button\" tabindex=\"0\" title=\"Muhammad Iqbal, *Diwan al-Asrar wa al-Rumuz*, hlm. 79.\">[4]</span>",
             "Gerakan dakwah Islam pada hari ini tidak akan mampu melonjak naik melainkan para pendakwahnya menyalakan obor mereka pada waktu malam; dan cahayanya tidak akan bersinar menyinari kegelapan jahiliah kurun kedua puluh ini selagi mana lidah mereka tidak basah berzikir dengan seruan: *(Ya Qayyum)*.",
-            "Kita tidak menuturkan perkara ini buat kali pertama, bahkan ia merupakan wasiat Imam Hasan al-Banna ketika berbicara kepada para pendakwah seraya berkata:",
+            "Kita tidak menuturkan perkara ini buat kali pertama, bahkan ia merupakan wasiat Imam Ḥasan al-Bannā ketika berbicara kepada para pendakwah seraya berkata:",
             "> *“Minit-minit malam itu amat berharga, maka janganlah kamu menjatuhkan harganya dengan kelalaian.”* <span class=\"fn-ref\" data-fn-id=\"5\" role=\"button\" tabindex=\"0\" title=\"Majalah *al-Da&#39;wah*, keluaran lama, bil. 63.\">[5]</span>",
             "Adakah kita enggan mengembalikan pembawaan generasi awal, ataupun kita telah terpedaya dengan ijtihad baharu yang membawa kepada sikap memudah-mudahkan dan malas?",
             "Sesungguhnya ketentuan di sisi Allah SWT tidak sekali-kali akan bertukar; kitalah yang telah memurahkan minit-minit yang bernilai tinggi ini dengan kelalaian, lalu bebanan kerugian menjadi berat, dan Allah tidak menjadikan urusan kita mudah.",
@@ -584,11 +584,11 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 4,
-              "text": "Muhammad Iqbal, *Diwan al-Asrar wa al-Rumuz*, hlm. 79."
+              "text": "Muḥammad Iqbāl, *Diwan al-Asrar wa al-Rumuz*, hlm. 79."
             },
             {
               "id": 5,
-              "text": "Majalah *al-Da'wah*, keluaran lama, bil. 63."
+              "text": "Majalah *al-Da‘wah*, keluaran lama, bil. 63."
             }
           ],
           "summary": "### *(Tokoh-Tokoh Madrasah Malam)*\n\n* Gambaran qiamullail para pejuang Islam sepanjang zaman; bagaimana mereka membelah malam dengan tilawah, tangisan taubat, dan rintihan hajat.\n    * Kemenangan dakwah bukan diukur pada banyaknya risalah dicetak, tetapi anugerah Allah yang diletakkan di tangan aktivis yang melazimi madrasah malam.\n    * 🔑 **Kunci Amal:** Teladani disiplin tokoh salaf yang sentiasa menghidupkan sepertiga malam dengan rukuk, sujud, dan titisan air mata taubat."
@@ -597,7 +597,7 @@ window.ALRAQAIQ_DATA = {
           "id": "c4_s2",
           "title": "Menggapai Hasil Citra Madrasah Malam",
           "paragraphs": [
-            "Mempelajari keikhlasan dan menelanjangi angan-angan duniawi yang dusta merupakan kurniaan paling berharga daripada Madrasah Malam, sebagaimana yang diungkapkan oleh Walid al-A'zami; dan itulah perkara yang wajib ditekankan serta diperdalamkan oleh tarbiah kita dalam jiwa.",
+            "Mempelajari keikhlasan dan menelanjangi angan-angan duniawi yang dusta merupakan kurniaan paling berharga daripada Madrasah Malam, sebagaimana yang diungkapkan oleh Walid al-A‘ẓamī; dan itulah perkara yang wajib ditekankan serta diperdalamkan oleh tarbiah kita dalam jiwa.",
             "Beliau bermadah—dan benar sekali apa yang diucapkannya:",
             "**يَا لَيْلُ قِيَامُكَ مَدْرَسَةٌ**  \n**فِيهَا القُرْآنُ يُدَرِّسُنِي**  \n*Wahai malam, qiammu merupakan sebuah madrasah,*  \n*di dalamnya al-Quran mengajarku.*",
             "**مَعْنَى الإِخْلاَصِ فَأَلْزَمُهُ**  \n**نَهْجاً بِالجَنَّةِ يَجْلِسُنِي**  \n*Pengertian ikhlas, lalu aku melaziminya*  \n*sebagai pedoman jalan yang mendudukkanku di syurga.*",
@@ -605,14 +605,14 @@ window.ALRAQAIQ_DATA = {
             "**مِثْلَ الحِرْبَاءِ تَلَوُّنُهَا**  \n**بِالإِثْمِ تُحَاوِلُ تَطْمِسُنِي**  \n*Ibarat sesumpah yang bertukar warnanya,*  \n*ia cuba memadamkanku dengan dosa.*",
             "**فَأُبَاعِدُهَا وَأُعَانِدُهَا**  \n**وَأُرَاقِبُهَا تَهْجُسُنِي**  \n*Maka aku menjauhinya dan menentangnya,*  \n*serta mengawasinya tatkala ia membisikkan godaan.*",
             "**فَأَشُدُّ القَلْبَ بِخَالِقِهِ**  \n**وَالذِّكْرُ الدَّائِمُ يَحْرُسُنِي**  \n*Lalu kupautkan hati kepada Penciptanya,*  \n*dan zikir yang berterusan menjadi pengawalku.* <span class=\"fn-ref\" data-fn-id=\"6\" role=\"button\" tabindex=\"0\" title=\"Walid al-A&#39;zami, *Aghani al-Ma&#39;rakah*, hlm. 38.\">[6]</span>",
-            "Lebih daripada itu, sesiapa yang ditarbiah dalam Madrasah Malam akan memberi kesan mendalam kepada generasi selepasnya selagi mana yang dikehendaki oleh Allah SWT. Sebaliknya, orang yang tercicir daripadanya akan menjadi insan yang kering-kontang lagi keras, yang menjadikan hati orang yang memandangnya turut membatu. Buktinya dapat dilihat pada pandangan Bisyr bin al-Harith al-Hafi rahimahullah sejak zaman silam, yang menyaksikan hakikat ini lalu membimbingmu kepadanya dengan berkata:",
+            "Lebih daripada itu, sesiapa yang ditarbiah dalam Madrasah Malam akan memberi kesan mendalam kepada generasi selepasnya selagi mana yang dikehendaki oleh Allah SWT. Sebaliknya, orang yang tercicir daripadanya akan menjadi insan yang kering-kontang lagi keras, yang menjadikan hati orang yang memandangnya turut membatu. Buktinya dapat dilihat pada pandangan Bisyr bin al-Harith al-Hafi raḥimahullāh sejak zaman silam, yang menyaksikan hakikat ini lalu membimbingmu kepadanya dengan berkata:",
             "> *“Cukuplah bagimu bukti bahawa ada golongan manusia yang telah mati namun hati menjadi hidup dengan mengingati mereka; dan ada pula golongan manusia yang masih hidup namun hati menjadi keras membatu dengan melihat mereka.”*",
             "Bagaimanakah keadaan itu tidak berlaku, andai kata malam generasi terdahulu sentiasa diisi dengan kesedaran sedangkan malam orang selain mereka dihabiskan dengan tidur lelap? Dan siang generasi terdahulu sarat dengan kesungguhan, sedangkan siang orang selain mereka dipenuhi dengan melayan syahwat?"
           ],
           "footnotes": [
             {
               "id": 6,
-              "text": "Walid al-A'zami, *Aghani al-Ma'rakah*, hlm. 38."
+              "text": "Walid al-A‘ẓamī, *Aghani al-Ma'rakah*, hlm. 38."
             }
           ],
           "summary": "### *(Menggapai Hasil Citra Madrasah Malam)*\n\n* Madrasah malam mengurniakan mutiara keikhlasan dan menelanjangi tipu daya angan-angan duniawi yang memperdayakan da'i ibarat sesumpah yang bertukar warna.\n    * Menghayati bait syair *Yā laylu qiyāmuka madrasah*; qiamullail melahirkan jiwa yang hidup yang mampu memancarkan kesan tarbiah kepada hati insan lain.\n    * 🔑 **Kunci Amal:** Tuai hasil didikan madrasah malam dalam bentuk akhlak yang luhur, ketajaman bashirah, dan wibawa kepimpinan di siang hari."
@@ -621,10 +621,10 @@ window.ALRAQAIQ_DATA = {
           "id": "c4_s3",
           "title": "Adakah Burung Merpati Mendahuluimu?",
           "paragraphs": [
-            "Sesungguhnya kelembutan hati seorang fakih yang zuhud, Abu Sahl al-Su'luki rahimahullah terpancar jelas melalui celaan beliau terhadap dirinya sendiri, ketika beliau bermadah:",
+            "Sesungguhnya kelembutan hati seorang fakih yang zuhud, Abu Sahl al-Su'luki raḥimahullāh terpancar jelas melalui celaan beliau terhadap dirinya sendiri, ketika beliau bermadah:",
             "**أَنَامُ عَلَى سَهْوٍ وَتَبْكِي الحَمَائِمُ**  \n**وَلَيْسَ لَهَا جُرْمٌ وَمِنِّي الجَرَائِمُ**  \n*Aku tidur dalam kelalaian sedang burung merpati menangis mendayu-dayu,*  \n*padahal ia tiada dosa, sedang daripadakulah berlakunya kemungkaran.*",
             "**كَذَبْتُ لَعَمْرُ اللهِ لَوْ كُنْتُ عَاقِلاً**  \n**لَمَا سَبَقَتْنِي بِالبُكَاءِ الحَمَائِمُ**  \n*Demi Allah aku berdusta! Kalaulah aku ini berakal waras,*  \n*tidak mungkin burung merpati mendahuluiku meratap menangis.* <span class=\"fn-ref\" data-fn-id=\"7\" role=\"button\" tabindex=\"0\" title=\"Al-Subki, *Tabaqat al-Syafi&#39;iyah*, jld. 3, hlm. 171.\">[7]</span>",
-            "Sesungguhnya dosa itu tidak dapat dibersihkan melainkan dengan titisan air mata, dan keberanian itu disiram dengan tangisan pada waktu malam. Sejarah Islam tidak mengenali para tokohnya melainkan dengan sifat sedemikian. Benarlah bait-bait Ibnu al-Qayyim rahimahullah ketika menggambarkan perihal mereka:",
+            "Sesungguhnya dosa itu tidak dapat dibersihkan melainkan dengan titisan air mata, dan keberanian itu disiram dengan tangisan pada waktu malam. Sejarah Islam tidak mengenali para tokohnya melainkan dengan sifat sedemikian. Benarlah bait-bait Ibnu al-Qayyim raḥimahullāh ketika menggambarkan perihal mereka:",
             "**يُحْيُونَ لَيْلَهُمُ بِطَاعَةِ رَبِّهِمْ**  \n**بِتِلاَوَةٍ ، وَتَضَرُّعٍ ، وَسُؤَالِ**  \n*Mereka menghidupkan malam mereka dengan mentaati Tuhan mereka,*  \n*dengan tilawah al-Quran, ketundukan doa, dan permohonan hajat.*",
             "**وَعُيُونُهُمْ تَجْرِي بِفَيْضِ دُمُوعِهِمْ**  \n**مِثْلَ انْهِمَالِ الوَابِلِ الهَطَّالِ**  \n*Mata mereka mengalirkan limpahan air mata,*  \n*laksana curahan hujan lebat yang mencurah-curah.*",
             "**فِي اللَّيْلِ رُهْبَانٌ ، وَعِنْدَ جِهَادِهِمْ**  \n**لِعَدُوِّهِمْ مِنْ أَشْجَعِ الأَبْطَالِ**  \n*Pada waktu malam mereka ibarat rahib yang khusyuk, dan ketika berjihad*  \n*menentang musuh, mereka tergolong dalam kalangan perwira yang paling berani.*",
@@ -659,11 +659,11 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 10,
-              "text": "Walid al-A'zami, majalah *al-Tarbiah al-Islamiah*, jld. 7, hlm. 636."
+              "text": "Walid al-A‘ẓamī, majalah *al-Tarbiyah al-Islāmiyyah*, jld. 7, hlm. 636."
             },
             {
               "id": 11,
-              "text": "Walid al-A'zami, *Aghani al-Ma'rakah*, hlm. 94.   ---"
+              "text": "Walid al-A‘ẓamī, *Aghani al-Ma'rakah*, hlm. 94.   ---"
             }
           ],
           "summary": "### *(Adakah Burung Merpati Mendahuluimu?)*\n\n* Refleksi mendalam daripada bait penyair: Malunya seorang da'i apabila burung merpati telah bangun bertasbih pada waktu fajar menyingsing, sedangkan manusia yang memikul risalah dakwah masih lena dibalut kehangatan selimut.\n    * Bangun bertahajud menuntut pengorbanan hawa nafsu dan latihan mujahadah yang berterusan.\n\n    * 🔑 **Kunci Amal:** Bangun mendahului kicauan burung di waktu sahur untuk beristighfar dan bertasbih memuji kebesaran Allah SWT.\n---"
@@ -672,11 +672,11 @@ window.ALRAQAIQ_DATA = {
       "footnotes": [
         {
           "id": 1,
-          "text": "Walid al-A'zami, majalah *al-Tarbiah al-Islamiah*, jld. 7, hlm. 637."
+          "text": "Walid al-A‘ẓamī, majalah *al-Tarbiyah al-Islāmiyyah*, jld. 7, hlm. 637."
         },
         {
           "id": 2,
-          "text": "Mustafa Sadiq al-Rafi'i, *Wahy al-Qalam*, jld. 1, hlm. 359–364."
+          "text": "Mustafa Sadiq al-Rāfi‘ī, *Wahy al-Qalam*, jld. 1, hlm. 359–364."
         },
         {
           "id": 3,
@@ -684,15 +684,15 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 4,
-          "text": "Muhammad Iqbal, *Diwan al-Asrar wa al-Rumuz*, hlm. 79."
+          "text": "Muḥammad Iqbāl, *Diwan al-Asrar wa al-Rumuz*, hlm. 79."
         },
         {
           "id": 5,
-          "text": "Majalah *al-Da'wah*, keluaran lama, bil. 63."
+          "text": "Majalah *al-Da‘wah*, keluaran lama, bil. 63."
         },
         {
           "id": 6,
-          "text": "Walid al-A'zami, *Aghani al-Ma'rakah*, hlm. 38."
+          "text": "Walid al-A‘ẓamī, *Aghani al-Ma'rakah*, hlm. 38."
         },
         {
           "id": 7,
@@ -708,14 +708,14 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 10,
-          "text": "Walid al-A'zami, majalah *al-Tarbiah al-Islamiah*, jld. 7, hlm. 636."
+          "text": "Walid al-A‘ẓamī, majalah *al-Tarbiyah al-Islāmiyyah*, jld. 7, hlm. 636."
         },
         {
           "id": 11,
-          "text": "Walid al-A'zami, *Aghani al-Ma'rakah*, hlm. 94.   ---"
+          "text": "Walid al-A‘ẓamī, *Aghani al-Ma'rakah*, hlm. 94.   ---"
         }
       ],
-      "summary": "BAB 2: MINIT-MINIT YANG BERHARGA\n### *(Syurga Orang yang Beriman Berada di Mihrabnya - الدَّقَائِقُ الغَالِيَةُ)*\n\n* **Ringkasan Am Bab 2:**\n  Waktu sepertiga malam terakhir (waktu sahur) adalah \"minit-minit emas\" yang menjadi pemutus darjat di sisi Allah Taala. Kemenangan dakwah pada siang hari ditentukan oleh air mata munajat para pendakwah pada malam hari. Barang siapa yang gagal menakluk tilam tidurnya pada waktu malam, dia pasti tewas berhadapan dengan gelombang musuh pada siang hari.\n\n* **Intisari Subtajuk:**\n  * **• Tokoh-Tokoh Madrasah Malam:**\n    * Gambaran qiamullail para pejuang Islam sepanjang zaman; bagaimana mereka membelah malam dengan tilawah, tangisan taubat, dan rintihan hajat.\n    * Kemenangan dakwah bukan diukur pada banyaknya risalah dicetak, tetapi anugerah Allah yang diletakkan di tangan aktivis yang melazimi madrasah malam.\n    * 🔑 **Kunci Amal:** Teladani disiplin tokoh salaf yang sentiasa menghidupkan sepertiga malam dengan rukuk, sujud, dan titisan air mata taubat.\n  * **• Menggapai Hasil Citra Madrasah Malam:**\n    * Madrasah malam mengurniakan mutiara keikhlasan dan menelanjangi tipu daya angan-angan duniawi yang memperdayakan da'i ibarat sesumpah yang bertukar warna.\n    * Menghayati bait syair *Yā laylu qiyāmuka madrasah*; qiamullail melahirkan jiwa yang hidup yang mampu memancarkan kesan tarbiah kepada hati insan lain.\n    * 🔑 **Kunci Amal:** Tuai hasil didikan madrasah malam dalam bentuk akhlak yang luhur, ketajaman bashirah, dan wibawa kepimpinan di siang hari.\n  * **• Adakah Burung Merpati Mendahuluimu?:**\n    * Refleksi mendalam daripada bait penyair: Malunya seorang da'i apabila burung merpati telah bangun bertasbih pada waktu fajar menyingsing, sedangkan manusia yang memikul risalah dakwah masih lena dibalut kehangatan selimut.\n    * Bangun bertahajud menuntut pengorbanan hawa nafsu dan latihan mujahadah yang berterusan.\n\n    * 🔑 **Kunci Amal:** Bangun mendahului kicauan burung di waktu sahur untuk beristighfar dan bertasbih memuji kebesaran Allah SWT.\n---"
+      "summary": "BAB 2: MINIT-MINIT YANG BERHARGA\n### *(Syurga Orang yang Beriman Berada di Mihrabnya - الدَّقَائِقُ الغَالِيَةُ)*\n\n* **Ringkasan Am Bab 2:**\n  Waktu sepertiga malam terakhir (waktu sahur) adalah \"minit-minit emas\" yang menjadi pemutus darjat di sisi Allah Taala. Kemenangan dakwah pada siang hari ditentukan oleh air mata munajat para pendakwah pada malam hari. Barang siapa yang gagal menakluk tilam tidurnya pada waktu malam, dia pasti tewas berhadapan dengan gelombang musuh pada siang hari.\n\n* **Intisari Subtajuk:**\n  * **• Tokoh-Tokoh Madrasah Malam:**\n    * Gambaran qiamullail para pejuang Islam sepanjang zaman; bagaimana mereka membelah malam dengan tilawah, tangisan taubat, dan rintihan hajat.\n    * Kemenangan dakwah bukan diukur pada banyaknya risalah dicetak, tetapi anugerah Allah yang diletakkan di tangan aktivis yang melazimi madrasah malam.\n    * 🔑 **Kunci Amal:** Teladani disiplin tokoh salaf yang sentiasa menghidupkan sepertiga malam dengan rukuk, sujud, dan titisan air mata taubat.\n  * **• Menggapai Hasil Citra Madrasah Malam:**\n    * Madrasah malam mengurniakan mutiara keikhlasan dan menelanjangi tipu daya angan-angan duniawi yang memperdayakan da‘i ibarat sesumpah yang bertukar warna.\n    * Menghayati bait syair *Yā laylu qiyāmuka madrasah*; qiamullail melahirkan jiwa yang hidup yang mampu memancarkan kesan tarbiah kepada hati insan lain.\n    * 🔑 **Kunci Amal:** Tuai hasil didikan madrasah malam dalam bentuk akhlak yang luhur, ketajaman bashirah, dan wibawa kepimpinan di siang hari.\n  * **• Adakah Burung Merpati Mendahuluimu?:**\n    * Refleksi mendalam daripada bait penyair: Malunya seorang da‘i apabila burung merpati telah bangun bertasbih pada waktu fajar menyingsing, sedangkan manusia yang memikul risalah dakwah masih lena dibalut kehangatan selimut.\n    * Bangun bertahajud menuntut pengorbanan hawa nafsu dan latihan mujahadah yang berterusan.\n\n    * 🔑 **Kunci Amal:** Bangun mendahului kicauan burung di waktu sahur untuk beristighfar dan bertasbih memuji kebesaran Allah SWT.\n---"
     },
     {
       "id": 5,
@@ -756,7 +756,7 @@ window.ALRAQAIQ_DATA = {
             "Sekiranya syaitan gagal memperoleh gunting tersebut dan terlepas peluang untuk melakukan serangan mengejut, syaitan akan berpuas hati dengan memegang hujung tali lalu menguraikan jalinan benangnya sedikit demi sedikit secara bertahap-tahap. Syaitan membisikkan pelbagai dakwaan kosong (*al-da'awa*) ke dalam jiwa orang yang langkah awalnya telah bengkok, serta memperlihatkan kepadanya bahawa kebaikan dan amalannya yang sedikit itu seolah-olah sudah amat banyak; sehinggalah dia dikuasai oleh rasa tertipu, takabur, dan bongkak, lalu akhirnya dia tersungkur binasa.",
             "Simpulan jerangkap syaitan yang kedua ini telah dikesan oleh seorang lagi tokoh salafussoleh, lalu beliau menyifatkannya sebagai amaran kepada kita seraya berkata:",
             "> *“Hanyasanya segala dakwaan kosong itu lahir daripada kerosakan pada langkah permulaan. Sesiapa yang benar permulaannya, nescaya benar kesudahannya; dan sesiapa yang rosak permulaannya, kemungkinan besar dia akan binasa.”*",
-            "Bahkan kebiasaannya dia pasti binasa. Sesungguhnya bangunan permulaan itu mesti ditegakkan di atas landasan keikhlasan mutlak (*al-tajarrod*). Sekiranya dia diharamkan daripada kejernihan ikhlas sejak awal lagi, binaannya akan sentiasa bergoyang walau setinggi mana pun ia menjulang. Bahkan bahaya yang paling besar ke atasnya pada hakikatnya ialah apabila binaan itu mula menjulang tinggi; kerana dia akan segera condong dan terpesong setiap kali mendengar seruan bid'ah atau ajakan mengejar habuan harta. Hal ini kerana sifat syaitan itu sentiasa menghias-hiaskan bid'ah agar kelihatan indah, serta mengambil peluang pada saat kesempitan untuk menggoda.",
+            "Bahkan kebiasaannya dia pasti binasa. Sesungguhnya bangunan permulaan itu mesti ditegakkan di atas landasan keikhlasan mutlak (*al-tajarrod*). Sekiranya dia diharamkan daripada kejernihan ikhlas sejak awal lagi, binaannya akan sentiasa bergoyang walau setinggi mana pun ia menjulang. Bahkan bahaya yang paling besar ke atasnya pada hakikatnya ialah apabila binaan itu mula menjulang tinggi; kerana dia akan segera condong dan terpesong setiap kali mendengar seruan bid‘ah atau ajakan mengejar habuan harta. Hal ini kerana sifat syaitan itu sentiasa menghias-hiaskan bid‘ah agar kelihatan indah, serta mengambil peluang pada saat kesempitan untuk menggoda.",
             "Sekiranya tokoh soleh ini bersikap berhati-hati dengan hanya menyebut kemungkinan menggunakan perkataan *'kemungkinan besar'* (*rubbama*), dan sekiranya kita turut berhati-hati dengan memadai menggunakan perkataan *'pada kebiasaannya'*, maka seorang tokoh ketiga telah menegaskannya secara muktamad seraya berkata:",
             "> *“Sesiapa yang tidak benar pada awal keazamannya, dia tidak akan selamat pada kesudahan nasibnya.”*",
             "Kenyataan ini bukanlah bermakna beliau melupakan kehendak (*masyi'ah*) Allah SWT yang memberi hidayah dan menetapkan pendirian sesiapa yang dipilih-Nya. Namun beliau sedang berbicara berdasarkan pengalamannya dalam bidang tarbiah, serta membentangkan laporan daripada hasil semakan dan penelitiannya terhadap keadaan orang-orang yang dikenalinya.",
@@ -775,15 +775,15 @@ window.ALRAQAIQ_DATA = {
             "Ia merupakan *'niat yang bebas'* (*al-niyah al-hurrah*) yang turut disebut oleh al-Buhturi dalam bait yang lain, <span class=\"fn-ref\" data-fn-id=\"2\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*, jld. 1, hlm. 40.\">[2]</span> di mana beliau menyifatkannya dengan begitu indah dan tepat. Seolah-olah niat itu bebas merdeka daripada segala belenggu hawa nafsu, ketamakan, dan kepentingan peribadi yang membelenggu orang lain. Ia tidak diperhambakan oleh dirham mahupun dinar, tidak ditundukkan oleh kecantikan wanita, dan tidak menjadi hamba kepada jawatan mahupun runtunan syahwat.",
             "Oleh itu, seorang pendakwah tidak sekali-kali bertindak atas dorongan syahwat, dan tidak pula kerana mencari habuan kepentingan diri. Sebaliknya, pada setiap gerak dan diamnya terkandung pandangan yang mengharapkan ganjaran pahala di sisi Allah SWT semata-mata.",
             "Demikianlah keperibadian golongan yang soleh.",
-            "Dengan sifat inilah Hisyam bin Abdul Malik menyifatkan sepupunya, Umar bin Abdul Aziz al-Umawi rahimahullah dengan berkata:",
+            "Dengan sifat inilah Hisyam bin Abdul Malik menyifatkan sepupunya, Umar bin Abdul Aziz al-Umawi raḥimahullāh dengan berkata:",
             "> *“Aku tidak menyangka bahawa Umar pernah melangkah walau satu langkah pun, melainkan dia mempunyai niat kerana Allah padanya.”* <span class=\"fn-ref\" data-fn-id=\"3\" role=\"button\" tabindex=\"0\" title=\"Ibnu Abdil Hakam, *Sirah &#39;Umar bin &#39;Abdil &#39;Aziz*, hlm. 29–30.\">[3]</span>",
-            "Oleh sebab itulah Umar bin Abdul Aziz mampu membetulkan kepincangan dua generasi dalam tempoh kurang daripada dua tahun! Oleh itu, seorang pendakwah Islam pada hari ini janganlah menganggap terlalu besar kepincangan yang telah melanda seluruh dunia Islam. Sesungguhnya sekiranya dia menggandingkan setiap langkahnya dengan niat yang ikhlas sama seperti langkah Khalifah ar-Rasyid yang kelima ini—nescaya dengan izin Allah SWT dia mampu menewaskan dua pakatan musuh dalam tempoh kurang daripada dua tahun!",
-            "Kebaikan dalam ikatan perjanjian orang-orang beriman bersama Allah SWT akan menjadi semakin agung setiap kali bertambahnya keikhlasan mutlak mereka ketika ikatan perjanjian itu dimeterai. Oleh sebab itu, dunia dapat menyaksikan keagungan kebaikan pada era pemerintahan Umar bin Abdul Aziz, iaitu apabila Sulaiman bin Abdul Malik rahimahullah membebaskan dirinya dengan sepenuh keikhlasan ketika memeterai pelantikan dan mewasiatkan khilafah kepadanya seraya berkata:",
+            "Oleh sebab itulah Umar bin Abdul Aziz mampu membetulkan kepincangan dua generasi dalam tempoh kurang daripada dua tahun! Oleh itu, seorang pendakwah Islam pada hari ini janganlah menganggap terlalu besar kepincangan yang telah melanda seluruh dunia Islam. Sesungguhnya sekiranya dia menggandingkan setiap langkahnya dengan niat yang ikhlas sama seperti langkah Khalifah al-Rāsyid yang kelima ini—nescaya dengan izin Allah SWT dia mampu menewaskan dua pakatan musuh dalam tempoh kurang daripada dua tahun!",
+            "Kebaikan dalam ikatan perjanjian orang-orang beriman bersama Allah SWT akan menjadi semakin agung setiap kali bertambahnya keikhlasan mutlak mereka ketika ikatan perjanjian itu dimeterai. Oleh sebab itu, dunia dapat menyaksikan keagungan kebaikan pada era pemerintahan Umar bin Abdul Aziz, iaitu apabila Sulaiman bin Abdul Malik raḥimahullāh membebaskan dirinya dengan sepenuh keikhlasan ketika memeterai pelantikan dan mewasiatkan khilafah kepadanya seraya berkata:",
             "> *“Sesungguhnya aku benar-benar akan memeterai satu ikatan perjanjian yang syaitan tidak mempunyai sebarang bahagian padanya!”* <span class=\"fn-ref\" data-fn-id=\"4\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[4]</span>",
             "Dan dakwah ini tidak akan beroleh kemenangan melainkan apabila di dalam ikatan perjanjian para pendakwah bersamanya dan bersama Tuhannya: syaitan tidak mempunyai sebarang bahagian padanya.",
-            "Bahkan amalan yang kecil akan menjadi agung disebabkan oleh niat, sebagaimana yang diisyaratkan oleh Abdullah bin al-Mubarak rahimahullah melalui kata-katanya:",
+            "Bahkan amalan yang kecil akan menjadi agung disebabkan oleh niat, sebagaimana yang diisyaratkan oleh Abdullah bin al-Mubārak raḥimahullāh melalui kata-katanya:",
             "> *“Betapa banyak amalan yang kecil menjadi besar disebabkan oleh niat, dan betapa banyak amalan yang besar menjadi kecil disebabkan oleh niat.”*",
-            "Seorang pendakwah yang kelu lidahnya mampu bertukar—dengan berkat niat yang ikhlas—menjadi seorang pemidato yang menaburkan mutiara kefasihan yang memukau manusia. Hal ini sama seperti penawar yang ditegaskan oleh Abdul Qadir al-Kailani dalam nasihatnya:",
+            "Seorang pendakwah yang kelu lidahnya mampu bertukar—dengan berkat niat yang ikhlas—menjadi seorang pemidato yang menaburkan mutiara kefasihan yang memukau manusia. Hal ini sama seperti penawar yang ditegaskan oleh Abdul Qadir al-Kailānī dalam nasihatnya:",
             "> *“Jadilah orang yang benar pada batinmu dalam kesunyian: nescaya engkau menjadi orang yang fasih berbicara di hadapan khalayak ramai.”* <span class=\"fn-ref\" data-fn-id=\"5\" role=\"button\" tabindex=\"0\" title=\"Abdul Qadir al-Kailani, *al-Fath al-Rabbani*, hlm. 64.\">[5]</span>"
           ],
           "footnotes": [
@@ -805,7 +805,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 5,
-              "text": "Abdul Qadir al-Kailani, *al-Fath al-Rabbani*, hlm. 64."
+              "text": "Abdul Qadir al-Kailānī, *al-Fath al-Rabbani*, hlm. 64."
             }
           ],
           "summary": "### *(Niat yang Bebas Ikhlas)*\n\n* Niat yang tulus ikhlas (*al-niyah al-hurrah*) adalah \"ruh\" bagi setiap gerak kerja; tanpa keikhlasan, amal sebesar gunung akan hancur menjadi debu berterbangan.\n    * Mencontohi Umar bin Abdul Aziz yang tidak melangkah melainkan dengan niat kerana Allah, sehingga amalan kecil menjadi agung.\n    * 🔑 **Kunci Amal:** Bersihkan hati daripada segala bentuk syirik tersembunyi dan harapkan balasan pahala semata-mata di sisi Allah."
@@ -814,15 +814,15 @@ window.ALRAQAIQ_DATA = {
           "id": "c5_s3",
           "title": "Kecelaruan Niat dan Jerangkap Angan-Angan Kosong",
           "paragraphs": [
-            "Adapun orang yang mencampuradukkan niatnya, nescaya akan bercelaru segala urusan dan perjalanan hidupnya. Perkara itu dalam lipatan sejarah merupakan satu ketentuan pasti ke atas golongan yang mencampuradukkan niat. Hakikat inilah yang disingkap oleh seorang tabi'in yang mulia, Mutharrif—anak kepada sahabat yang mulia, Abdullah bin al-Syikhkhir al-'Amiri RA—melalui kata-katanya:",
+            "Adapun orang yang mencampuradukkan niatnya, nescaya akan bercelaru segala urusan dan perjalanan hidupnya. Perkara itu dalam lipatan sejarah merupakan satu ketentuan pasti ke atas golongan yang mencampuradukkan niat. Hakikat inilah yang disingkap oleh seorang tābi‘īn yang mulia, Mutharrif—anak kepada sahabat yang mulia, Abdullah bin al-Syikhkhir al-'Amiri RA—melalui kata-katanya:",
             "> *“Baiknya amalan bergantung pada baiknya hati, dan baiknya hati bergantung pada baiknya niat. Sesiapa yang menjernihkan niatnya, nescaya dijernihkan baginya; dan sesiapa yang mencampuradukkan niatnya, nescaya dicampuradukkan ke atasnya.”*",
             "Akibat daripada percampuran niat ini ialah hati menjadi gundah-gulana dalam kekacauan yang melenyapkan ketenangan jiwa. Sesungguhnya:",
             "> *“Kesilapan paling besar ialah engkau mengatur kehidupan di sekelilingmu, tetapi engkau membiarkan kekacauan bersarang di dalam hatimu,”*",
-            "sebagaimana yang diungkapkan oleh Mustafa Sadiq al-Rafi'i. <span class=\"fn-ref\" data-fn-id=\"6\" role=\"button\" tabindex=\"0\" title=\"Mustafa Sadiq al-Rafi&#39;i, *Wahy al-Qalam*, jld. 2, hlm. 44.\">[6]</span>",
+            "sebagaimana yang diungkapkan oleh Mustafa Sadiq al-Rāfi‘ī. <span class=\"fn-ref\" data-fn-id=\"6\" role=\"button\" tabindex=\"0\" title=\"Mustafa Sadiq al-Rafi&#39;i, *Wahy al-Qalam*, jld. 2, hlm. 44.\">[6]</span>",
             "Kenalilah seni mengurus jiwa ini wahai pendakwah, dan kuasailah pintu masuknya sebelum engkau melangkah masuk ke dalam kancah pengurusan kuasa pemerintahan. Sesungguhnya:",
             "> *“Diwajibkan ke atas orang yang beramal untuk membezakan antara niat yang ikhlas dengan angan-angan kosong,”*",
             "sebagaimana yang pernah diungkapkan.",
-            "Di sana terdapat niat, dan di sana juga terdapat angan-angan kosong (*al-umniyah*). Hakikatnya adalah persis dengan apa yang ditegaskan oleh Yahya bin Mu'az rahimahullah:",
+            "Di sana terdapat niat, dan di sana juga terdapat angan-angan kosong (*al-umniyah*). Hakikatnya adalah persis dengan apa yang ditegaskan oleh Yahya bin Mu'az raḥimahullāh:",
             "> *“Seorang hamba akan sentiasa diiringi oleh sikap berlengah-lengah, selagi mana dia terus berpaut pada janji angan-angan kosong.”* <span class=\"fn-ref\" data-fn-id=\"7\" role=\"button\" tabindex=\"0\" title=\"Al-Khatib al-Baghdadi, *Tarikh Baghdad*, jld. 5, hlm. 184.\">[7]</span>",
             "Tidak ada seorang pun yang memilih untuk dipimpin oleh angan-angan melainkan langkah kakinya akan menjadi sangat berat. Di hujung jalannya dia hanya akan menemui fatamorgana yang memperdaya, serta ketiadaan air pada saat kehausan yang membakar.",
             "Adapun pendakwah yang jiwanya memancarkan cahaya serta bersih daripada angan-angan kosong, anda akan mendapati dia sentiasa berlumba-lumba mendahului orang lain menuju kepada setiap kebaikan, dan anda sentiasa melihat dahaganya terpadam. Sekiranya dia seorang yang memiliki kekuatan, dia akan menimba air untuk dirinya sendiri atau memohon diturunkan hujan, lalu Allah SWT memakbulkannya dengan curahan rahmat dari langit. Sekiranya dia seorang yang lemah, dia akan menemui pewaris kepada Nabi Musa AS yang sudi menimba air untuknya dan bersesak-sesak meredah gerombolan penggembala."
@@ -830,11 +830,11 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 6,
-              "text": "Mustafa Sadiq al-Rafi'i, *Wahy al-Qalam*, jld. 2, hlm. 44."
+              "text": "Mustafa Sadiq al-Rāfi‘ī, *Wahy al-Qalam*, jld. 2, hlm. 44."
             },
             {
               "id": 7,
-              "text": "Al-Khatib al-Baghdadi, *Tarikh Baghdad*, jld. 5, hlm. 184."
+              "text": "Al-Khatib al-Baghdādī, *Tarikh Baghdad*, jld. 5, hlm. 184."
             }
           ],
           "summary": "### *(Kecelaruan Niat dan Jerangkap Angan-Angan Kosong)*\n\n* Percampuran niat mencetuskan kegelisahan batin dan kecelaruan hidup; jiwa yang tidak terurus tidak mampu memimpin perubahan di sekelilingnya.\n    * Membezakan secara tegas antara niat yang benar dengan angan-angan kosong (*al-umniyah*) yang melahirkan sikap bertangguh dan melemahkan disiplin amal.\n    * 🔑 **Kunci Amal:** Waspadai jerangkap riak dan angan-angan kosong yang mampu meleburkan pahala jihad puluhan tahun dalam sekelip mata."
@@ -845,16 +845,16 @@ window.ALRAQAIQ_DATA = {
           "paragraphs": [
             "Cita-cita yang tinggi (*al-himmah*) merupakan pasangan kembar kepada niat yang ikhlas. Tiada suatu perkara pun selepas niat yang mendahuluinya, dan segala kesempurnaan amalan terletak selepasnya. Mana-mana murabbi yang berjaya menyemai cita-cita tinggi ini kepada anak-anak muridnya pada langkah-langkah terawal mereka, sesungguhnya dia telah menjamin kelangsungan perjuangan mereka dengan izin Allah SWT. Pernah diungkapkan:",
             "> *“Peliharalah cita-citamu, kerana cita-cita merupakan permulaan bagi segala sesuatu. Sesiapa yang baik cita-citanya dan jujur padanya, nescaya akan baiklah segala amalan selepasnya.”*",
-            "Ibnu al-Qayyim rahimahullah memberikan satu perumpamaan yang indah mengenainya seraya berkata:",
+            "Ibnu al-Qayyim raḥimahullāh memberikan satu perumpamaan yang indah mengenainya seraya berkata:",
             "> *“Perumpamaan hati itu sama seperti seekor burung. Setiap kali ia terbang tinggi, ia semakin jauh daripada bahaya kebinasaan; dan setiap kali ia terbang rendah, ia akan dikerumuni oleh pelbagai malapetaka.”* <span class=\"fn-ref\" data-fn-id=\"8\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Qayyim, *al-Jawab al-Kafi*, hlm. 70.\">[8]</span>",
             "Sebagaimana tindakan melonjakkan diri dengan cita-cita yang tinggi memelihara hati agar sentiasa bersih dan suci daripada perkara-perkara yang hina serta menjadikannya sibuk dengan urusan-urusan yang agung; ia juga melindungi hati daripada pelbagai penyakit, kecacatan, dan panahan syaitan; sama seperti kibasan kedua-dua belah sayap burung yang terbang tinggi melindunginya daripada panahan mata pemburu. Tugas murabbi Muslim ialah mendidik generasi baharu dengan lonjakan sayap yang tinggi ini sejak permulaan percubaan mereka.",
             "Kibasan kedua-dua sayap burung ini merupakan kata kiasan bagi jiwa yang sarat dengan keazaman tekad untuk memikul bebanan dakwah menuju Allah SWT. Sekiranya seseorang anggota yang baharu menyertai saf dakwah menyangka sejak awal lagi bahawa dakwah ini hanyalah sekadar penyucian jiwa, berdamping dengan sahabat yang baik, meluahkan rasa rindu, dan peluang tolong-menolong; nescaya dia akan berundur apabila dituntut untuk mengingkari kemungkaran di hadapan pemerintah yang zalim. Dia akan merasa sukar untuk memahami formula firasat Ibnu Yazdaniyar yang telah difahami oleh para tokoh pejuang terdahulu. Lalu dia akan berpaling lari daripada medan pertempuran pada hari pertembungan, dengan menyelitkan deretan alasan di bawah ketiaknya; yang pertamanya ialah: bahawa dia tidak pernah diberi amaran mengenai perkara seumpama ini sebelum ini, dan perjanjian bai'ahnya tidak memuatkan syarat tersebut!",
-            "Oleh sebab itulah, para tokoh tarbiah sentiasa memastikan agar langkah pertama bagi seorang salik ialah: **langkah yang mengharungi kesukaran (*khathwah hawl*)**; sama seperti langkah tujuh puluh orang tokoh Ansar terawal pada saat Bai'ah al-'Aqabah, ketika mereka memikul janji setia atas diri mereka untuk mempertahankan Rasulullah SAW daripada apa sahaja yang mereka pertahankan daripadanya applies kepada isteri-isteri, anak-anak, dan harta benda mereka.",
+            "Oleh sebab itulah, para tokoh tarbiah sentiasa memastikan agar langkah pertama bagi seorang salik ialah: **langkah yang mengharungi kesukaran (*khathwah hawl*)**; sama seperti langkah tujuh puluh orang tokoh Ansar terawal pada saat Bay‘ah al-'Aqabah, ketika mereka memikul janji setia atas diri mereka untuk mempertahankan Rasulullah SAW daripada apa sahaja yang mereka pertahankan daripadanya applies kepada isteri-isteri, anak-anak, dan harta benda mereka.",
             "Ia merupakan kedahsyatan jihad, ataupun kesukaran mencegah kemungkaran. Tidaklah tindakan menjauhkan diri daripada dunia tipu daya yang sarat dengan syahwat serta berpada dengan harta dan kelazatan yang sedikit itu, kurang kesukarannya berbanding kedua-dua cabaran besar ini.",
             "Sekiranya dia mencintai dunia, cintanya hanyalah sama seperti kecintaan Muhammad bin Ahmad yang masyhur dengan gelaran Ibnu Rizqawaih; suatu kecintaan yang menyingkap cita-cita yang tinggi di sebaliknya, yang diterjemahkannya ketika berbicara kepada anak-anak muridnya:",
             "> *“Demi Allah! Aku tidak mencintai kehidupan di dunia ini kerana ingin mengaut keuntungan ataupun berniaga. Sebaliknya, aku mencintainya semata-mata kerana ingin berzikir mengingati Allah, dan kerana aku dapat membacakan hadis kepada kamu semua.”* <span class=\"fn-ref\" data-fn-id=\"9\" role=\"button\" tabindex=\"0\" title=\"Al-Khatib al-Baghdadi, *Tarikh Baghdad*, jld. 1, hlm. 352.\">[9]</span>",
             "Beliau menyebutkan perihal pengajian hadis sebagai contoh bagi jenis amalan soleh yang sewajarnya seorang pendakwah mencintai kehidupan dunia ini kerananya, dan bukan kerana tujuan yang lain.",
-            "Daripada generasi salafussoleh inilah, generasi pembaharu pada kurun ini menimba faham cita-cita yang tinggi (*fiqh al-himmah*). Maka Imam Hasan al-Banna memahami bahawa seorang pendakwah yang berjiwa besar:",
+            "Daripada generasi salafussoleh inilah, generasi pembaharu pada kurun ini menimba faham cita-cita yang tinggi (*fiqh al-himmah*). Maka Imam Ḥasan al-Bannā memahami bahawa seorang pendakwah yang berjiwa besar:",
             "> *“Akan mengorbankan seluruh hartanya, seluruh darahnya, dan seluruh jiwanya, pada jalan akidahnya yang diyakininya dan dia hidup kerananya.”* <span class=\"fn-ref\" data-fn-id=\"10\" role=\"button\" tabindex=\"0\" title=\"Hasan al-Banna, *Muzakkirat al-Da&#39;wah wa al-Da&#39;iyah*, hlm. 233.   ---\">[10]</span>"
           ],
           "footnotes": [
@@ -864,11 +864,11 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 9,
-              "text": "Al-Khatib al-Baghdadi, *Tarikh Baghdad*, jld. 1, hlm. 352."
+              "text": "Al-Khatib al-Baghdādī, *Tarikh Baghdad*, jld. 1, hlm. 352."
             },
             {
               "id": 10,
-              "text": "Hasan al-Banna, *Muzakkirat al-Da'wah wa al-Da'iyah*, hlm. 233.   ---"
+              "text": "Ḥasan al-Bannā, *Muzakkirat al-Da‘wah wa al-Dā‘iyah*, hlm. 233.   ---"
             }
           ],
           "summary": "### *(Mengorak Langkah Mengharungi Kesukaran)*\n\n* Kesediaan mental dan rohani untuk menghadapi jalan dakwah yang sememangnya dipagari oleh kepayahan (*makārih*), cemuhan manusia, dan keletihan fizikal.\n    * Sikap istiqamah adalah buah daripada permulaan yang sahih.\n\n    * 🔑 **Kunci Amal:** Bulatkan tekad dan tabah melangkah meredah mehnah serta duri perjuangan demi menegakkan kalimah Allah.\n---"
@@ -893,15 +893,15 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 5,
-          "text": "Abdul Qadir al-Kailani, *al-Fath al-Rabbani*, hlm. 64."
+          "text": "Abdul Qadir al-Kailānī, *al-Fath al-Rabbani*, hlm. 64."
         },
         {
           "id": 6,
-          "text": "Mustafa Sadiq al-Rafi'i, *Wahy al-Qalam*, jld. 2, hlm. 44."
+          "text": "Mustafa Sadiq al-Rāfi‘ī, *Wahy al-Qalam*, jld. 2, hlm. 44."
         },
         {
           "id": 7,
-          "text": "Al-Khatib al-Baghdadi, *Tarikh Baghdad*, jld. 5, hlm. 184."
+          "text": "Al-Khatib al-Baghdādī, *Tarikh Baghdad*, jld. 5, hlm. 184."
         },
         {
           "id": 8,
@@ -909,11 +909,11 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 9,
-          "text": "Al-Khatib al-Baghdadi, *Tarikh Baghdad*, jld. 1, hlm. 352."
+          "text": "Al-Khatib al-Baghdādī, *Tarikh Baghdad*, jld. 1, hlm. 352."
         },
         {
           "id": 10,
-          "text": "Hasan al-Banna, *Muzakkirat al-Da'wah wa al-Da'iyah*, hlm. 233.   ---"
+          "text": "Ḥasan al-Bannā, *Muzakkirat al-Da‘wah wa al-Dā‘iyah*, hlm. 233.   ---"
         }
       ],
       "summary": "BAB 3: PERMULAAN\n### *(Permulaan - الابْتِدَاءُ)*\n\n* **Ringkasan Am Bab 3:**\n  Langkah pertama menentukan ke mana arah pengakhiran. Kejernihan niat pada permulaan langkah (*tajarrud*) adalah syarat mutlak bagi menjamin keikhlasan yang berkekalan. Setiap langkah awal yang dicemari oleh tuntutan syahwat tersembunyi, cita-cita kedudukan, atau mencari pujian manusia akan berakhir dengan kegagalan, kekecewaan, dan kehancuran tarbiah.\n\n* **Intisari Subtajuk:**\n  * **• Kejernihan Langkah Permulaan:**\n    * Memulakan perjalanan dakwah dengan hati yang bersih daripada sebarang kepentingan peribadi.\n    * Membina persepsi bahawa dakwah adalah medan memberi dan berkorban, bukan medan mengambil atau menuai faedah duniawi.\n    * 🔑 **Kunci Amal:** Tetapkan asas permulaan langkah dakwah di atas landasan akidah yang teguh dan niat yang bebas daripada kepentingan peribadi.\n  * **• Niat yang Bebas Ikhlas:**\n    * Niat yang tulus ikhlas (*al-niyah al-hurrah*) adalah \"ruh\" bagi setiap gerak kerja; tanpa keikhlasan, amal sebesar gunung akan hancur menjadi debu berterbangan.\n    * Mencontohi Umar bin Abdul Aziz yang tidak melangkah melainkan dengan niat kerana Allah, sehingga amalan kecil menjadi agung.\n    * 🔑 **Kunci Amal:** Bersihkan hati daripada segala bentuk syirik tersembunyi dan harapkan balasan pahala semata-mata di sisi Allah.\n  * **• Kecelaruan Niat dan Jerangkap Angan-Angan Kosong:**\n    * Percampuran niat mencetuskan kegelisahan batin dan kecelaruan hidup; jiwa yang tidak terurus tidak mampu memimpin perubahan di sekelilingnya.\n    * Membezakan secara tegas antara niat yang benar dengan angan-angan kosong (*al-umniyah*) yang melahirkan sikap bertangguh dan melemahkan disiplin amal.\n    * 🔑 **Kunci Amal:** Waspadai jerangkap riak dan angan-angan kosong yang mampu meleburkan pahala jihad puluhan tahun dalam sekelip mata.\n  * **• Mengorak Langkah Mengharungi Kesukaran:**\n    * Kesediaan mental dan rohani untuk menghadapi jalan dakwah yang sememangnya dipagari oleh kepayahan (*makārih*), cemuhan manusia, dan keletihan fizikal.\n    * Sikap istiqamah adalah buah daripada permulaan yang sahih.\n\n    * 🔑 **Kunci Amal:** Bulatkan tekad dan tabah melangkah meredah mehnah serta duri perjuangan demi menegakkan kalimah Allah.\n---"
@@ -938,7 +938,7 @@ window.ALRAQAIQ_DATA = {
             "لَنْ يَنَالَ اللَّهَ لُحُومُهَا وَلاَ دِمَاؤُهَا وَلَكِنْ يَنَالُهُ التَّقْوَى مِنْكُمْ\n> *“Daging-daging dan darah unta itu sekali-kali tidak dapat mencapai keredaan Allah, tetapi yang mencapainya ialah ketakwaan daripada kamu.”*",
             "Nabi SAW bersabda seraya mengisyaratkan ke arah dada Baginda:",
             "التَّقْوَى هَا هُنَا\n> *“Ketakwaan itu di sini.”*",
-            "Ibnu al-Qayyim rahimahullah menghuraikan:",
+            "Ibnu al-Qayyim raḥimahullāh menghuraikan:",
             "> *“Orang yang bijak mampu menempuh perjalanan yang jauh dengan ketinggian cita-cita, keteguhan tekad, dan keikhlasan niat—walaupun dengan amalan yang sedikit—berlipat kali ganda lebih jauh daripada apa yang ditempuh oleh orang yang kosong daripada sifat-sifat tersebut, walaupun dia banyak berpenat lelah.”* <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Qayyim, *al-Fawa&#39;id*, hlm. 140.\">[1]</span>"
           ],
           "footnotes": [
@@ -964,7 +964,7 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 2,
-              "text": "Majalah *al-Muslimun*, jld. 1, hlm. 595."
+              "text": "Majalah *al-Muslimūn*, jld. 1, hlm. 595."
             }
           ],
           "summary": "### *(Ketinggian Martabat... Harganya Ialah Keletihan)*\n\n* Kebahagiaan abadi tidak dapat diraih melalui keselesaan jasad; siapa yang inginkan kerehatan di akhirat mesti sanggup meletihkan dirinya di dunia.\n    * 🔑 **Kunci Amal:** Rela berpenat lelah dalam ketaatan kerana darjat kemuliaan di syurga tidak akan dicapai dengan bermalas-malasan."
@@ -973,13 +973,13 @@ window.ALRAQAIQ_DATA = {
           "id": "c6_s2",
           "title": "Engkau Pemilik Iman",
           "paragraphs": [
-            "Sayid Qutb rahimahullah menegaskan:",
+            "Sayyid Quṭb raḥimahullāh menegaskan:",
             "> *“Hakikat keimanan tidak akan mencapai kesempurnaan di dalam sesuatu hati sehinggalah ia terjun ke kancah perjuangan mendepani manusia demi menegakkan urusan iman ini. Hal ini kerana seseorang itu pada hakikatnya turut bermujahadah melawan nafsunya sendiri ketika dia berjuang mendepani manusia.*\n>\n> *Maka tersingkaplah baginya ufuk-ufuk keimanan yang tidak mungkin tersingkap sekiranya dia hanya duduk berehat dalam keadaan aman dan tenang. Menzahirkan kepadanya hakikat-hakikat sebenar mengenai manusia dan kehidupan yang tidak mungkin tersingkap sama sekali tanpa wasilah perjuangan ini.*\n>\n> *Lalu dia sendiri—melalui perasaan, tasawur, adat, tabiat, emosi, dan tindak balasnya—akan mencapai satu tahap kematangan yang tidak mungkin dapat dicapainya tanpa menempuh pengalaman yang sukar lagi mencabar ini.*\n>\n> *Inilah sebahagian daripada apa yang diisyaratkan oleh firman Allah SWT: (Kalaulah Allah tidak menolak sebahagian manusia dengan sebahagian yang lain, nescaya rosak binasalah bumi ini...). Dan kerosakan terawal yang berlaku ialah: kerosakan jiwa akibat kejumudan yang menyebabkan roh menjadi basi, cita-cita menjadi kendur, serta kemewahan dan kesenangan merosakkannya. Kemudian seluruh kehidupan menjadi basi kerana kejumudan, atau kerana pergerakan hidup hanya berlegar di sekitar ruang syahwat semata-mata, sebagaimana yang melanda umat-umat terdahulu apabila mereka diuji dengan kemewahan hidup.”* <span class=\"fn-ref\" data-fn-id=\"3\" role=\"button\" tabindex=\"0\" title=\"Sayid Qutb, *Haza al-Din*, hlm. 10.\">[3]</span>"
           ],
           "footnotes": [
             {
               "id": 3,
-              "text": "Sayid Qutb, *Haza al-Din*, hlm. 10."
+              "text": "Sayyid Quṭb, *Haza al-Din*, hlm. 10."
             }
           ],
           "summary": "### *(Engkau Pemilik Iman)*\n\n* Iman yang mendalam memberikan daya tahan luar biasa kepada aktivis untuk mengharungi tekanan dan mehnah.\n    * 🔑 **Kunci Amal:** Sedari martabat agungmu sebagai pewaris iman yang dipertanggungjawabkan memimpin manusia ke jalan kebenaran."
@@ -1002,7 +1002,7 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 4,
-              "text": "Mustafa Sadiq al-Rafi'i, *Wahy al-Qalam*, jld. 1, hlm. 65."
+              "text": "Mustafa Sadiq al-Rāfi‘ī, *Wahy al-Qalam*, jld. 1, hlm. 65."
             }
           ],
           "summary": "### *(Engkau Insan Merdeka yang Mulia)*\n\n* Jiwa yang merdeka tidak sujud kepada kebendaan dan tidak tunduk kepada ugutan penguasa zalim.\n    * 🔑 **Kunci Amal:** Pertahankan kemerdekaan jiwa daripada menjadi hamba kepada hawa nafsu, pangkat, atau tekanan manusia."
@@ -1017,7 +1017,7 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 5,
-              "text": "Abu al-Hasan al-Nadwi, kata pengantar untuk *Muzakkirat al-Da'wah wa al-Da'iyah*."
+              "text": "Abu al-Ḥasan al-Nadwī, kata pengantar untuk *Muzakkirat al-Da‘wah wa al-Dā‘iyah*."
             }
           ],
           "summary": "### *(Engkau Pemilik Matlamat)*\n\n* Iman yang mendalam memberikan daya tahan luar biasa kepada aktivis untuk mengharungi tekanan dan mehnah.\n    * 🔑 **Kunci Amal:** Sedari martabat agungmu sebagai pewaris iman yang dipertanggungjawabkan memimpin manusia ke jalan kebenaran."
@@ -1050,7 +1050,7 @@ window.ALRAQAIQ_DATA = {
             "**وَّقْفٌ لِلَّهِ تَعَالَى**  \n*(Harta wakaf milik Allah Taala)*",
             "Sama seperti sebuah naskhah kitab yang bermanfaat apabila ia diwakafkan kerana Allah SWT lalu diletakkan di dalam salah satu masjid Allah; maka setiap pendakwah merupakan wakaf milik Allah, pada sebahagian daripada juzuk dakwah Allah.",
             "Sesungguhnya sisa-sisa waktu terluang bukan sekadar sedikit dan terhad, bahkan ia merupakan saat-saat yang paling buruk dalam sehari, iaitu waktu tatkala minda dan jasad berada dalam keletihan yang amat sangat.",
-            "Al-Ustaz al-Maududi rahimahullah sama sekali tidak melampaui kebiasaan tradisi generasi pendakwah ketika beliau berterus-terang dalam peringatannya yang amat bernilai seraya berkata:",
+            "Al-Ustaz al-Mawdūdī raḥimahullāh sama sekali tidak melampaui kebiasaan tradisi generasi pendakwah ketika beliau berterus-terang dalam peringatannya yang amat bernilai seraya berkata:",
             "> *“Sesungguhnya wajib wujud di dalam hati kamu api yang marak menyala, yang maraknya sekurang-kurangnya menyamai api yang menyala di dalam hati salah seorang daripada kamu tatkala dia mendapati anaknya jatuh sakit tenat lalu dia tidak membiarkannya sehinggalah dia mengheretnya berjumpa doktor; atau tatkala dia tidak mendapati walau sedikit makanan pun di rumahnya untuk mengisi perut anak-anaknya, lalu rasa gelisah sentiasa menghimpitnya dan memaksanya untuk mencurahkan segala usaha dan daya.*\n>\n> *Sesungguhnya wajib wujud di dalam dada kamu emosi kasih yang tulus yang menyibukkan kamu pada setiap saat daripada masa-masa kamu untuk berusaha menuju matlamat kamu; memakmurkan hati kamu dengan ketenteraman; mengurniakan akal kamu keikhlasan, ketulusan, dan kebersihan akidah; serta menumpukan seluruh usaha dan pemikiran kamu kepadanya.*\n>\n> *Sehinggakan urusan peribadi dan permasalahan keluarga kamu, sekiranya ia menuntut perhatian kamu sekalipun, kamu tidak akan berpaling kepadanya melainkan dalam keadaan terpaksa. Kamu mestilah berusaha untuk tidak menghabiskan masa bagi kepentingan peribadi melainkan sekadar masa dan tenaga yang paling minimum, lalu sebahagian besar daripadanya ditumpukan kepada matlamat kehidupan yang telah kamu pilih.*\n>\n> *Emosi ini, selagi mana ia tidak terpahat kukuh di dalam fikiran kamu, tidak berpadu sebati dengan roh dan darah kamu, serta tidak menguasai akal dan fikiran kamu; maka kamu tidak akan berupaya menggerakkan sebarang perubahan hanya dengan sekadar kata-kata semata-mata.”* <span class=\"fn-ref\" data-fn-id=\"7\" role=\"button\" tabindex=\"0\" title=\"Al-Maududi, *Tazkirah Du&#39;at al-Islam*, hlm. 57.\">[7]</span>",
             "Beliau tidak berlebih-lebihan ketika mengulangi peringatannya buat kali kedua seraya berkata:",
             "> *“Izinkan saya menyatakan kepada kamu: bahawa sekiranya kamu melangkah di atas jalan dakwah ini dengan perasaan kasih yang lebih dingin daripada perasaan kasih yang kamu dapati di dalam hati kamu terhadap isteri-isteri, anak-anak, bapa-bapa, dan ibu-ibu kamu; maka sudah pasti kamu akan menemui kegagalan yang memalukan.*\n>\n> *Suatu kegagalan yang generasi akan datang selepas ini tidak akan berani berfikir untuk melancarkan gerakan seumpama ini bagi satu tempoh masa yang panjang. Oleh itu, semaklah kekuatan jiwa dan moral kamu terlebih dahulu sebelum kamu berniat untuk melangkah dengan langkah-langkah yang besar.”* <span class=\"fn-ref\" data-fn-id=\"8\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*, hlm. 59.\">[8]</span>"
@@ -1058,7 +1058,7 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 7,
-              "text": "Al-Maududi, *Tazkirah Du'at al-Islam*, hlm. 57."
+              "text": "Al-Maududi, *Tazkirah Du‘āt al-Islam*, hlm. 57."
             },
             {
               "id": 8,
@@ -1073,14 +1073,14 @@ window.ALRAQAIQ_DATA = {
           "paragraphs": [
             "Sesiapa yang menuntut pada hari ini agar kerehatan dihapuskan, sesungguhnya dia bersandarkan kepada peruntukan yang jelas dalam perlembagaan dakwah dan para pendakwah yang telah digariskan oleh Umar al-Faruq RA, yang menyatakan dengan tegas:",
             "**الرَّاحَةُ لِلرِّجَالِ : غَفْلَةٌ**  \n> *“Kerehatan bagi kaum lelaki (pejuang) merupakan suatu kelalaian.”* <span class=\"fn-ref\" data-fn-id=\"9\" role=\"button\" tabindex=\"0\" title=\"Al-Mawardi, *Adab al-Dunya wa al-Din*, hlm. 82.\">[9]</span>",
-            "Ketetapan ini diperbaharui oleh imam ahli hadis, Syu'bah bin al-Hajjaj al-Basri rahimahullah seraya berkata:",
+            "Ketetapan ini diperbaharui oleh imam ahli hadis, Syu'bah bin al-Hajjaj al-Baṣrī raḥimahullāh seraya berkata:",
             "> *“Janganlah kamu duduk membuang masa tanpa berbuat apa-apa, kerana kematian sentiasa mencari kamu.”*",
             "Hal ini kerana sesiapa yang menginginkan kerehatan dan ketenangan yang panjang, sesungguhnya maut dan kubur akan membekalkan kedua-duanya kepadanya sehingga dia berasa puas.",
             "Seolah-olah kita—demi Allah—telah melampaui batas dalam kelalaian; dan wajib ada keazaman kental yang dengannya kita menceraikan jiwa kita daripada kealpaan.",
-            "Apabila kita menetapkan keharusan menikmati perkara-perkara yang mubah, tujuannya ialah agar orang yang kita ajak berbicara mengetahui bahawa kita tidak menyeru kepada kaedah bid'ah sebagaimana yang diamalkan oleh sebahagian ahli zuhud yang membiarkan diri berlapar, bertelanjang, dan mengasingkan diri laksana rahib. Sekiranya tidak demikian, jawapan Ibnu al-Jauzi rahimahullah tetap relevan sebagai jawapan bagi kita, tatkala seorang penyoal bertanya kepadanya: *“Adakah harus bagiku memberi kelonggaran kepada jiwaku untuk menikmati hiburan yang mubah?”*",
+            "Apabila kita menetapkan keharusan menikmati perkara-perkara yang mubah, tujuannya ialah agar orang yang kita ajak berbicara mengetahui bahawa kita tidak menyeru kepada kaedah bid‘ah sebagaimana yang diamalkan oleh sebahagian ahli zuhud yang membiarkan diri berlapar, bertelanjang, dan mengasingkan diri laksana rahib. Sekiranya tidak demikian, jawapan Ibnu al-Jawzī raḥimahullāh tetap relevan sebagai jawapan bagi kita, tatkala seorang penyoal bertanya kepadanya: *“Adakah harus bagiku memberi kelonggaran kepada jiwaku untuk menikmati hiburan yang mubah?”*",
             "Lalu beliau menjawab:",
             "> *“Pada dirimu telah sedia ada kelalaian yang mencukupi untuknya!”* <span class=\"fn-ref\" data-fn-id=\"10\" role=\"button\" tabindex=\"0\" title=\"Ibnu Rajab, *Zail Tabaqat al-Hanabilah*, jld. 1, hlm. 422.\">[10]</span>",
-            "Sekiranya ada pihak yang membantah, kita bawakan kepadanya kata-kata Ibnu al-Qayyim rahimahullah tatkala beliau berkata:",
+            "Sekiranya ada pihak yang membantah, kita bawakan kepadanya kata-kata Ibnu al-Qayyim raḥimahullāh tatkala beliau berkata:",
             "> *“Mestilah ada saatnya rasa mengantuk dan lena kelalaian itu datang; tetapi jadilah insan yang tidur ayam (sentiasa peka dan mudah terjaga).”* <span class=\"fn-ref\" data-fn-id=\"11\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Qayyim, *al-Fawa&#39;id*, hlm. 41.\">[11]</span>",
             "Kita tidak mengingkari kepenatan yang terkandung pada erti harfiah daripada ucapan mereka yang mencela kerehatan. Sebaliknya, apa yang kita inginkan—sama seperti apa yang mereka inginkan—ialah meminimumkan kerehatan itu kepada kadar paling asas yang mencukupi untuk keperluan jasad, masing-masing mengikut tahap kesihatan dan keadaannya."
           ],
@@ -1102,27 +1102,27 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": "c6_s9",
-          "title": "Fitnah Ketamadunan Moden dan Neraca Masa Imam Hasan al-Banna",
+          "title": "Fitnah Ketamadunan Moden dan Neraca Masa Imam Ḥasan al-Bannā",
           "paragraphs": [
             "Lebih-lebih lagi orang yang beriman pada zaman ini jauh lebih memerlukan kepekaan, rawatan hati, dan muhasabah diri berbanding keadaan umat Islam pada zaman-zaman yang lalu. Hal ini kerana mereka dahulu hidup di dalam persekitaran Islam yang didominasi oleh nilai-nilai keutamaan dan tradisi saling berpesan dengan kebenaran; manakala segala maksiat berusaha keras menyembunyikan dirinya daripada pandangan para ulama dan pedang pemerintah.",
             "Adapun sekarang, ketamadunan moden telah menjadikan kekufuran daripada segenap aliran dapat didengar dan dilihat melalui radio, televisyen, dan akhbar; serta meletakkan bisikan segala jenis syaitan begitu hampir dengan hati manusia. Dengan itu, bertambahlah risiko orang yang beriman terkesan tanpa disedari oleh apa yang didengar dan dilihat ini; apatah lagi dengan terangkatnya pelaksanaan hukum Islam daripada bumi Islam yang didiaminya. Maka wajib ke atasnya melakukan mujahadah dan mengawal masanya jauh lebih banyak daripada apa yang diwajibkan ke atas generasi salaf.",
-            "Alangkah benarnya gambaran yang dilakarkan oleh ulama pembaharu Turki, Imam Badi'uzzaman Said al-Nursi rahimahullah terhadap hakikat ini ketika beliau berkata:",
+            "Alangkah benarnya gambaran yang dilakarkan oleh ulama pembaharu Turki, Imam Badi'uzzaman Sa‘īd al-Nursi raḥimahullāh terhadap hakikat ini ketika beliau berkata:",
             "> *“Sesungguhnya ketamadunan yang fasik ini—yang menjadikan bumi ini seolah-olah sebuah perkampungan kecil—menjadikan penghuninya saling mengenali dan berbisik-bisik melakukan dosa serta perkara yang sia-sia menerusi akhbar pada waktu pagi dan petang. Disebabkannya, tabir kelalaian menjadi tebal dan padat dengan pelbagai hiburannya, sehinggakan ia tidak dapat ditembusi melainkan dengan mencurahkan cita-cita yang amat agung.”*",
             "Oleh itu, jadilah insan yang sentiasa berwaspada daripada lena wahai pendakwah Muslim, agar engkau beroleh cita-cita yang agung ini.",
             "**وَانْتَبِهْ مِنْ رَقْدَةِ الغَفْـ**  \n**ـلَةِ ، فَالعُمْرُ قَلِيلُ**  \n*Dan bangkitlah daripada lena kelalaian,*  \n*kerana usia itu amat singkat.*",
             "**وَاطْرَحْ سَوْفَ وَحَتَّى**  \n**فَهُمَا دَاءٌ دَخِيلُ**  \n*Dan buangkanlah sikap ‘nanti dulu’ dan ‘tunggulah’,*  \n*kerana kedua-duanya penyakit perosak.*",
             "Para salafussoleh adakalanya mengibaratkan pengertian-pengertian ini dengan lafaz yang lain, yang mereka namakan: *menjaga masa* atau *memelihara masa*.",
-            "Maka Imam Hasan al-Banna berpandangan:",
+            "Maka Imam Ḥasan al-Bannā berpandangan:",
             "> *“Sesiapa yang mengenali hak masa, sesungguhnya dia telah menyedari nilai kehidupan; kerana masa itulah kehidupan.”*",
             "Atau sebagaimana yang diungkapkan oleh beliau dalam ucapan Muktamar Kelima:",
             "> *“Hanyasanya masa itu ialah kehidupan.”*",
             "Beliau dengan tegas menolak pandangan golongan kebendaan yang mendakwa: *“Masa itu emas.”*",
-            "Beliau rahimahullah menyukai sekiranya seorang pendakwah melangkah melepasi tahap sekadar mengetahui hak masa harinya kepada tahap merancang penggunaan masa esoknya; lalu dia berniat pada setiap jam untuk melakukan sesuatu jenis kebaikan, dan: *(tidur di atas sebaik-baik keazaman)*. <span class=\"fn-ref\" data-fn-id=\"12\" role=\"button\" tabindex=\"0\" title=\"Hasan al-Banna, *Majmu&#39;ah Rasa&#39;il al-Imam*, hlm. 498.\">[12]</span>"
+            "Beliau raḥimahullāh menyukai sekiranya seorang pendakwah melangkah melepasi tahap sekadar mengetahui hak masa harinya kepada tahap merancang penggunaan masa esoknya; lalu dia berniat pada setiap jam untuk melakukan sesuatu jenis kebaikan, dan: *(tidur di atas sebaik-baik keazaman)*. <span class=\"fn-ref\" data-fn-id=\"12\" role=\"button\" tabindex=\"0\" title=\"Hasan al-Banna, *Majmu&#39;ah Rasa&#39;il al-Imam*, hlm. 498.\">[12]</span>"
           ],
           "footnotes": [
             {
               "id": 12,
-              "text": "Hasan al-Banna, *Majmu'ah Rasa'il al-Imam*, hlm. 498."
+              "text": "Ḥasan al-Bannā, *Majmū‘ah Rasā’il al-Imam*, hlm. 498."
             }
           ],
           "summary": "### *(Fitnah Ketamadunan Moden dan Neraca Masa Imam Hasan al-Banna)*\n\n* Ketamadunan moden memudahkan limpahan fitnah syahwat dan kelalaian; da'i wajib menghayati neraca Imam Hasan al-Banna bahawa *\"Masa itu ialah Kehidupan\"* dan merancang setiap detik untuk ketaatan.\n    * 🔑 **Kunci Amal:** Praktikkan neraca waktu Imam Hasan al-Banna: 'Kewajipan kita jauh lebih banyak daripada waktu yang ada!'"
@@ -1131,12 +1131,12 @@ window.ALRAQAIQ_DATA = {
           "id": "c6_s10",
           "title": "Keteladanan Imam Ahmad Menanggalkan Kerehatan dalam Mehnah",
           "paragraphs": [
-            "Meninggalkan kekosongan masa dan bangkit daripada lena kelalaian, maknanya ialah kepenatan, kemudian kepenatan, serta mencurahkan segala kemampuan untuk beramal kerana Allah SWT. Demikianlah yang ditegaskan oleh Imam al-Syafi'i rahimahullah, bahkan beliau menafikan kesahihan maruah seorang pendakwah yang mencari kerehatan, seraya berkata:",
+            "Meninggalkan kekosongan masa dan bangkit daripada lena kelalaian, maknanya ialah kepenatan, kemudian kepenatan, serta mencurahkan segala kemampuan untuk beramal kerana Allah SWT. Demikianlah yang ditegaskan oleh Imam al-Syāfi‘ī raḥimahullāh, bahkan beliau menafikan kesahihan maruah seorang pendakwah yang mencari kerehatan, seraya berkata:",
             "> *“Mencari kerehatan di dunia ini tidak wajar bagi orang-orang yang memiliki maruah; sesungguhnya salah seorang daripada mereka tidak pernah berhenti berpenat lelah pada setiap zaman.”*",
             "Apabila ditanya kepada salah seorang ahli zuhud tentang jalan yang membolehkan seorang Muslim tergolong dalam kalangan hamba pilihan Allah, beliau menjawab:",
             "> *“Apabila dia menanggalkan kerehatan, dan mencurahkan sepenuh tenaganya dalam ketaatan.”* <span class=\"fn-ref\" data-fn-id=\"13\" role=\"button\" tabindex=\"0\" title=\"Al-Khatib al-Baghdadi, *Tarikh Baghdad*, jld. 3, hlm. 75.\">[13]</span>",
             "Pendakwah yang jujur menanggalkan kerehatan lalu dia tidak lagi mengenalinya; dan kerehatan baginya hanyalah tinggal kenangan zaman mudanya semata-mata.",
-            "Adapun Imam Ahmad bin Hanbal rahimahullah, sesungguhnya perjalanan hidup beliau dalam mehnah fitnah al-Quran telah menterjemahkan sifat-sifat ini secara praktikal, sehinggakan beliau berpesan kepada anaknya:",
+            "Adapun Imam Ahmad bin Hanbal raḥimahullāh, sesungguhnya perjalanan hidup beliau dalam mehnah fitnah al-Quran telah menterjemahkan sifat-sifat ini secara praktikal, sehinggakan beliau berpesan kepada anaknya:",
             "> *“Wahai anakku! Sesungguhnya aku telah mencurahkan segenap tenaga keupayaan daripada diriku,”*",
             "iaitu dalam menghadapi mehnah tersebut. <span class=\"fn-ref\" data-fn-id=\"14\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Jauzi, *Manaqib al-Imam Ahmad*, hlm. 339.\">[14]</span>",
             "Dengan kenyataan itu, beliau telah meletakkan satu tanda ukur yang tidak membenarkan seseorang pendakwah mengurangkannya atau tercicir daripadanya. Maka wajib ke atas seorang pendakwah mencurahkan sepenuh tenaga daripada dirinya, serta menghabiskan seluruh keupayaannya untuk berkhidmat kepada dakwah.",
@@ -1148,11 +1148,11 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 13,
-              "text": "Al-Khatib al-Baghdadi, *Tarikh Baghdad*, jld. 3, hlm. 75."
+              "text": "Al-Khatib al-Baghdādī, *Tarikh Baghdad*, jld. 3, hlm. 75."
             },
             {
               "id": 14,
-              "text": "Ibnu al-Jauzi, *Manaqib al-Imam Ahmad*, hlm. 339."
+              "text": "Ibnu al-Jawzī, *Manaqib al-Imam Ahmad*, hlm. 339."
             },
             {
               "id": 15,
@@ -1165,13 +1165,13 @@ window.ALRAQAIQ_DATA = {
           "id": "c6_s11",
           "title": "Kerehatan Hakiki pada Langkah Pertama Menjejak Syurga",
           "paragraphs": [
-            "Oleh sebab itulah, apabila ditanya kepada Imam Ahmad bin Hanbal rahimahullah:",
+            "Oleh sebab itulah, apabila ditanya kepada Imam Ahmad bin Hanbal raḥimahullāh:",
             "> *“Bilakah seseorang hamba akan merasai kelazatan kerehatan?”*  \n> Beliau menjawab:  \n> *“Pada saat langkah pertama kakinya memijak ke dalam syurga.”* <span class=\"fn-ref\" data-fn-id=\"16\" role=\"button\" tabindex=\"0\" title=\"Ibnu Abi Ya&#39;la, *Tabaqat al-Hanabilah*, jld. 1, hlm. 293.\">[16]</span>",
             "Tatkala seorang insan yang lalai merasa pelik terhadap seorang pejuang yang berkorban lalu bertanya kepadanya: *“Sampai bilakah engkau ingin memenatkan dirimu?”* Jawapan pejuang tersebut amat pantas dan tegas:",
             "> *“Kerehatan jua yang kuinginkan!”* <span class=\"fn-ref\" data-fn-id=\"17\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Qayyim, *al-Fawa&#39;id*, hlm. 42.\">[17]</span>",
-            "Ibnu al-Qayyim rahimahullah menyimpulkan:",
+            "Ibnu al-Qayyim raḥimahullāh menyimpulkan:",
             "> *“Penuntut yang jujur dalam pencariannya: setiap kali ada sesuatu yang runtuh daripada keduniaannya, dia menjadikannya sebagai pembina bagi hati dan rohnya. Setiap kali berkurang sesuatu daripada urusan dunianya, dia menjadikannya sebagai pertambahan bagi akhiratnya. Setiap kali dihalang sesuatu daripada kelazatan dunianya, dia menjadikannya sebagai pertambahan bagi kelazatan akhiratnya. Dan setiap kali dia ditimpa kegelisahan, kesedihan, atau kedukaan di dunia, dia menjadikannya sebagai pelaburan bagi kegembiraan-kegembiraan akhiratnya.”* <span class=\"fn-ref\" data-fn-id=\"18\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*, hlm. 189.   ---\">[18]</span>",
-            "Dan sesiapa yang memandang fajar ganjaran pahala: nescaya terasa ringan baginya kegelapan taklif bebanan amal; sebagaimana yang diungkapkan oleh Ibnu al-Jauzi rahimahullah.",
+            "Dan sesiapa yang memandang fajar ganjaran pahala: nescaya terasa ringan baginya kegelapan taklif bebanan amal; sebagaimana yang diungkapkan oleh Ibnu al-Jawzī raḥimahullāh.",
             "Demi Allah! Taklif itu bukanlah satu kegelapan, namun ia hanyalah bahasa kiasan yang terpaksa digunakannya sebagaimana kita terpaksa menggunakannya, agar mereka yang masih nyenyak tidur dapat memahami maksud tujuannya."
           ],
           "footnotes": [
@@ -1198,19 +1198,19 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 2,
-          "text": "Majalah *al-Muslimun*, jld. 1, hlm. 595."
+          "text": "Majalah *al-Muslimūn*, jld. 1, hlm. 595."
         },
         {
           "id": 3,
-          "text": "Sayid Qutb, *Haza al-Din*, hlm. 10."
+          "text": "Sayyid Quṭb, *Haza al-Din*, hlm. 10."
         },
         {
           "id": 4,
-          "text": "Mustafa Sadiq al-Rafi'i, *Wahy al-Qalam*, jld. 1, hlm. 65."
+          "text": "Mustafa Sadiq al-Rāfi‘ī, *Wahy al-Qalam*, jld. 1, hlm. 65."
         },
         {
           "id": 5,
-          "text": "Abu al-Hasan al-Nadwi, kata pengantar untuk *Muzakkirat al-Da'wah wa al-Da'iyah*."
+          "text": "Abu al-Ḥasan al-Nadwī, kata pengantar untuk *Muzakkirat al-Da‘wah wa al-Dā‘iyah*."
         },
         {
           "id": 6,
@@ -1218,7 +1218,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 7,
-          "text": "Al-Maududi, *Tazkirah Du'at al-Islam*, hlm. 57."
+          "text": "Al-Maududi, *Tazkirah Du‘āt al-Islam*, hlm. 57."
         },
         {
           "id": 8,
@@ -1238,15 +1238,15 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 12,
-          "text": "Hasan al-Banna, *Majmu'ah Rasa'il al-Imam*, hlm. 498."
+          "text": "Ḥasan al-Bannā, *Majmū‘ah Rasā’il al-Imam*, hlm. 498."
         },
         {
           "id": 13,
-          "text": "Al-Khatib al-Baghdadi, *Tarikh Baghdad*, jld. 3, hlm. 75."
+          "text": "Al-Khatib al-Baghdādī, *Tarikh Baghdad*, jld. 3, hlm. 75."
         },
         {
           "id": 14,
-          "text": "Ibnu al-Jauzi, *Manaqib al-Imam Ahmad*, hlm. 339."
+          "text": "Ibnu al-Jawzī, *Manaqib al-Imam Ahmad*, hlm. 339."
         },
         {
           "id": 15,
@@ -1265,7 +1265,7 @@ window.ALRAQAIQ_DATA = {
           "text": "*Ibid.*, hlm. 189.   ---"
         }
       ],
-      "summary": "BAB 4: MENUJU KEGEMBIRAAN AKHIRAT\n### *(Menuju Kegembiraan Akhirat - نَحْوَ أَفْرَاحِ الآخِرَةِ)*\n\n* **Ringkasan Am Bab 4:**\n  Perjalanan seorang da'i adalah perjalanan merentas dunia yang fana menuju majlis-majlis kegembiraan abadi di syurga (*afrāḥ al-ākhirah*). Dunia ini bukanlah tempat berehat atau bersenang-lenang; martabat yang tinggi di akhirat hanya boleh ditebus dengan keletihan dan kelelahan yang berterusan di dunia.\n\n* **Intisari Subtajuk:**\n  * **• Ketinggian Martabat... Harganya Ialah Keletihan:**\n    * Kebahagiaan abadi tidak dapat diraih melalui keselesaan jasad; siapa yang inginkan kerehatan di akhirat mesti sanggup meletihkan dirinya di dunia.\n    * 🔑 **Kunci Amal:** Rela berpenat lelah dalam ketaatan kerana darjat kemuliaan di syurga tidak akan dicapai dengan bermalas-malasan.\n  * **• Engkau Pemilik Iman:**\n    * Iman yang mendalam memberikan daya tahan luar biasa kepada aktivis untuk mengharungi tekanan dan mehnah.\n    * 🔑 **Kunci Amal:** Sedari martabat agungmu sebagai pewaris iman yang dipertanggungjawabkan memimpin manusia ke jalan kebenaran.\n  * **• Manusia yang Paling Penat Ialah yang Agung Tuntutan Cita-Citanya:**\n    * Semakin tinggi himmah (cita-cita) seorang insan, semakin penat jasadnya memikul tuntutan jiwa tersebut.\n    * 🔑 **Kunci Amal:** Lapangkan dada menerima keletihan tugas dakwah kerana jiwa yang bercita-cita besar sanggup menanggung beban yang berat.\n  * **• Engkau Insan Merdeka yang Mulia:**\n    * Jiwa yang merdeka tidak sujud kepada kebendaan dan tidak tunduk kepada ugutan penguasa zalim.\n    * 🔑 **Kunci Amal:** Pertahankan kemerdekaan jiwa daripada menjadi hamba kepada hawa nafsu, pangkat, atau tekanan manusia.\n  * **• Engkau Pemilik Matlamat:**\n    * Matlamat yang jelas memandu da'i agar tidak terpesong oleh godaan remeh di tepi jalan.\n    * 🔑 **Kunci Amal:** Sedari martabat agungmu sebagai pewaris iman yang dipertanggungjawabkan memimpin manusia ke jalan kebenaran.\n  * **• Engkau Penuntut Akses Menuju Allah:**\n    * Mendekatkan diri kepada Allah melalui pintu-pintu ketaatan dan tawajuh yang ikhlas.\n    * 🔑 **Kunci Amal:** Rebut jalan kedekatan kepada Allah melalui amal soleh yang konsisten dan doa munajat yang berterusan.\n  * **• Hakikat Ujian Kelalaian dan Jiwa yang Diwakafkan untuk Allah:**\n    * Ujian terbesar pendakwah bukanlah mehnah penjara semata-mata, sebaliknya kelalaian; jiwa da'i adalah harta wakaf milik Allah Taala (*Waqfun Lillahi Ta'ala*) yang wajib sentiasa dinyalakan dengan api keprihatinan dakwah.\n    * 🔑 **Kunci Amal:** Wakafkan jiwa dan raga untuk perjuangan Islam dan lawan segala godaan kelalaian yang mencuri waktu produktifmu.\n  * **• Bahaya Kerehatan dan Kewaspadaan daripada Lena Kelalaian:**\n    * Kerehatan bagi pejuang merupakan satu kelalaian; kerehatan fizikal dan perkara mubah hanya diambil sekadar memulihkan kesegaran jasad untuk kembali beramal dan berwaspada di benteng dakwah.\n    * 🔑 **Kunci Amal:** Bangkit daripada tidur kelalaian dan sentiasa berwaspada terhadap tipu daya kerehatan yang melumpuhkan himmah.\n  * **• Fitnah Ketamadunan Moden dan Neraca Masa Imam Hasan al-Banna:**\n    * Ketamadunan moden memudahkan limpahan fitnah syahwat dan kelalaian; da'i wajib menghayati neraca Imam Hasan al-Banna bahawa *\"Masa itu ialah Kehidupan\"* dan merancang setiap detik untuk ketaatan.\n    * 🔑 **Kunci Amal:** Praktikkan neraca waktu Imam Hasan al-Banna: 'Kewajipan kita jauh lebih banyak daripada waktu yang ada!'\n  * **• Keteladanan Imam Ahmad Menanggalkan Kerehatan dalam Mehnah:**\n    * Maruah pejuang menuntut penanggalan kerehatan; mencontohi ketabahan Imam Ahmad yang mencurahkan segenap tenaga keupayaan (*badzaltu majhūdī*) sehingga keletihan fizikal bertukar menjadi kelazatan rohani.\n    * 🔑 **Kunci Amal:** Teladani keteguhan Imam Ahmad bin Hanbal yang menanggalkan kerehatan jasad demi mempertahankan kesucian akidah Islam.\n  * **• Kerehatan Hakiki pada Langkah Pertama Menjejak Syurga:**\n    * Kerehatan sejati bagi da'i bukanlah di atas tilam dunia, melainkan tatkala kaki pertama melangkah masuk ke dalam Syurga; fajar ganjaran pahala meringankan segala beban taklif.\n\n    * 🔑 **Kunci Amal:** Bersabarlah mengharungi kepenatan dunia kerana kerehatan hakiki seorang mukmin hanyalah tatkala kaki pertama melangkah ke dalam syurga.\n---"
+      "summary": "BAB 4: MENUJU KEGEMBIRAAN AKHIRAT\n### *(Menuju Kegembiraan Akhirat - نَحْوَ أَفْرَاحِ الآخِرَةِ)*\n\n* **Ringkasan Am Bab 4:**\n  Perjalanan seorang da‘i adalah perjalanan merentas dunia yang fana menuju majlis-majlis kegembiraan abadi di syurga (*afrāḥ al-ākhirah*). Dunia ini bukanlah tempat berehat atau bersenang-lenang; martabat yang tinggi di akhirat hanya boleh ditebus dengan keletihan dan kelelahan yang berterusan di dunia.\n\n* **Intisari Subtajuk:**\n  * **• Ketinggian Martabat... Harganya Ialah Keletihan:**\n    * Kebahagiaan abadi tidak dapat diraih melalui keselesaan jasad; siapa yang inginkan kerehatan di akhirat mesti sanggup meletihkan dirinya di dunia.\n    * 🔑 **Kunci Amal:** Rela berpenat lelah dalam ketaatan kerana darjat kemuliaan di syurga tidak akan dicapai dengan bermalas-malasan.\n  * **• Engkau Pemilik Iman:**\n    * Iman yang mendalam memberikan daya tahan luar biasa kepada aktivis untuk mengharungi tekanan dan mehnah.\n    * 🔑 **Kunci Amal:** Sedari martabat agungmu sebagai pewaris iman yang dipertanggungjawabkan memimpin manusia ke jalan kebenaran.\n  * **• Manusia yang Paling Penat Ialah yang Agung Tuntutan Cita-Citanya:**\n    * Semakin tinggi himmah (cita-cita) seorang insan, semakin penat jasadnya memikul tuntutan jiwa tersebut.\n    * 🔑 **Kunci Amal:** Lapangkan dada menerima keletihan tugas dakwah kerana jiwa yang bercita-cita besar sanggup menanggung beban yang berat.\n  * **• Engkau Insan Merdeka yang Mulia:**\n    * Jiwa yang merdeka tidak sujud kepada kebendaan dan tidak tunduk kepada ugutan penguasa zalim.\n    * 🔑 **Kunci Amal:** Pertahankan kemerdekaan jiwa daripada menjadi hamba kepada hawa nafsu, pangkat, atau tekanan manusia.\n  * **• Engkau Pemilik Matlamat:**\n    * Matlamat yang jelas memandu da‘i agar tidak terpesong oleh godaan remeh di tepi jalan.\n    * 🔑 **Kunci Amal:** Sedari martabat agungmu sebagai pewaris iman yang dipertanggungjawabkan memimpin manusia ke jalan kebenaran.\n  * **• Engkau Penuntut Akses Menuju Allah:**\n    * Mendekatkan diri kepada Allah melalui pintu-pintu ketaatan dan tawajuh yang ikhlas.\n    * 🔑 **Kunci Amal:** Rebut jalan kedekatan kepada Allah melalui amal soleh yang konsisten dan doa munajat yang berterusan.\n  * **• Hakikat Ujian Kelalaian dan Jiwa yang Diwakafkan untuk Allah:**\n    * Ujian terbesar pendakwah bukanlah mehnah penjara semata-mata, sebaliknya kelalaian; jiwa da‘i adalah harta wakaf milik Allah Taala (*Waqfun Lillahi Ta‘ālā*) yang wajib sentiasa dinyalakan dengan api keprihatinan dakwah.\n    * 🔑 **Kunci Amal:** Wakafkan jiwa dan raga untuk perjuangan Islam dan lawan segala godaan kelalaian yang mencuri waktu produktifmu.\n  * **• Bahaya Kerehatan dan Kewaspadaan daripada Lena Kelalaian:**\n    * Kerehatan bagi pejuang merupakan satu kelalaian; kerehatan fizikal dan perkara mubah hanya diambil sekadar memulihkan kesegaran jasad untuk kembali beramal dan berwaspada di benteng dakwah.\n    * 🔑 **Kunci Amal:** Bangkit daripada tidur kelalaian dan sentiasa berwaspada terhadap tipu daya kerehatan yang melumpuhkan himmah.\n  * **• Fitnah Ketamadunan Moden dan Neraca Masa Imam Ḥasan al-Bannā:**\n    * Ketamadunan moden memudahkan limpahan fitnah syahwat dan kelalaian; da‘i wajib menghayati neraca Imam Ḥasan al-Bannā bahawa *\"Masa itu ialah Kehidupan\"* dan merancang setiap detik untuk ketaatan.\n    * 🔑 **Kunci Amal:** Praktikkan neraca waktu Imam Ḥasan al-Bannā: 'Kewajipan kita jauh lebih banyak daripada waktu yang ada!'\n  * **• Keteladanan Imam Ahmad Menanggalkan Kerehatan dalam Mehnah:**\n    * Maruah pejuang menuntut penanggalan kerehatan; mencontohi ketabahan Imam Ahmad yang mencurahkan segenap tenaga keupayaan (*badzaltu majhūdī*) sehingga keletihan fizikal bertukar menjadi kelazatan rohani.\n    * 🔑 **Kunci Amal:** Teladani keteguhan Imam Ahmad bin Hanbal yang menanggalkan kerehatan jasad demi mempertahankan kesucian akidah Islam.\n  * **• Kerehatan Hakiki pada Langkah Pertama Menjejak Syurga:**\n    * Kerehatan sejati bagi da‘i bukanlah di atas tilam dunia, melainkan tatkala kaki pertama melangkah masuk ke dalam Syurga; fajar ganjaran pahala meringankan segala beban taklif.\n\n    * 🔑 **Kunci Amal:** Bersabarlah mengharungi kepenatan dunia kerana kerehatan hakiki seorang mukmin hanyalah tatkala kaki pertama melangkah ke dalam syurga.\n---"
     },
     {
       "id": 7,
@@ -1280,13 +1280,13 @@ window.ALRAQAIQ_DATA = {
           "id": "c7_s0",
           "title": "Persaudaraan Syiar Dakwah Kita",
           "paragraphs": [
-            "Tasbih pada minit-minit waktu sahur yang amat berharga, serta pergaulan persaudaraan yang berpaksikan keimanan, merupakan dua tiang penegak yang saling bergandingan yang menjadi tunjang tertegaknya jemaah Islam, dan dua mata air yang memancarkan curahan kebaikan yang tidak pernah kering buat para da'i.",
+            "Tasbih pada minit-minit waktu sahur yang amat berharga, serta pergaulan persaudaraan yang berpaksikan keimanan, merupakan dua tiang penegak yang saling bergandingan yang menjadi tunjang tertegaknya jemaah Islam, dan dua mata air yang memancarkan curahan kebaikan yang tidak pernah kering buat para da‘i.",
             "( \"Kedua-duanya merupakan dua tiang penegak yang menjadi tunjang tertegaknya jemaah Islam, serta sarana bagi jemaah tersebut menunaikan peranannya yang agung dan berat. Sekiranya salah satu daripadanya runtuh, maka tidak akan wujud lagi jemaah Islam, dan tiada lagi peranan yang mampu ditunaikannya.\" ) <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"Sayid Qutb, *Fī Zhilāl al-Qur&#39;ān*, jld. 4, hlm. 22–32.\">[1]</span>"
           ],
           "footnotes": [
             {
               "id": 1,
-              "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 4, hlm. 22–32."
+              "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 4, hlm. 22–32."
             }
           ],
           "summary": "### *(Persaudaraan Syiar Dakwah Kita)*\n\n* Mengintegrasikan hubungan ukhuwwah dengan amalan ibadah malam dan zikir bersama.\n    * 🔑 **Kunci Amal:** Suburkan kasih sayang kerana Allah dan tautkan hati-hati para pendakwah melalui ziarah, doa rabitah, dan tolong-menolong."
@@ -1302,10 +1302,10 @@ window.ALRAQAIQ_DATA = {
             "*...dan jangan sekali-kali kamu mati melainkan dalam keadaan kamu seorang Muslim.*",
             "Kematian adalah perkara ghaib yang tidak diketahui oleh manusia bila ia akan menjemputnya. Oleh itu, sesiapa yang berhasrat agar tidak mati melainkan sebagai seorang Muslim, maka jalannya adalah dengan berada dalam keadaan berserah diri (*Islam*) sejak detik ini, dan kekal sebagai seorang Muslim pada setiap hembusan nafas. Penyebutan perkataan *Islam* selepas *takwa* memberi isyarat kepada maknanya yang luas: iaitu penyerahan diri secara mutlak kepada Allah, taat kepada-Nya, mengikut manhaj-Nya, dan berhukum dengan kitab-Nya — dan inilah makna yang ditegaskan oleh surah Ali 'Imran pada segenap bahagiannya.\" )",
             "( \"Inilah tiang penegak pertama yang menjadi tunjang tertegaknya jemaah Islam bagi membuktikan kewujudannya dan melaksanakan peranannya. Hal ini kerana tanpa tiang penegak ini, setiap perhimpunan hanyalah merupakan perhimpunan jahiliah; tiada manhaj daripada Allah yang menjadi asas perhimpunan sesuatu umat, dan tiada pula kepimpinan yang berpandukan petunjuk di atas muka bumi, sebaliknya yang memimpin hanyalah kepimpinan jahiliah semata-mata.\" ) <span class=\"fn-ref\" data-fn-id=\"2\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[2]</span>",
-            "( \"Pasti tidak dapat tidak, mesti ada keimanan kepada Allah untuk meletakkan neraca pertimbangan yang tepat bagi segala nilai, serta memberikan takrifan yang sahih tentang apa yang ma'ruf dan apa yang munkar. Hal ini kerana kesepakatan jemaah semata-mata tidak memadai; kerosakan kadangkala boleh bermaharajalela sehingga menggoncangkan neraca pertimbangan dan merosakkannya. Oleh sebab itu, mesti ada rujukan kepada suatu tasawur yang teguh dan tetap bagi kebaikan dan kejahatan, keutamaan dan kehinaan, serta yang ma'ruf dan yang munkar, yang bersandarkan kepada suatu paksi yang lain daripada kesepakatan manusia dalam mana-mana generasi.\" )",
+            "( \"Pasti tidak dapat tidak, mesti ada keimanan kepada Allah untuk meletakkan neraca pertimbangan yang tepat bagi segala nilai, serta memberikan takrifan yang sahih tentang apa yang ma‘rūf dan apa yang munkar. Hal ini kerana kesepakatan jemaah semata-mata tidak memadai; kerosakan kadangkala boleh bermaharajalela sehingga menggoncangkan neraca pertimbangan dan merosakkannya. Oleh sebab itu, mesti ada rujukan kepada suatu tasawur yang teguh dan tetap bagi kebaikan dan kejahatan, keutamaan dan kehinaan, serta yang ma‘rūf dan yang munkar, yang bersandarkan kepada suatu paksi yang lain daripada kesepakatan manusia dalam mana-mana generasi.\" )",
             "Inilah yang dijelmakan oleh keimanan, iaitu dengan menegakkan tasawur yang benar tentang alam kewujudan dan hubungannya dengan Sang Pencipta, serta tentang manusia, matlamat kewujudannya dan kedudukannya yang hakiki di alam semesta ini. Daripada tasawur umum inilah terpancar kaedah-kaedah akhlak; daripada pendorong untuk mencari keredaan Allah SWT dan menjauhi kemurkaan-Nya manusia terdorong untuk melaksanakan kaedah-kaedah ini; dan daripada kekuasaan Allah di dalam sanubari serta kedaulatan syariat-Nya di tengah masyarakat tertegaklah penjagaan dan pemeliharaan ke atas kaedah-kaedah tersebut.",
-            "Seterusnya, keimanan juga amat dituntut agar para da'i memiliki sifat yang sentiasa menyeru kepada kebaikan, mengajak kepada yang ma'ruf dan mencegah daripada yang munkar; agar mereka terus melangkah di jalan yang sukar ini sambil menanggung segala bebannya. Mereka berhadapan dengan thaghut kejahatan dalam puncak keangkuhan dan kesombongannya; menghadapi gelora nafsu syahwat dalam kedahsyatan dan keterlanjurannya; serta berhadapan dengan kelesuan jiwa dan kelemahan tekad manusia. Bekalan mereka hanyalah keimanan, persediaan senjata mereka ialah keimanan, dan sandaran mereka ialah Allah SWT semata-mata. Setiap bekalan selain keimanan pasti akan habis, setiap persediaan senjata selain keimanan pasti tumpul, dan setiap sandaran selain Allah pasti runtuh rebah. <span class=\"fn-ref\" data-fn-id=\"3\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[3]</span>",
-            "Iqbal menceritakan kepada kita tentang apa yang telah dihasilkan oleh penyatuan tasawur melalui keimanan ini — iaitu perkara yang disedari dan digariskan oleh Sayid Qutb *rahimahullah* — seraya melantunkan:",
+            "Seterusnya, keimanan juga amat dituntut agar para da‘i memiliki sifat yang sentiasa menyeru kepada kebaikan, mengajak kepada yang ma‘rūf dan mencegah daripada yang munkar; agar mereka terus melangkah di jalan yang sukar ini sambil menanggung segala bebannya. Mereka berhadapan dengan thaghut kejahatan dalam puncak keangkuhan dan kesombongannya; menghadapi gelora nafsu syahwat dalam kedahsyatan dan keterlanjurannya; serta berhadapan dengan kelesuan jiwa dan kelemahan tekad manusia. Bekalan mereka hanyalah keimanan, persediaan senjata mereka ialah keimanan, dan sandaran mereka ialah Allah SWT semata-mata. Setiap bekalan selain keimanan pasti akan habis, setiap persediaan senjata selain keimanan pasti tumpul, dan setiap sandaran selain Allah pasti runtuh rebah. <span class=\"fn-ref\" data-fn-id=\"3\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[3]</span>",
+            "Iqbal menceritakan kepada kita tentang apa yang telah dihasilkan oleh penyatuan tasawur melalui keimanan ini — iaitu perkara yang disedari dan digariskan oleh Sayyid Quṭb *raḥimahullāh* — seraya melantunkan:",
             "**وَحَّدَ الرَّأْيَ لَنَا وَالفِكْرَة**\n**كَسِهَامٍ جَمَعَتْهَا جَعْبَة**\n**نَحْنُ فِكْرٌ وَخَيَالٌ وَاحِدٌ**\n**وَرَجَاءٌ وَمَآلٌ وَاحِدُ**",
             "*Dia menyatukan pandangan dan fikiran kita,*\n*laksana anak-anak panah yang dihimpunkan di dalam satu kantung tabung.*\n*Kita adalah satu fikiran dan satu cita-cita,*\n*satu pengharapan dan satu kesudahan.* <span class=\"fn-ref\" data-fn-id=\"4\" role=\"button\" tabindex=\"0\" title=\"Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 89.\">[4]</span>",
             "Inilah puncak kesatuan yang paling tinggi, yang tercapai dengan sarana yang paling murni: pandangannya satu, pemikiran dan cita-citanya satu, pengharapan dan kesudahannya satu — kesemuanya dikurniakan oleh keimanan. Betapa mudahnya hati yang telah memiliki keimanan yang bersih dan murni ini untuk mencapai kurniaan-kurniaan yang sangat bernilai itu."
@@ -1321,7 +1321,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 4,
-              "text": "Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 89."
+              "text": "Muḥammad Iqbāl, *Dīwān al-Asrār wa al-Rumūz*, hlm. 89."
             }
           ],
           "summary": "### *(Ketakwaan Terlebih Dahulu)*\n\n* Persaudaraan yang hakiki tidak akan tegak melainkan di atas paksi takwa; ikatan tanpa takwa akan bertukar menjadi permusuhan di akhirat.\n    * 🔑 **Kunci Amal:** Asaskan persaudaraan di atas paksi takwa kepada Allah, bukan atas dasar kepentingan peribadi atau sentimen asabiah."
@@ -1337,7 +1337,7 @@ window.ALRAQAIQ_DATA = {
             "Persaudaraan yang berpegang teguh dengan tali Allah ini merupakan suatu nikmat yang dilimpahkan oleh Allah kepada jemaah Islam yang pertama, dan ia adalah nikmat yang sentiasa dikurniakan oleh Allah kepada hamba-hamba yang dikasihi-Nya.\" ) <span class=\"fn-ref\" data-fn-id=\"5\" role=\"button\" tabindex=\"0\" title=\"Sayid Qutb, *Fī Zhilāl al-Qur&#39;ān*, jld. 4, hlm. 23–28.\">[5]</span>",
             "( \"Demikianlah jemaah Islam yang pertama tertegak di Madinah — berasaskan kedua-dua tiang penegak ini: berasaskan keimanan kepada Allah... iaitu keimanan yang memancar daripada makrifatullah SWT serta penghayatan terhadap sifat-sifat-Nya di dalam sanubari, daripada ketakwaan kepada-Nya dan muraqabah terhadap-Nya, serta kepekaan jiwa dan sensitiviti batin hingga ke tahap yang luar biasa yang tidak pernah disaksikan melainkan dalam keadaan yang amat jarang berlaku. Di samping itu, ia tertegak di atas landasan cinta: cinta yang melimpah-ruah dan murni, kasih sayang yang manis dan indah, serta solidariti (*takaful*) yang padu dan mendalam. Jemaah itu telah mencapai tahap yang begitu tinggi dalam semua perkara tersebut, sehinggakan jika bukan kerana peristiwa persaudaraan (*mu'akhah*) antara kaum Muhajirin dan Ansar itu benar-benar berlaku dalam realiti sejarah, nescaya ia akan dianggap sebagai igauan para pemimpi! Ia adalah kisah daripada alam kenyataan, namun tabiatnya persis dengan alam visi yang diimpikan! Ia adalah kisah yang berlaku di atas bumi ini, namun keindahannya bagaikan berasal daripada alam keabadian dan syurga!",
             "Di atas asas keimanan seperti inilah, dan di atas persaudaraan yang sedemikian rupa, manhaj Allah akan tertegak di atas muka bumi pada setiap zaman.\" ) <span class=\"fn-ref\" data-fn-id=\"6\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[6]</span>",
-            "Daripada sinilah lahirnya usaha untuk kembali menegaskan makna persaudaraan ini sebagai salah satu juzuk penting dalam menghidupkan fiqh dakwah. Sesungguhnya persaudaraan merupakan syiar bagi dakwah kita, syiar dan lambangnya, serta perjanjian teguh yang telah kita ikrarkan, dan piagam yang telah dimeteraikan oleh dakwah ini ke atas dirinya sendiri. Pengalaman demi pengalaman dakwah kita yang diberkati ini yang datang silih berganti sentiasa membekalkan panduan dan kefahaman baharu, mendorongnya mencari segenap sarana menuju fadhilah ini, serta menghimpunkan para pendukungnya kerana Allah di atas dasar saling berkasih sayang, saling membantu dan bertolak ansur. Kesemua ini menyempurnakan tiang-tiang penegak yang kukuh ini, dan kemuncaknya ialah apabila ia menyaksikan — selepas kesatuan tasawur, pemikiran, cita-cita, pengharapan dan kesudahan — terbinanya pula kesatuan hati dan kesatuan roh; bahkan kesatuan lafaz juga, sehingga lafaz yang dilaungkan hanyalah satu seruan yang seragam, dengan kalimah-kalimah yang berdekatan yang menzahirkan satu kefahaman yang sama, persis sebagaimana yang dihasratkan oleh Iqbal *rahimahullah* ketika berkata:",
+            "Daripada sinilah lahirnya usaha untuk kembali menegaskan makna persaudaraan ini sebagai salah satu juzuk penting dalam menghidupkan fiqh dakwah. Sesungguhnya persaudaraan merupakan syiar bagi dakwah kita, syiar dan lambangnya, serta perjanjian teguh yang telah kita ikrarkan, dan piagam yang telah dimeteraikan oleh dakwah ini ke atas dirinya sendiri. Pengalaman demi pengalaman dakwah kita yang diberkati ini yang datang silih berganti sentiasa membekalkan panduan dan kefahaman baharu, mendorongnya mencari segenap sarana menuju fadhilah ini, serta menghimpunkan para pendukungnya kerana Allah di atas dasar saling berkasih sayang, saling membantu dan bertolak ansur. Kesemua ini menyempurnakan tiang-tiang penegak yang kukuh ini, dan kemuncaknya ialah apabila ia menyaksikan — selepas kesatuan tasawur, pemikiran, cita-cita, pengharapan dan kesudahan — terbinanya pula kesatuan hati dan kesatuan roh; bahkan kesatuan lafaz juga, sehingga lafaz yang dilaungkan hanyalah satu seruan yang seragam, dengan kalimah-kalimah yang berdekatan yang menzahirkan satu kefahaman yang sama, persis sebagaimana yang dihasratkan oleh Iqbal *raḥimahullāh* ketika berkata:",
             "**نَحْنُ مِنْ نُعْمَائِهِ حِلْفُ إِخَاءْ**\n**قَلْبُنَا وَالرُّوْحُ وَاللَّفْظُ سَوَاءْ**",
             "*Berkat nikmat-Nya, kita mengikat janji setia persaudaraan,*\n*hati, roh, dan ucapan lafaz kita menjadi satu.* <span class=\"fn-ref\" data-fn-id=\"7\" role=\"button\" tabindex=\"0\" title=\"Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 89.\">[7]</span>",
             "Beliau tidak berpuas hati setakat kesatuan hati semata-mata, sehinggalah ucapan-ucapan lafaz turut disatukan."
@@ -1345,7 +1345,7 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 5,
-              "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 4, hlm. 23–28."
+              "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 4, hlm. 23–28."
             },
             {
               "id": 6,
@@ -1353,7 +1353,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 7,
-              "text": "Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 89."
+              "text": "Muḥammad Iqbāl, *Dīwān al-Asrār wa al-Rumūz*, hlm. 89."
             }
           ],
           "summary": "### *(Kita Mengiringinya dengan Persaudaraan...)*\n\n* Mengintegrasikan hubungan ukhuwwah dengan amalan ibadah malam dan zikir bersama.\n    * 🔑 **Kunci Amal:** Suburkan kasih sayang kerana Allah dan tautkan hati-hati para pendakwah melalui ziarah, doa rabitah, dan tolong-menolong."
@@ -1362,13 +1362,13 @@ window.ALRAQAIQ_DATA = {
           "id": "c7_s3",
           "title": "Ikatan Perjanjian Persaudaraan",
           "paragraphs": [
-            "Kesatuan ini akan terus berkembang mekar sehinggalah ia menjadi satu ikatan perjanjian yang wajib ditunaikan. Ibnu Taimiyah *rahimahullah* telah mengulas tentang \"ikatan perjanjian persaudaraan\" ini, seraya menjelaskan bahawa hak-hak yang diwujudkan oleh mereka — sekiranya hak-hak tersebut tergolong dalam jenis apa yang telah diperakui oleh Nabi SAW dalam hadis-hadis baginda bagi setiap orang mukmin ke atas mukmin yang lain — maka hak-hak tersebut: ( \"Merupakan hak-hak yang wajib ditunaikan berasaskan tuntutan keimanan itu sendiri. Komitmen terhadapnya adalah setaraf dengan komitmen menunaikan solat, zakat, puasa dan haji; dan perjanjian untuk melaksanakannya adalah sama seperti perjanjian untuk menunaikan apa yang telah diwajibkan oleh Allah dan Rasul-Nya. Hak-hak ini tetap mengikat ke atas setiap mukmin, sekalipun tidak pernah diadakan perjanjian mu'akhah (persaudaraan khusus) antara mereka berdua.\" ) <span class=\"fn-ref\" data-fn-id=\"8\" role=\"button\" tabindex=\"0\" title=\"Ibnu Taimiyah, *Majmū&#39; Fatāwā*, jld. 11, hlm. 101.\">[8]</span>",
-            "Oleh itu, ikatan perjanjian persaudaraan ini datang untuk memperkukuh hak-hak tersebut. Tidak timbul sebarang perselisihan pendapat melainkan dalam perkara pewarisan harta pusaka apabila tiada hubungan kerabat, sebagaimana yang pernah berlaku antara golongan Ansar dan Muhajirin yang saling mewarisi melalui ikatan persaudaraan yang telah diperakui oleh Nabi SAW antara mereka pada awal kedatangan baginda ke Madinah; majoriti fuqaha' berpandangan bahawa hukum tersebut telah dinasakhkan, manakala Abu Hanifah dan Ahmad bin Hanbal membenarkannya menurut salah satu riwayat daripada beliau.",
-            "Sesungguhnya ikatan perjanjian persaudaraan ini menambahkan lagi keteguhan kewajipan iman. Apa yang kita saksikan padanya tidak lain melainkan persis dengan baiah kedua yang diikrarkan oleh Salamah bin al-Akwa' RA, di mana baiah kedua itu mengukuhkan baiah pertamanya, sedangkan kedua-dua baiah itu berlangsung dalam tempoh satu jam yang sama pada hari Perjanjian Hudaibiah di bawah pohon al-Ridhwan. Sebagaimana yang diriwayatkan daripada beliau dalam *Sahih al-Bukhari* melalui katanya: ( \"Kami telah berbaiah kepada Nabi SAW di bawah pohon tersebut, lalu baginda bersabda kepadaku: *Wahai Salamah, tidakkah engkau mahu berbaiah?* Aku menjawab: Wahai Rasulullah, sesungguhnya aku telah berbaiah pada pusingan yang pertama tadi. Baginda bersabda: *Dan pada pusingan yang kedua ini juga!*\" ) <span class=\"fn-ref\" data-fn-id=\"9\" role=\"button\" tabindex=\"0\" title=\"*Ṣaḥīḥ al-Bukhārī*, jld. 9, hlm. 98.\">[9]</span>",
+            "Kesatuan ini akan terus berkembang mekar sehinggalah ia menjadi satu ikatan perjanjian yang wajib ditunaikan. Ibnu Taimiyah *raḥimahullāh* telah mengulas tentang \"ikatan perjanjian persaudaraan\" ini, seraya menjelaskan bahawa hak-hak yang diwujudkan oleh mereka — sekiranya hak-hak tersebut tergolong dalam jenis apa yang telah diperakui oleh Nabi SAW dalam hadis-hadis baginda bagi setiap orang mukmin ke atas mukmin yang lain — maka hak-hak tersebut: ( \"Merupakan hak-hak yang wajib ditunaikan berasaskan tuntutan keimanan itu sendiri. Komitmen terhadapnya adalah setaraf dengan komitmen menunaikan solat, zakat, puasa dan haji; dan perjanjian untuk melaksanakannya adalah sama seperti perjanjian untuk menunaikan apa yang telah diwajibkan oleh Allah dan Rasul-Nya. Hak-hak ini tetap mengikat ke atas setiap mukmin, sekalipun tidak pernah diadakan perjanjian mu'akhah (persaudaraan khusus) antara mereka berdua.\" ) <span class=\"fn-ref\" data-fn-id=\"8\" role=\"button\" tabindex=\"0\" title=\"Ibnu Taimiyah, *Majmū&#39; Fatāwā*, jld. 11, hlm. 101.\">[8]</span>",
+            "Oleh itu, ikatan perjanjian persaudaraan ini datang untuk memperkukuh hak-hak tersebut. Tidak timbul sebarang perselisihan pendapat melainkan dalam perkara pewarisan harta pusaka apabila tiada hubungan kerabat, sebagaimana yang pernah berlaku antara golongan Ansar dan Muhajirin yang saling mewarisi melalui ikatan persaudaraan yang telah diperakui oleh Nabi SAW antara mereka pada awal kedatangan baginda ke Madinah; majoriti fuqahā’' berpandangan bahawa hukum tersebut telah dinasakhkan, manakala Abu Hanifah dan Ahmad bin Hanbal membenarkannya menurut salah satu riwayat daripada beliau.",
+            "Sesungguhnya ikatan perjanjian persaudaraan ini menambahkan lagi keteguhan kewajipan iman. Apa yang kita saksikan padanya tidak lain melainkan persis dengan bay‘ah kedua yang diikrarkan oleh Salamah bin al-Akwa' RA, di mana bay‘ah kedua itu mengukuhkan bay‘ah pertamanya, sedangkan kedua-dua bay‘ah itu berlangsung dalam tempoh satu jam yang sama pada hari Perjanjian Hudaibiah di bawah pohon al-Ridhwan. Sebagaimana yang diriwayatkan daripada beliau dalam *Sahih al-Bukhārī* melalui katanya: ( \"Kami telah berbaiah kepada Nabi SAW di bawah pohon tersebut, lalu baginda bersabda kepadaku: *Wahai Salamah, tidakkah engkau mahu berbaiah?* Aku menjawab: Wahai Rasulullah, sesungguhnya aku telah berbaiah pada pusingan yang pertama tadi. Baginda bersabda: *Dan pada pusingan yang kedua ini juga!*\" ) <span class=\"fn-ref\" data-fn-id=\"9\" role=\"button\" tabindex=\"0\" title=\"*Ṣaḥīḥ al-Bukhārī*, jld. 9, hlm. 98.\">[9]</span>",
             "Begitulah juga orang-orang Islam: Islam telah mewajibkan hak-hak tertentu bagi sebahagian mereka ke atas sebahagian yang lain, namun mereka saling berbaiah dengan ikatan perjanjian persaudaraan pada peringkat yang kedua, sebagai penambahan amal kebajikan, tuntutan untuk lebih mengukuhkan ikatan, serta menjadi faktor peringatan; agar terbinalah sebuah jemaah yang bersatu padu, saling mengasihi, padu dan utuh, persis dengan apa yang disifatkan oleh Iqbal dalam kitab *Rumūz*-nya ketika berkata:",
             "**كُلُّ فَرْدٍ بِأَخِيْهِ ائْتَلَفَا**\n**مِثْلَ دُرٍّ فِي سُمُوْطٍ أُلِفَا**\n**لَفَّهُمْ فِي عَيْشِهِمْ مُعْتَرَكُ**\n**كُلُّ فَرْدٍ بِأَخِيْهِ مُمْسِكُ**\n**مِنْ جِذَابٍ تَتَوَالَى الأَنْجُمُ**\n**كَوْكَبٌ مِنْ كَوْكَبٍ مُسْتَحْكَمُ**",
             "*Setiap individu bersatu mesra dengan saudaranya,*\n*laksana mutiara yang tersusun indah pada untaian kalung.*\n*Medan perjuangan hidup menghimpunkan mereka bersama,*\n*setiap insan berpaut erat pada saudaranya.*\n*Melalui daya tarikan graviti, bintang-bintang beredar teratur,*\n*satu gugusan saling berpaut teguh dengan gugusan yang lain.* <span class=\"fn-ref\" data-fn-id=\"10\" role=\"button\" tabindex=\"0\" title=\"Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 84.\">[10]</span>",
-            "Oleh yang demikian, tiada amal yang lebih bernilai bagi seorang da'i Muslim pada hari ini selain daripada memulakan langkah di waktu pagi — dengan kurniaan Allah SWT — lalu mendidik seorang pemuda yang sedang meningkat naik, membimbingnya dan membantunya, sehingga pemuda itu menjadi mantap di atas ikatan perjanjian persaudaraan, lalu mengagumkan para da'i yang lain dan membangkitkan kemarahan orang-orang kafir."
+            "Oleh yang demikian, tiada amal yang lebih bernilai bagi seorang da‘i Muslim pada hari ini selain daripada memulakan langkah di waktu pagi — dengan kurniaan Allah SWT — lalu mendidik seorang pemuda yang sedang meningkat naik, membimbingnya dan membantunya, sehingga pemuda itu menjadi mantap di atas ikatan perjanjian persaudaraan, lalu mengagumkan para da‘i yang lain dan membangkitkan kemarahan orang-orang kafir."
           ],
           "footnotes": [
             {
@@ -1381,7 +1381,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 10,
-              "text": "Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 84."
+              "text": "Muḥammad Iqbāl, *Dīwān al-Asrār wa al-Rumūz*, hlm. 84."
             }
           ],
           "summary": "### *(Ikatan Perjanjian Persaudaraan)*\n\n* Menjaga hak-hak persaudaraan seperti menjaga amanah akidah.\n    * 🔑 **Kunci Amal:** Pelihara kesucian janji setia ukhuwah dan jangan sesekali mengkhianati amanah sahabat seperjuangan."
@@ -1390,16 +1390,16 @@ window.ALRAQAIQ_DATA = {
           "id": "c7_s4",
           "title": "Neraca Persahabatan",
           "paragraphs": [
-            "Demikianlah persaudaraan sesama da'i menjadi rukun yang terpenting dalam tarbiah kita selepas solat dan tasbih. Tiada satu bahagian pun daripada harakah Islam yang melepaskan dirinya terjun ke medan amal umum sebelum menyemai dan menghidupkan makna-makna persaudaraan yang berteraskan keimanan dalam kalangan anggotanya, melainkan ia pasti akan mengecap padah buruk daripada sikap sambil lewa dan kecuaiannya itu. Tiada pilihan lain bagi seorang da'i melainkan permulaan langkahnya mesti melalui jalan keimanan dan memanfaatkan minit-minit malam yang berharga; serta adab persaudaraan diterjemahkan dalam bentuk saling menasihati, saling membantu dan saling mengasihi yang menghimpunkan hati-hati. Adab ini mendidiknya bersikap santun dan menahan marah (*al-tahallum*) — jika belum mampu bersikap santun sepenuhnya (*al-hilm*) — ketika menghadapi kelambatan orang yang mencuaikan kewajipan serta memaafkan ketelanjuran orang yang mendesak; sama seperti ia mendidiknya memberi ganjaran, menepati janji dan berterima kasih ketika saudaranya bersegera mengambil inisiatif, serta bersikap tawaduk dan merendah diri.",
-            "Imam al-Banna *rahimahullah* amat menyukai adab ini untuk para da'i, lalu beliau meletakkan manhaj baginya agar: ( \"Mengangkat persaudaraan mereka daripada tahap percakapan dan teori semata-mata kepada tahap perbuatan dan amali.\" ) <span class=\"fn-ref\" data-fn-id=\"11\" role=\"button\" tabindex=\"0\" title=\"Hasan al-Banna, *Risālah al-Ta&#39;ālīm* dlm. *Majmū&#39;ah Rasā&#39;il al-Imām*, hlm. 28.\">[11]</span> Beliau — semoga Allah merahmati beliau — telah melihat persaudaraan generasi awal yang menyejukkan pandangan matanya ketika hayatnya, serta menjadi bukti hidup buat orang-orang yang mencintainya selepas ketiadaannya, agar mereka sentiasa berpegang dengan keindahan adab ini, dan segera kembali kepadanya apabila tersedar daripada kealpaan.",
+            "Demikianlah persaudaraan sesama da‘i menjadi rukun yang terpenting dalam tarbiah kita selepas solat dan tasbih. Tiada satu bahagian pun daripada harakah Islam yang melepaskan dirinya terjun ke medan amal umum sebelum menyemai dan menghidupkan makna-makna persaudaraan yang berteraskan keimanan dalam kalangan anggotanya, melainkan ia pasti akan mengecap padah buruk daripada sikap sambil lewa dan kecuaiannya itu. Tiada pilihan lain bagi seorang da‘i melainkan permulaan langkahnya mesti melalui jalan keimanan dan memanfaatkan minit-minit malam yang berharga; serta adab persaudaraan diterjemahkan dalam bentuk saling menasihati, saling membantu dan saling mengasihi yang menghimpunkan hati-hati. Adab ini mendidiknya bersikap santun dan menahan marah (*al-tahallum*) — jika belum mampu bersikap santun sepenuhnya (*al-hilm*) — ketika menghadapi kelambatan orang yang mencuaikan kewajipan serta memaafkan ketelanjuran orang yang mendesak; sama seperti ia mendidiknya memberi ganjaran, menepati janji dan berterima kasih ketika saudaranya bersegera mengambil inisiatif, serta bersikap tawaduk dan merendah diri.",
+            "Imam al-Banna *raḥimahullāh* amat menyukai adab ini untuk para da‘i, lalu beliau meletakkan manhaj baginya agar: ( \"Mengangkat persaudaraan mereka daripada tahap percakapan dan teori semata-mata kepada tahap perbuatan dan amali.\" ) <span class=\"fn-ref\" data-fn-id=\"11\" role=\"button\" tabindex=\"0\" title=\"Hasan al-Banna, *Risālah al-Ta&#39;ālīm* dlm. *Majmū&#39;ah Rasā&#39;il al-Imām*, hlm. 28.\">[11]</span> Beliau — semoga Allah merahmati beliau — telah melihat persaudaraan generasi awal yang menyejukkan pandangan matanya ketika hayatnya, serta menjadi bukti hidup buat orang-orang yang mencintainya selepas ketiadaannya, agar mereka sentiasa berpegang dengan keindahan adab ini, dan segera kembali kepadanya apabila tersedar daripada kealpaan.",
             "Sesungguhnya persaudaraan adalah suatu nikmat.",
-            "Umar bin al-Khattab RA menganggap persaudaraan sebagai anugerah Ilahi yang paling bernilai bagi seorang hamba selepas nikmat Islam, lalu beliau berkata: ( \"Tidaklah seseorang hamba dikurniakan sesuatu kebaikan selepas nikmat Islam yang lebih baik daripada seorang saudara yang soleh; oleh itu, apabila salah seorang daripada kamu mendapati kasih sayang yang tulus daripada saudaranya, hendaklah dia berpegang teguh dengannya.\" )",
-            "Tokoh tabi'in, Malik bin Dinar *rahimahullah* menamakannya sebagai ketenangan jiwa dunia, seraya berkata:",
+            "Umar bin al-Khaṭṭāb RA menganggap persaudaraan sebagai anugerah Ilahi yang paling bernilai bagi seorang hamba selepas nikmat Islam, lalu beliau berkata: ( \"Tidaklah seseorang hamba dikurniakan sesuatu kebaikan selepas nikmat Islam yang lebih baik daripada seorang saudara yang soleh; oleh itu, apabila salah seorang daripada kamu mendapati kasih sayang yang tulus daripada saudaranya, hendaklah dia berpegang teguh dengannya.\" )",
+            "Tokoh tābi‘īn, Malik bin Dinar *raḥimahullāh* menamakannya sebagai ketenangan jiwa dunia, seraya berkata:",
             "( \"Tidak berbaki lagi daripada ketenangan jiwa di dunia ini melainkan tiga perkara: bertemu dengan saudara-saudara seakidah, bertahajud dengan al-Quran, dan berada di dalam rumah yang sunyi di mana Allah diingati di dalamnya.\" )",
             "Penyair pula menganggapnya sebagai pusaka simpanan yang tiada tandingan, lalu berkata:",
             "**لَعَمْرُكَ مَا مَالُ الفَتَى بِذَخِيْرَةٍ**\n**وَلَكِنَّ إِخْوَانَ الثِّقَاتِ الذَّخَائِرُ**",
             "*Demi hayatmu, bukanlah harta kekayaan itu simpanan sejati bagi seorang pemuda,*\n*tetapi saudara-saudara yang thiqah (terpercaya) itulah simpanan yang paling berharga.*",
-            "Oleh sebab itulah golongan al-Salaf *rahimahumullah* amat banyak berpesan agar memilih sahabat dengan cermat dan teliti, supaya seseorang beroleh simpanan yang hakiki dan ketenangan jiwa yang benar. Antara pesanan penghulu para tabi'in, al-Hasan al-Basri *rahimahullah* ialah:",
+            "Oleh sebab itulah golongan al-Salaf *raḥimahumullāh* amat banyak berpesan agar memilih sahabat dengan cermat dan teliti, supaya seseorang beroleh simpanan yang hakiki dan ketenangan jiwa yang benar. Antara pesanan penghulu para tābi‘īn, al-Ḥasan al-Baṣrī *raḥimahullāh* ialah:",
             "( \"Sesungguhnya engkau akan mendapat bahagian daripada kawan rapatmu, dan engkau akan beroleh bahagian daripada sebutan nama orang yang engkau cintai; oleh itu, pilihlah dengan cermat saudara-saudara, sahabat handai dan majlis-majlis pergaulan.\" ) <span class=\"fn-ref\" data-fn-id=\"12\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Mubārak, *Kitāb al-Zuhd*, hlm. 232.\">[12]</span>",
             "Pertama sekali, mereka meletakkan kriteria kebaikan (*al-khairiyah*) secara mutlak sebagai neraca pemilihan, dan mereka mengungkapkan hal tersebut melalui bait syair:",
             "**أَنْتَ فِي النَّاسِ تُقَاسُ**\n**بِالَّذِي اخْتَرْتَ خَلِيْلَا**\n**فَاصْحَبِ الأَخْيَارَ تَعْلُ**\n**وَتَنَلْ ذِكْرًا جَمِيْلَا**",
@@ -1412,7 +1412,7 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 11,
-              "text": "Hasan al-Banna, *Risālah al-Ta'ālīm* dlm. *Majmū'ah Rasā'il al-Imām*, hlm. 28."
+              "text": "Ḥasan al-Bannā, *Risālah al-Ta'ālīm* dlm. *Majmū'ah Rasā'il al-Imām*, hlm. 28."
             },
             {
               "id": 12,
@@ -1447,7 +1447,7 @@ window.ALRAQAIQ_DATA = {
           "id": "c7_s6",
           "title": "Sifat Kedua: Mengangkat Beban Kepura-puraan (Takalluf)",
           "paragraphs": [
-            "Iaitu seseorang daripada mereka: ( \"Mengangkat daripadamu beban kepura-puraan (*takalluf*), serta gugurnya rasa kekok dan berhati-hati antara engkau dengannya.\" ) Ja'far bin Muhammad al-Sadiq — semoga Allah meredai kedua-duanya — berkata: ( \"Saudaraku yang paling membebankan diriku ialah orang yang memaksakan diri berpura-pura terhadapku dan aku terpaksa berhati-hati dengannya; manakala saudaraku yang paling ringan di hatiku ialah orang yang apabila aku bersamanya, aku berasa bebas dan tenang seolah-olah aku sedang bersendirian.\" ) <span class=\"fn-ref\" data-fn-id=\"16\" role=\"button\" tabindex=\"0\" title=\"Al-Ghazālī, *Iḥyā&#39; &#39;Ulūm al-Dīn*, jld. 2, hlm. 188.\">[16]</span>"
+            "Iaitu seseorang daripada mereka: ( \"Mengangkat daripadamu beban kepura-puraan (*takalluf*), serta gugurnya rasa kekok dan berhati-hati antara engkau dengannya.\" ) Ja‘far bin Muhammad al-Sadiq — semoga Allah meredai kedua-duanya — berkata: ( \"Saudaraku yang paling membebankan diriku ialah orang yang memaksakan diri berpura-pura terhadapku dan aku terpaksa berhati-hati dengannya; manakala saudaraku yang paling ringan di hatiku ialah orang yang apabila aku bersamanya, aku berasa bebas dan tenang seolah-olah aku sedang bersendirian.\" ) <span class=\"fn-ref\" data-fn-id=\"16\" role=\"button\" tabindex=\"0\" title=\"Al-Ghazālī, *Iḥyā&#39; &#39;Ulūm al-Dīn*, jld. 2, hlm. 188.\">[16]</span>"
           ],
           "footnotes": [
             {
@@ -1491,12 +1491,12 @@ window.ALRAQAIQ_DATA = {
           "title": "Sifat Kelima: Mengutamakan Orang Lain (al-I'tsar)",
           "paragraphs": [
             "**أَبَدًا أَظَلُّ مَعَ التُّقَاةِ ، مَعَ الدُّعَاةِ العَامِلِيْن**\n**النَّاشِرِيْنَ لِوَاءَ أَحْمَدَ عَالِيًا فِي العَالَمِيْن**\n**المُنْصِفِيْنَ المُؤْثِرِيْنَ عَلَى النُّفُوْسِ الآخَرِيْن**\n**مَعَهُمْ أَظَلُّ ، مَعَ التُّقَاةِ ، مَعَ الدُّعَاةِ المُسْلِمِيْن**",
-            "*Selamanya aku akan tetap bersama orang-orang bertakwa, bersama para da'i yang beramal,*\n*yang mengibarkan panji Nabi Muhammad SAW setinggi-tingginya ke seluruh alam.*\n*Mereka yang berlaku adil, yang mengutamakan orang lain mengatasi diri mereka sendiri,*\n*bersama merekalah aku akan tetap teguh, bersama orang-orang bertakwa, bersama para da'i Muslimin.* <span class=\"fn-ref\" data-fn-id=\"19\" role=\"button\" tabindex=\"0\" title=\"Majalah *al-Tarbiah al-Islāmiah*, jld. 7, hlm. 55.\">[19]</span>"
+            "*Selamanya aku akan tetap bersama orang-orang bertakwa, bersama para da‘i yang beramal,*\n*yang mengibarkan panji Nabi Muhammad SAW setinggi-tingginya ke seluruh alam.*\n*Mereka yang berlaku adil, yang mengutamakan orang lain mengatasi diri mereka sendiri,*\n*bersama merekalah aku akan tetap teguh, bersama orang-orang bertakwa, bersama para da‘i Muslimin.* <span class=\"fn-ref\" data-fn-id=\"19\" role=\"button\" tabindex=\"0\" title=\"Majalah *al-Tarbiah al-Islāmiah*, jld. 7, hlm. 55.\">[19]</span>"
           ],
           "footnotes": [
             {
               "id": 19,
-              "text": "Majalah *al-Tarbiah al-Islāmiah*, jld. 7, hlm. 55."
+              "text": "Majalah *al-Tarbiyah al-Islāmiah*, jld. 7, hlm. 55."
             }
           ],
           "summary": "### *(Sifat Kelima: Mengutamakan Orang Lain (al-I'tsar))*\n\n* Sedia berkorban masa, tenaga, dan harta demi mendahulukan keperluan saudara seakidah melebihi diri sendiri.\n    * 🔑 **Kunci Amal:** Amalkan sifat itsar dengan mendahulukan keperluan saudara melebihi diri sendiri demi mengharap keredaan Allah."
@@ -1517,29 +1517,29 @@ window.ALRAQAIQ_DATA = {
             "Keterlibatan yang mendalam ini pastinya akan membawa kepada pertemuan dan duduk bersama dalam sesuatu majlis (*mujalasah*). Oleh yang demikian, wajiblah mengenal pasti ciri-ciri majlis yang bermanfaat, serta menjauhi sebahagian keaiban yang sering mencemarinya.",
             "Prinsip yang merangkumi semua ini ialah: sentiasa mencari faedah dan manfaat bagi urusan agama; kerana inilah kalimah yang paling menyeluruh lagi padat (*jami'ah mani'ah*), serta klausa yang ringkas dalam undang-undang persaudaraan. Ia telah digariskan oleh Zainal Abidin Ali bin al-Husain bin Ali — semoga Allah meredai mereka — apabila beliau berkata:",
             "( \"Hanyasanya seseorang itu duduk mendampingi orang yang memberi manfaat kepada urusan agamanya.\" ) <span class=\"fn-ref\" data-fn-id=\"20\" role=\"button\" tabindex=\"0\" title=\"Ibnu Hajar, *Tahzib al-Tahzib*, jld. 3, hlm. 396.\">[20]</span>",
-            "Oleh itu, adalah menjadi kelaziman bagi setiap da'i yang sedang meningkat naik untuk membiasakan dirinya menghadiri majlis-majlis yang dapat menambah keimanan dan ilmunya, serta sengaja memilih majlis yang memberi manfaat kepada agamanya, tanpa mengenali majlis-majlis yang dipenuhi kesia-siaan, gurau senda yang melalaikan dan membuang masa.",
+            "Oleh itu, adalah menjadi kelaziman bagi setiap da‘i yang sedang meningkat naik untuk membiasakan dirinya menghadiri majlis-majlis yang dapat menambah keimanan dan ilmunya, serta sengaja memilih majlis yang memberi manfaat kepada agamanya, tanpa mengenali majlis-majlis yang dipenuhi kesia-siaan, gurau senda yang melalaikan dan membuang masa.",
             "Perkara tersebut telah dijelaskan oleh Iqbal melalui satu rangkap penegas yang muktamad — beliau mahu agar kita tidak memanjangkan lagi bicara selepasnya — seraya melantunkan doa kepada Allah 'Azza wa Jalla:",
             "**هَبْ نَجِيًّا يَا وَلِيَّ النِّعْمَة**\n**مُحْرِمًا يُدْرِكُ مَا فِي فِطْرَتِي**\n**هَبْ نَجِيًّا لَقِنًا ذَا جِنَّة**\n**لَيْسَ بِالدُّنْيَا لَهُ مِنْ صِلَة**",
             "*Kurniakanlah kepadaku seorang sahabat karib, wahai Pemilik Segala Nikmat,*\n*seorang yang faham rahsia batin, yang mengerti apa yang tersimpan dalam fitrah jiwaku.*\n*Kurniakanlah seorang teman yang cerdas, yang memiliki benteng perlindungan teguh,*\n*yang tidak mempunyai sebarang keterikatan dengan dunia ini.* <span class=\"fn-ref\" data-fn-id=\"21\" role=\"button\" tabindex=\"0\" title=\"Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 72.\">[21]</span>",
             "Inilah rumusan bagi segala hujah:",
-            "Bahawa sahabat sejati bagi seorang da'i Muslim ialah: da'i lain yang tidak mempunyai sebarang keterikatan dengan dunia.\nHubungannya terpaut erat dengan akhirat, dan kerinduannya tertumpu ke syurga.\nAntara dirinya dengan dunia terputus hubungan dan renggang.\nSekiranya engkau mencarinya dengan bersungguh-sungguh, nescaya engkau akan menemuinya.\nDialah sahabat sejatimu.\nJadikanlah dia saudaramu, cintailah dia, dampingilah dia, dan berikanlah kepadanya persis sebagaimana yang diberikannya kepadamu. Jika tidak, maka engkaulah insan yang lemah; kerana sesungguhnya orang bijak pandai dahulu pernah berkata:",
+            "Bahawa sahabat sejati bagi seorang da‘i Muslim ialah: da‘i lain yang tidak mempunyai sebarang keterikatan dengan dunia.\nHubungannya terpaut erat dengan akhirat, dan kerinduannya tertumpu ke syurga.\nAntara dirinya dengan dunia terputus hubungan dan renggang.\nSekiranya engkau mencarinya dengan bersungguh-sungguh, nescaya engkau akan menemuinya.\nDialah sahabat sejatimu.\nJadikanlah dia saudaramu, cintailah dia, dampingilah dia, dan berikanlah kepadanya persis sebagaimana yang diberikannya kepadamu. Jika tidak, maka engkaulah insan yang lemah; kerana sesungguhnya orang bijak pandai dahulu pernah berkata:",
             "( \"Insan yang paling lemah ialah orang yang cuai dalam mencari saudara-saudara seakidah; dan orang yang lebih lemah daripadanya ialah orang yang mensia-siakan sahabat yang telah berjaya diperolehnya.\" )",
             "Oleh itu, carilah saudara-saudara seakidah, nescaya kami akan menggugurkan sifat lemah itu daripada dirimu.",
-            "Ibnu al-Qayyim *rahimahullah* mempunyai ulasan yang ringkas namun menyeluruh mengenai perkara ini, yang membuktikan pengalaman seorang da'i daripada kalangan orang yang memiliki kesedaran tinggi. Beliau mendiagnosis bahaya-bahaya yang wujud dalam majlis pergaulan seraya berkata:",
+            "Ibnu al-Qayyim *raḥimahullāh* mempunyai ulasan yang ringkas namun menyeluruh mengenai perkara ini, yang membuktikan pengalaman seorang da‘i daripada kalangan orang yang memiliki kesedaran tinggi. Beliau mendiagnosis bahaya-bahaya yang wujud dalam majlis pergaulan seraya berkata:",
             "( \"Pertemuan sesama saudara seakidah terbahagi kepada dua bahagian:",
             "Pertama: Pertemuan atas dasar memenuhi tuntutan tabiat naluri dan mengisi masa lapang. Pertemuan jenis ini bahayanya lebih besar daripada manfaatnya; sekurang-kurang keburukannya ialah ia merosakkan hati dan mensia-siakan waktu.",
             "Kedua: Pertemuan bersama mereka atas dasar saling tolong-menolong menuju jalan-jalan keselamatan serta saling berpesan dengan kebenaran dan kesabaran. Pertemuan jenis ini adalah sebesar-besar rampasan perang dan paling bermanfaat; namun ia tetap mengandungi tiga penyakit:",
             "Pertama: Sebahagian mereka berhias-hias (berpura-pura menzahirkan kebaikan) untuk sebahagian yang lain.\nKedua: Berbual dan bergaul melebihi kadar keperluan.\nKetiga: Pertemuan itu berubah menjadi suatu syahwat (keinginan nafsu) dan kebiasaan yang memutuskannya daripada matlamat asal.\" ) <span class=\"fn-ref\" data-fn-id=\"22\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Qayyim, *al-Fawā&#39;id*, hlm. 51.\">[22]</span>",
-            "Apa yang mendukacitakan ialah kebimbangan Ibnu al-Qayyim ini telah bertukar menjadi suatu realiti yang sedang dialami oleh sebahagian majlis para da'i pada masa kini: sikap berhias-hias mencari jalan untuk muncul dalam kalangan kita, manakala pergaulan sesama da'i meningkat melebihi kadar yang diperlukan oleh dakwah, lalu bertukar menjadi seakan-akan pengangguran dan kehendak nafsu yang melalaikan daripada matlamat sebenar perhimpunan kita dalam memantau kerja bersama generasi muda dan anggota-anggota baharu, serta melangkah mara merentas masyarakat umum untuk menyampaikan kalimah Islam kepada mereka."
+            "Apa yang mendukacitakan ialah kebimbangan Ibnu al-Qayyim ini telah bertukar menjadi suatu realiti yang sedang dialami oleh sebahagian majlis para da‘i pada masa kini: sikap berhias-hias mencari jalan untuk muncul dalam kalangan kita, manakala pergaulan sesama da‘i meningkat melebihi kadar yang diperlukan oleh dakwah, lalu bertukar menjadi seakan-akan pengangguran dan kehendak nafsu yang melalaikan daripada matlamat sebenar perhimpunan kita dalam memantau kerja bersama generasi muda dan anggota-anggota baharu, serta melangkah mara merentas masyarakat umum untuk menyampaikan kalimah Islam kepada mereka."
           ],
           "footnotes": [
             {
               "id": 20,
-              "text": "Ibnu Hajar, *Tahzib al-Tahzib*, jld. 3, hlm. 396."
+              "text": "Ibnu Hajar, *Tahzib al-Tahdhīb*, jld. 3, hlm. 396."
             },
             {
               "id": 21,
-              "text": "Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 72."
+              "text": "Muḥammad Iqbāl, *Dīwān al-Asrār wa al-Rumūz*, hlm. 72."
             },
             {
               "id": 22,
@@ -1553,9 +1553,9 @@ window.ALRAQAIQ_DATA = {
           "title": "Seseorang Berasa Hairan dengan Kesalahan Kecil Orang Lain!",
           "paragraphs": [
             "Kalaulah tabiat berhias-hias dan membuang masa ini terhenti setakat hadnya sahaja, nescaya urusan kedua-duanya dapat diubati dengan sekadar dorongan kesedaran dan peringatan yang ringan. Akan tetapi, kesan kedua-dua penyakit ini menjangkau lebih jauh daripada itu; gabungan kedua-duanya melahirkan sifat sempit dada daripada memberi kemaafan, sedangkan penelitian yang mendalam terhadap kehidupan berjemaah mengisyaratkan kepada kemestian memiliki sifat toleransi dan fleksibel bagi sesiapa yang mengharunginya.",
-            "Mungkin ada yang menyangka bahawa kata-kata seumpama ini lebih hampir kepada nasihat umum untuk orang awam berbanding perbahasan fiqh dakwah. Akan tetapi, sesiapa yang benar-benar memikul beban pengurusan kerja harian bagi dakwah Islam pasti menyedari kepentingannya; malah dia mengetahui betapa besarnya kemewahan yang sia-sia, bahkan bahaya yang tersembunyi pada diri orang yang meninggi diri daripada nasihat seumpama ini, lalu membisikkan seni perancangan dan kerja politik ke telinga orang-orang yang dada sebahagian mereka berasa sempit daripada menghayati makna-makna toleransi dan memaafkan orang yang tergelincir atau melakukan kesilapan. Tiada pilihan lain melainkan kesedaran amali bagi seorang da'i Muslim mesti digandingkan dengan tarbiah akhlak yang berteraskan keimanan; dan kedua-duanya wajib berjalan seiring secara serentak.",
+            "Mungkin ada yang menyangka bahawa kata-kata seumpama ini lebih hampir kepada nasihat umum untuk orang awam berbanding perbahasan fiqh dakwah. Akan tetapi, sesiapa yang benar-benar memikul beban pengurusan kerja harian bagi dakwah Islam pasti menyedari kepentingannya; malah dia mengetahui betapa besarnya kemewahan yang sia-sia, bahkan bahaya yang tersembunyi pada diri orang yang meninggi diri daripada nasihat seumpama ini, lalu membisikkan seni perancangan dan kerja politik ke telinga orang-orang yang dada sebahagian mereka berasa sempit daripada menghayati makna-makna toleransi dan memaafkan orang yang tergelincir atau melakukan kesilapan. Tiada pilihan lain melainkan kesedaran amali bagi seorang da‘i Muslim mesti digandingkan dengan tarbiah akhlak yang berteraskan keimanan; dan kedua-duanya wajib berjalan seiring secara serentak.",
             "Inilah punca utama mengapa para ulama terdahulu dan tokoh-tokoh kontemporari bersungguh-sungguh berpesan agar berlapang dada dan saling mengasihi dalam ikatan persaudaraan.",
-            "Di barisan hadapan mereka ialah al-Fudhail bin 'Iyadh *rahimahullah* yang berkata: ( \"Sesiapa yang mencari seorang saudara yang bersih tanpa sebarang aib, nescaya dia akan kekal tanpa saudara.\" ) Oleh itu, letakkanlah dalam pertimbanganmu ketika engkau memeteraikan ikatan persaudaraan, bahawa insan yang engkau berakad dengannya bukanlah seorang yang ma'sum.",
+            "Di barisan hadapan mereka ialah al-Fuḍayl bin 'Iyadh *raḥimahullāh* yang berkata: ( \"Sesiapa yang mencari seorang saudara yang bersih tanpa sebarang aib, nescaya dia akan kekal tanpa saudara.\" ) Oleh itu, letakkanlah dalam pertimbanganmu ketika engkau memeteraikan ikatan persaudaraan, bahawa insan yang engkau berakad dengannya bukanlah seorang yang ma'sum.",
             "Para penyair turut memainkan peranan mereka dalam menyampaikan pesanan ini; penyair dari belahan Timur berkata:",
             "**لَا لَوْمَ فِي خَطَإٍ وَلَا تَثْرِيْبَا**",
             "*Tiada celaan pada kesilapan yang tidak disengajakan, dan tiada pula tempelakan.*",
@@ -1565,15 +1565,15 @@ window.ALRAQAIQ_DATA = {
             "Penyair yang ketiga pula melantunkan:",
             "**إِذَا مَا بَدَتْ مِنْ صَاحِبٍ لَكَ زَلَّةٌ**\n**فَكُنْ أَنْتَ مُحْتَالًا لِزَلَّتِهِ عُذْرَا**\n**أُحِبُّ الفَتَى يَنْفِي الفَوَاحِشَ سَمْعُهُ**\n**كَأَنَّ بِهِ عَنْ كُلِّ فَاحِشَةٍ وَقْرَا**\n**سَلِيْمَ دَوَاعِي الصَّدْرِ لَا بَاسِطًا أَذًى**\n**وَلَا مَانِعًا خَيْرًا ، وَلَا قَائِلًا هُجْرَا**",
             "*Apabila terzahir sesuatu keterlanjuran daripada sahabatmu,*\n*maka carilah helah sedaya upayamu untuk memaafkan kesilapannya.*\n*Aku menyukai pemuda yang pendengarannya menolak kekejian perkataan,*\n*seolah-olah pada telinganya ada ketulian daripada setiap ucapan nista.*\n*Dadanya bersih daripada sebarang hasad dendam, tidak menghulurkan kejahatan,*\n*tidak menahan kebaikan, dan tidak pula mengucapkan kata-kata kesat.*",
-            "Namun begitu, betapa kerapnya hari-hari yang berlalu memperlihatkan kepada kita orang yang mengeluarkan kata-kata kesat; dan engkau melihatnya apabila diseru kepada kelembutan dan kelapangan dada, wajahnya masam mencuka serta berpaling dengan penuh kemarahan, seolah-olah engkau mengajaknya kepada sesuatu kemungkaran! Walhal itu hanyalah kedangkalan jiwanya yang kita ingin pelihara daripadanya; bahkan ia adalah intaian musuh yang kita mahu jauhkan daripadanya, memandangkan kita amat mengenali musuh kita yang sentiasa mengintai-intai untuk menyekat para da'i daripada jalan persaudaraan mereka yang lurus.",
+            "Namun begitu, betapa kerapnya hari-hari yang berlalu memperlihatkan kepada kita orang yang mengeluarkan kata-kata kesat; dan engkau melihatnya apabila diseru kepada kelembutan dan kelapangan dada, wajahnya masam mencuka serta berpaling dengan penuh kemarahan, seolah-olah engkau mengajaknya kepada sesuatu kemungkaran! Walhal itu hanyalah kedangkalan jiwanya yang kita ingin pelihara daripadanya; bahkan ia adalah intaian musuh yang kita mahu jauhkan daripadanya, memandangkan kita amat mengenali musuh kita yang sentiasa mengintai-intai untuk menyekat para da‘i daripada jalan persaudaraan mereka yang lurus.",
             "Marilah telitilah lembaran sejarah kita! Betapa ramai orang yang menuntut kemenangan bagi dirinya semata-mata, lalu dia tergesa-gesa mencetuskan persengketaan; kesudahannya dia tidak berupaya bangkit dan tidak pernah beroleh kemenangan. Dia akhirnya digulung oleh pusaran kehidupan yang rumit sehingga lenyap tenggelam di tengah-tengah gelombangnya dalam keadaan dilupakan; kerjanya hanyalah makan dan minum, tanpa memiliki sebarang erti kewujudan selepas itu.",
             "Sesungguhnya perhimpunan orang-orang yang berpaling dalam kemarahan ini hanyalah terbelakang dan sesat di dalam arus keduniaan disebabkan mereka telah merosakkan neraca-neraca persaudaraan. Kalaulah mereka beristiqamah di atas jalan yang pertama dan kembali kepada fiqh persaudaraan yang diwarisi, nescaya mereka tidak akan disentuh oleh kepayahan, kepenatan dan kebinasaan.",
-            "Sesungguhnya fiqh yang kita warisi daripada tokoh tabi'in, Bakr bin Abdullah al-Muzani *rahimahullah* menegaskan bahawa: ( \"Apabila engkau mendapati sikap dingin dan kekasaran daripada saudara-saudaramu, maka ketahuilah bahawa hal itu berpunca daripada dosa yang telah engkau lakukan, oleh itu bertaubatlah kepada Allah Taala; dan apabila engkau mendapati pertambahan kasih sayang daripada mereka, maka hal itu adalah kerana ketaatan yang telah engkau lakukan, oleh itu bersyukurlah kepada Allah Taala.\" )",
+            "Sesungguhnya fiqh yang kita warisi daripada tokoh tābi‘īn, Bakr bin Abdullah al-Muzani *raḥimahullāh* menegaskan bahawa: ( \"Apabila engkau mendapati sikap dingin dan kekasaran daripada saudara-saudaramu, maka ketahuilah bahawa hal itu berpunca daripada dosa yang telah engkau lakukan, oleh itu bertaubatlah kepada Allah Taala; dan apabila engkau mendapati pertambahan kasih sayang daripada mereka, maka hal itu adalah kerana ketaatan yang telah engkau lakukan, oleh itu bersyukurlah kepada Allah Taala.\" )",
             "Maka celalah dirimu sendiri terlebih dahulu sekiranya engkau dilayan dengan dingin, atau engkau melihat sebarang bentuk kekurangan dalam hakmu yang engkau sangkakan, sebelum engkau terburu-buru melancarkan serangan.",
             "Sesungguhnya nas-nas klasik daripada fiqh persaudaraan berasaskan keimanan ini telah digubah oleh Abdul Wahhab 'Azzam pada zaman moden dalam dua bait syair yang merangkum segala-galanya daripada bait-bait matsnawinya, seraya berkata:",
             "**فِي فُؤَادِي بَحْرَانِ : مِلْحٌ وَعَذْبُ**\n**وَبِهِ صَرْصَرٌ وَرِيْحٌ رَخَاءُ**\n**فَهُوَ مُرٌّ عَلَى البُغَاةِ عَصُوْفُ**\n**وَهُوَ عَذْبٌ لِصَاحِبِي وَصَفَاءُ**",
             "*Dalam jiwaku terdapat dua lautan: masin dan tawar,*\n*dan padanya ada angin ribut yang kencang serta angin sepoi yang tenang.*\n*Ia terasa pahit dan membadai dahsyat ke atas golongan penderhaka yang zalim,*\n*namun ia manis dan jernih penuh kedamaian buat sahabat karibku.* <span class=\"fn-ref\" data-fn-id=\"23\" role=\"button\" tabindex=\"0\" title=\"Abdul Wahhab &#39;Azzam, *Dīwān al-Mathānī*, hlm. 38.   ---\">[23]</span>",
-            "Maka engkau dituntut, wahai da'i Muslim, agar memenuhi hatimu dengan perasaan persaudaraan kerana Allah terhadap saudara-saudara seakidah, sebanding dengan kadar kebencian yang wajib engkau letakkan di dalamnya terhadap ahli kebatilan yang melampaui batas."
+            "Maka engkau dituntut, wahai da‘i Muslim, agar memenuhi hatimu dengan perasaan persaudaraan kerana Allah terhadap saudara-saudara seakidah, sebanding dengan kadar kebencian yang wajib engkau letakkan di dalamnya terhadap ahli kebatilan yang melampaui batas."
           ],
           "footnotes": [
             {
@@ -1587,7 +1587,7 @@ window.ALRAQAIQ_DATA = {
       "footnotes": [
         {
           "id": 1,
-          "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 4, hlm. 22–32."
+          "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 4, hlm. 22–32."
         },
         {
           "id": 2,
@@ -1599,11 +1599,11 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 4,
-          "text": "Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 89."
+          "text": "Muḥammad Iqbāl, *Dīwān al-Asrār wa al-Rumūz*, hlm. 89."
         },
         {
           "id": 5,
-          "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 4, hlm. 23–28."
+          "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 4, hlm. 23–28."
         },
         {
           "id": 6,
@@ -1611,7 +1611,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 7,
-          "text": "Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 89."
+          "text": "Muḥammad Iqbāl, *Dīwān al-Asrār wa al-Rumūz*, hlm. 89."
         },
         {
           "id": 8,
@@ -1623,11 +1623,11 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 10,
-          "text": "Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 84."
+          "text": "Muḥammad Iqbāl, *Dīwān al-Asrār wa al-Rumūz*, hlm. 84."
         },
         {
           "id": 11,
-          "text": "Hasan al-Banna, *Risālah al-Ta'ālīm* dlm. *Majmū'ah Rasā'il al-Imām*, hlm. 28."
+          "text": "Ḥasan al-Bannā, *Risālah al-Ta'ālīm* dlm. *Majmū'ah Rasā'il al-Imām*, hlm. 28."
         },
         {
           "id": 12,
@@ -1659,15 +1659,15 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 19,
-          "text": "Majalah *al-Tarbiah al-Islāmiah*, jld. 7, hlm. 55."
+          "text": "Majalah *al-Tarbiyah al-Islāmiah*, jld. 7, hlm. 55."
         },
         {
           "id": 20,
-          "text": "Ibnu Hajar, *Tahzib al-Tahzib*, jld. 3, hlm. 396."
+          "text": "Ibnu Hajar, *Tahzib al-Tahdhīb*, jld. 3, hlm. 396."
         },
         {
           "id": 21,
-          "text": "Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 72."
+          "text": "Muḥammad Iqbāl, *Dīwān al-Asrār wa al-Rumūz*, hlm. 72."
         },
         {
           "id": 22,
@@ -1678,7 +1678,7 @@ window.ALRAQAIQ_DATA = {
           "text": "Abdul Wahhab 'Azzam, *Dīwān al-Mathānī*, hlm. 38.   ---"
         }
       ],
-      "summary": "BAB 5: PERSAUDARAAN SYIAR DAKWAH KITA\n### *(Persaudaraan Syiar Dakwah Kita - الأُخُوَّةُ شِعَارُ دَعْوَتِنَا)*\n\n* **Ringkasan Am Bab 5:**\n  Persaudaraan Islam (*ukhuwwah*) bukanlah sekadar slogan retorik atau kemesraan luaran, sebaliknya ia adalah tiang penegak tanzim dakwah yang berakar umbi pada ketakwaan. Syeikh al-Rasyid memperincikan etika pergaulan para kader serta amaran keras terhadap penyakit-penyakit majlis yang boleh meretakkan saf perjuangan.\n\n* **Intisari Subtajuk:**\n  * **• Ketakwaan Terlebih Dahulu:**\n    * Persaudaraan yang hakiki tidak akan tegak melainkan di atas paksi takwa; ikatan tanpa takwa akan bertukar menjadi permusuhan di akhirat.\n    * 🔑 **Kunci Amal:** Asaskan persaudaraan di atas paksi takwa kepada Allah, bukan atas dasar kepentingan peribadi atau sentimen asabiah.\n  * **• Kita Mengiringinya dengan Persaudaraan...:**\n    * Mengintegrasikan hubungan ukhuwwah dengan amalan ibadah malam dan zikir bersama.\n    * 🔑 **Kunci Amal:** Suburkan kasih sayang kerana Allah dan tautkan hati-hati para pendakwah melalui ziarah, doa rabitah, dan tolong-menolong.\n  * **• Ikatan Perjanjian Persaudaraan:**\n    * Menjaga hak-hak persaudaraan seperti menjaga amanah akidah.\n    * 🔑 **Kunci Amal:** Pelihara kesucian janji setia ukhuwah dan jangan sesekali mengkhianati amanah sahabat seperjuangan.\n  * **• Neraca Persahabatan:**\n    * Menilai sahabat berdasarkan ketaatan mereka kepada syariat, bukan kepentingan material.\n    * 🔑 **Kunci Amal:** Nilai persahabatan dengan neraca akhirat: pilihlah sahabat yang mengingatkanmu kepada Allah tatkala engkau lalai.\n  * **• Sifat Pertama: Pertuturan yang Baik:**\n    * Berbicara dengan perkataan yang menyejukkan hati, memancarkan adab Islam, dan mengelakkan ucapan kasar atau sindiran.\n    * 🔑 **Kunci Amal:** Lazimi ucapan yang lemah-lembut, kata-kata yang membina, dan jauhi sindiran yang melukakan hati saudara.\n  * **• Sifat Kedua: Mengangkat Beban Kepura-puraan (Takalluf):**\n    * Hubungan persaudaraan yang tulus, bersahaja, apa adanya, dan bebas daripada beban formaliti yang melemaskan ukhuwah.\n    * 🔑 **Kunci Amal:** Buang sikap berpura-pura dan bergaullah dengan saudara seiman secara tulus, sederhana, dan ikhlas.\n  * **• Sifat Ketiga: Meninggalkan Lembah Kehinaan Dinar dan Dirham:**\n    * Membersihkan hubungan persaudaraan daripada sifat tamak, berkira harta, dan mengharapkan balasan kebendaan duniawi.\n    * 🔑 **Kunci Amal:** Pelihara maruah dan izzah peribadi bersama saudara tanpa menjatuhkan diri ke lembah meminta-minta atau mengharap habuan dunia.\n  * **• Sifat Keempat: Saling Mengingatkan tentang Akhirat:**\n    * Pertemuan yang sentiasa menghidupkan jiwa, merindui syurga, dan memperbaharui komitmen perjuangan Islam.\n    * 🔑 **Kunci Amal:** Hidupkan suasana muzakarah akhirat dalam setiap pertemuan agar hati sentiasa rindu kepada pertemuan dengan Allah.\n  * **• Sifat Kelima: Mengutamakan Orang Lain (al-I'tsar):**\n    * Sedia berkorban masa, tenaga, dan harta demi mendahulukan keperluan saudara seakidah melebihi diri sendiri.\n    * 🔑 **Kunci Amal:** Amalkan sifat itsar dengan mendahulukan keperluan saudara melebihi diri sendiri demi mengharap keredaan Allah.\n  * **• Sifat Keenam: Sedia Mencurahkan Nasihat:**\n    * Menegur dengan penuh kasih sayang, keikhlasan, dan adab tanpa berniat memalukan atau menjatuhkan maruah saudara.\n    * 🔑 **Kunci Amal:** Sampaikan nasihat secara berhemah dan berlapang dada menerima teguran ikhlas daripada sahabat saf.\n  * **• Penyakit-penyakit Majlis:**\n    * Bahaya mengumpat, berdebat kusir, mencari aib saudara, serta bersikap sinis yang meruntuhkan mahabbah dalam jemaah.\n    * 🔑 **Kunci Amal:** Pelihara majlis perjumpaan daripada umpatan, perdebatan sia-sia, dan senda gurau yang mematikan hati.\n  * **• Seseorang Berasa Hairan dengan Kesalahan Kecil Saudaranya:**\n    * Penyakit membesar-besarkan kesilapan kecil sahabat sambil menutup mata daripada kebaikan besar yang telah dicurahkannya.\n    * 🔑 **Kunci Amal:** Tutup aib saudara dan jangan membesar-besarkan kesilapan kecil; sibukkan diri dengan membaiki keaiban peribadi.\n---"
+      "summary": "BAB 5: PERSAUDARAAN SYIAR DAKWAH KITA\n### *(Persaudaraan Syiar Dakwah Kita - الأُخُوَّةُ شِعَارُ دَعْوَتِنَا)*\n\n* **Ringkasan Am Bab 5:**\n  Persaudaraan Islam (*ukhuwwah*) bukanlah sekadar slogan retorik atau kemesraan luaran, sebaliknya ia adalah tiang penegak tanzim dakwah yang berakar umbi pada ketakwaan. Syeikh al-Rāsyid memperincikan etika pergaulan para kader serta amaran keras terhadap penyakit-penyakit majlis yang boleh meretakkan saf perjuangan.\n\n* **Intisari Subtajuk:**\n  * **• Ketakwaan Terlebih Dahulu:**\n    * Persaudaraan yang hakiki tidak akan tegak melainkan di atas paksi takwa; ikatan tanpa takwa akan bertukar menjadi permusuhan di akhirat.\n    * 🔑 **Kunci Amal:** Asaskan persaudaraan di atas paksi takwa kepada Allah, bukan atas dasar kepentingan peribadi atau sentimen ‘aṣabiyyah.\n  * **• Kita Mengiringinya dengan Persaudaraan...:**\n    * Mengintegrasikan hubungan ukhuwwah dengan amalan ibadah malam dan zikir bersama.\n    * 🔑 **Kunci Amal:** Suburkan kasih sayang kerana Allah dan tautkan hati-hati para pendakwah melalui ziarah, doa rabitah, dan tolong-menolong.\n  * **• Ikatan Perjanjian Persaudaraan:**\n    * Menjaga hak-hak persaudaraan seperti menjaga amanah akidah.\n    * 🔑 **Kunci Amal:** Pelihara kesucian janji setia ukhuwah dan jangan sesekali mengkhianati amanah sahabat seperjuangan.\n  * **• Neraca Persahabatan:**\n    * Menilai sahabat berdasarkan ketaatan mereka kepada syariat, bukan kepentingan material.\n    * 🔑 **Kunci Amal:** Nilai persahabatan dengan neraca akhirat: pilihlah sahabat yang mengingatkanmu kepada Allah tatkala engkau lalai.\n  * **• Sifat Pertama: Pertuturan yang Baik:**\n    * Berbicara dengan perkataan yang menyejukkan hati, memancarkan adab Islam, dan mengelakkan ucapan kasar atau sindiran.\n    * 🔑 **Kunci Amal:** Lazimi ucapan yang lemah-lembut, kata-kata yang membina, dan jauhi sindiran yang melukakan hati saudara.\n  * **• Sifat Kedua: Mengangkat Beban Kepura-puraan (Takalluf):**\n    * Hubungan persaudaraan yang tulus, bersahaja, apa adanya, dan bebas daripada beban formaliti yang melemaskan ukhuwah.\n    * 🔑 **Kunci Amal:** Buang sikap berpura-pura dan bergaullah dengan saudara seiman secara tulus, sederhana, dan ikhlas.\n  * **• Sifat Ketiga: Meninggalkan Lembah Kehinaan Dinar dan Dirham:**\n    * Membersihkan hubungan persaudaraan daripada sifat tamak, berkira harta, dan mengharapkan balasan kebendaan duniawi.\n    * 🔑 **Kunci Amal:** Pelihara maruah dan izzah peribadi bersama saudara tanpa menjatuhkan diri ke lembah meminta-minta atau mengharap habuan dunia.\n  * **• Sifat Keempat: Saling Mengingatkan tentang Akhirat:**\n    * Pertemuan yang sentiasa menghidupkan jiwa, merindui syurga, dan memperbaharui komitmen perjuangan Islam.\n    * 🔑 **Kunci Amal:** Hidupkan suasana muzakarah akhirat dalam setiap pertemuan agar hati sentiasa rindu kepada pertemuan dengan Allah.\n  * **• Sifat Kelima: Mengutamakan Orang Lain (al-I'tsar):**\n    * Sedia berkorban masa, tenaga, dan harta demi mendahulukan keperluan saudara seakidah melebihi diri sendiri.\n    * 🔑 **Kunci Amal:** Amalkan sifat itsar dengan mendahulukan keperluan saudara melebihi diri sendiri demi mengharap keredaan Allah.\n  * **• Sifat Keenam: Sedia Mencurahkan Nasihat:**\n    * Menegur dengan penuh kasih sayang, keikhlasan, dan adab tanpa berniat memalukan atau menjatuhkan maruah saudara.\n    * 🔑 **Kunci Amal:** Sampaikan nasihat secara berhemah dan berlapang dada menerima teguran ikhlas daripada sahabat saf.\n  * **• Penyakit-penyakit Majlis:**\n    * Bahaya mengumpat, berdebat kusir, mencari aib saudara, serta bersikap sinis yang meruntuhkan mahabbah dalam jemaah.\n    * 🔑 **Kunci Amal:** Pelihara majlis perjumpaan daripada umpatan, perdebatan sia-sia, dan senda gurau yang mematikan hati.\n  * **• Seseorang Berasa Hairan dengan Kesalahan Kecil Saudaranya:**\n    * Penyakit membesar-besarkan kesilapan kecil sahabat sambil menutup mata daripada kebaikan besar yang telah dicurahkannya.\n    * 🔑 **Kunci Amal:** Tutup aib saudara dan jangan membesar-besarkan kesilapan kecil; sibukkan diri dengan membaiki keaiban peribadi.\n---"
     },
     {
       "id": 8,
@@ -1696,15 +1696,15 @@ window.ALRAQAIQ_DATA = {
             "Kesatuan ubudiah dan kesempurnaannya dalam segenap bahagian alam semesta ini kepada Allah SWT yang telah menciptakannya merupakan suatu hakikat yang dapat disaksikan oleh orang yang berfikir, sekiranya dia berupaya melepaskan diri daripada hiruk-pikuk yang melalaikan serta merenung dalam ketenangan dan ketelitian.",
             "Antaranya ialah: ubudiah yang bersih daripada sebarang gangguan waswas, yang dipersembahkan oleh hamparan bumi keseluruhannya, rumput-rumputnya serta pepohonannya yang menjulang tinggi; al-Quran telah menarik perhatianmu kepadanya melalui firman Allah 'Azza wa Jalla:",
             "*(Dan tumbuh-tumbuhan serta pohon-pohon, kedua-duanya tunduk sujud.)*",
-            "Al-Thabari *rahimahullah* mentafsirkan: ( \"Iaitu yang dimaksudkan dengan *al-najm* ialah apa-apa tumbuhan yang menjalar di atas bumi tanpa batang, manakala *al-syajar* pula ialah tumbuhan yang tegak berdiri di atas batangnya.\" ) <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"Al-Ṭabarī, *Jāmi&#39; al-Bayān* (*Tafsīr al-Ṭabarī*), jld. 1, hlm. 516 (cetakan Dar al-Ma&#39;arif).\">[1]</span>",
+            "Al-Thabari *raḥimahullāh* mentafsirkan: ( \"Iaitu yang dimaksudkan dengan *al-najm* ialah apa-apa tumbuhan yang menjalar di atas bumi tanpa batang, manakala *al-syajar* pula ialah tumbuhan yang tegak berdiri di atas batangnya.\" ) <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"Al-Ṭabarī, *Jāmi&#39; al-Bayān* (*Tafsīr al-Ṭabarī*), jld. 1, hlm. 516 (cetakan Dar al-Ma&#39;arif).\">[1]</span>",
             "Oleh itu, ia merupakan pemandangan sujud yang berterusan yang disaksikan oleh orang yang beriman agar menjadi peringatan baginya apabila dirinya dibebani kealpaan. Pemandangan ini mengabadikan sujud hati baginya; tandanya ialah keredaan terhadap Allah, serta ketundukan dan kepatuhan kepada hukum halal dan haram-Nya, yang melaluinya sujud dahinya mencapai matlamat yang sempurna.",
             "Apabila orang yang beriman mengecap kelazatan muraqabah terhadap sujud yang menghijau ini — yang dihiasi dengan warna-warni kuntuman bunga — dalam saat-saat bersendirian yang berpanjangan, hatinya terdorong untuk menuruti ketundukan yang mendalam itu sehingga menyentuh puncak kekhusyukan (*al-ikhbat*). Lalu dia menyeru orang lain untuk turut serta, menawarkan persahabatan kepadanya, serta membersihkan diri daripada sebarang hasad dengki dan sikap mementingkan diri.",
-            "Inilah seruan Iqbal *rahimahullah* apabila beliau berjaya menyingkap rahsia pengembaraan iman yang hening di tengah rimba yang berbicara, serta menarik perhatianmu kepada tuntutan mendengar tasbih yang berterusan, seraya berpesan kepadamu:",
+            "Inilah seruan Iqbal *raḥimahullāh* apabila beliau berjaya menyingkap rahsia pengembaraan iman yang hening di tengah rimba yang berbicara, serta menarik perhatianmu kepada tuntutan mendengar tasbih yang berterusan, seraya berpesan kepadamu:",
             "**دَعِ الدُّوْرَ وَاطْلُبْ فَسِيْحَ البَرَارِي**  \n*Tinggalkanlah rumah-rumah dan carilah padang belantara yang luas terbentang,*  \n**وَانْظُرْ إِلَى صَفَحَاتِ الجَمَالِ**  \n*dan tataplah lembaran-lembaran keindahan.*  \n**عَلَى حَافَةِ المَاءِ دُوْنَ مَلَالِ**  \n*Di tepi aliran air tanpa rasa jemu,*  \n**تَأَمَّلْ تَرَقْرُقَ مَاءٍ زُلَالِ**  \n*renungilah kejernihan air yang mengalir tenang.*  \n**وَحَدِّقْ إِلَى نَرْجِسٍ ذِي دَلَالِ**  \n*Dan renunglah bunga narsisis yang menawan molek,*  \n**وَقَبِّلْ عُيُوْنًا لَهُ كَاللَّآلِي** <span class=\"fn-ref\" data-fn-id=\"2\" role=\"button\" tabindex=\"0\" title=\"Muhammad Iqbal, *Payām-i Mashriq* (*Dīwān Risālah al-Mashriq*), hlm. 30.\">[2]</span>  \n*serta ciumlah kelopak matanya yang laksana mutiara.*",
             "Abdul Wahhab 'Azzam merupakan orang pertama yang menyahut seruannya, lalu beliau tenggelam dalam tafakur. Namun, seorang yang jahil melihat keadaannya di sana lalu mengingkarinya, maka beliau menegaskan:",
             "**لَسْتُ أَخْلُوْ لِغَفْلَةٍ وَسُكُوْنِ**  \n*Bukannya aku bersendiri kerana kealpaan dan mencari ketenangan,*  \n**وَفِرَارٍ مِنَ الوَرَى وَارْتِيَاحِ**  \n*serta melarikan diri daripada manusia dan berehat-rehat.*  \n**إِنَّمَا خَلْوَتِي لِفِكْرٍ وَذِكْرٍ**  \n*Hanyasanya kesendirianku adalah untuk berfikir dan berzikir,*  \n**فَهِيَ زَادِي وَعُدَّتِي لِكِفَاحِي** <span class=\"fn-ref\" data-fn-id=\"3\" role=\"button\" tabindex=\"0\" title=\"Abdul Wahhab &#39;Azzam, *Dīwān al-Mathānī*, hlm. 117.\">[3]</span>  \n*kerana itulah bekalan dan senjataku bagi menghadapi perjuanganku.*",
-            "Semua ini memperkukuh bahawa langkah ini memperbaharui manhaj terdahulu dan tradisi yang telah berakar umbi pada generasi awal umat Islam. Mereka meluangkan masa sejenak daripada kesibukan gerakan mengajar dan belajar, amar ma'ruf nahi munkar, serta tuntutan mencari nafkah; lalu keluar menyendiri dan bertumpu di pinggir kota mereka, duduk di celah-celah tanaman, dengan harapan jiwa mereka beroleh panduan batin dan peringatan.",
-            "Ibnu al-Qayyim *rahimahullah* meriwayatkan bahawa gurunya, Ibnu Taimiyah *rahimahullah* sering meninggalkan mereka pada waktu pagi selepas solat subuh berulang kali. Ibnu al-Qayyim memerhatikannya, lalu mendapati beliau menyendiri di kawasan kebun dan ladang Damsyik, sehinggalah hal tersebut menjadi suatu kebiasaan baginya.",
+            "Semua ini memperkukuh bahawa langkah ini memperbaharui manhaj terdahulu dan tradisi yang telah berakar umbi pada generasi awal umat Islam. Mereka meluangkan masa sejenak daripada kesibukan gerakan mengajar dan belajar, amar ma‘rūf nahi munkar, serta tuntutan mencari nafkah; lalu keluar menyendiri dan bertumpu di pinggir kota mereka, duduk di celah-celah tanaman, dengan harapan jiwa mereka beroleh panduan batin dan peringatan.",
+            "Ibnu al-Qayyim *raḥimahullāh* meriwayatkan bahawa gurunya, Ibnu Taimiyah *raḥimahullāh* sering meninggalkan mereka pada waktu pagi selepas solat subuh berulang kali. Ibnu al-Qayyim memerhatikannya, lalu mendapati beliau menyendiri di kawasan kebun dan ladang Damsyik, sehinggalah hal tersebut menjadi suatu kebiasaan baginya.",
             "Perkara ini bukanlah sesuatu yang asing daripada gaya pengungkapan al-Quran, bukan pula daripada simbol-simbol nas hadis yang mulia serta perumpamaannya; bahkan ia merupakan hubung kait yang nyata antara kehijauan alam dengan pekerti fitrah, yang meninggalkan kesannya pada kaedah pengungkapan dan perumpamaan orang-orang yang beriman. Hal ini menunjukkan kepada hati-hati yang memahami keserasian ini, menangkap isyaratnya, serta menyaksikan ikatan menyeluruh antara pertemuan dengan pepohonan dan makna-makna keimanan.",
             "Sesungguhnya ia laksana sebuah rimba pohon-pohon keimanan; di dalamnya terdapat pepohonan rimbun yang saling berpaut rapat, menjadikan langkahmu berada di bawah naungan yang rendang, dibelai harum semerbak wewangian yang suci."
           ],
@@ -1715,7 +1715,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 2,
-              "text": "Muhammad Iqbal, *Payām-i Mashriq* (*Dīwān Risālah al-Mashriq*), hlm. 30."
+              "text": "Muḥammad Iqbāl, *Payām-i Mashriq* (*Dīwān Risālah al-Mashriq*), hlm. 30."
             },
             {
               "id": 3,
@@ -1728,11 +1728,11 @@ window.ALRAQAIQ_DATA = {
           "id": "c8_s1",
           "title": "Mengejutkanmu Padanya: Pohon Tauhid",
           "paragraphs": [
-            "Ia adalah pohon yang ditanam sendiri oleh al-Quran; engkau berehat di bawah ranting-rantingnya ketika membaca firman Allah Tabaraka wa Ta'ala:",
+            "Ia adalah pohon yang ditanam sendiri oleh al-Quran; engkau berehat di bawah ranting-rantingnya ketika membaca firman Allah Tabaraka wa Ta‘ālā:",
             "*(Tidakkah engkau melihat bagaimana Allah membuat perumpamaan kalimah yang baik adalah seperti sebatang pohon yang baik, akarnya teguh terpacak dan cabangnya menjulang ke langit? Ia mengeluarkan buahnya pada setiap musim dengan izin Tuhannya; dan Allah membuat perumpamaan-perumpamaan itu untuk manusia agar mereka beringat.)*",
             "Ibnu al-Qayyim berkata:",
             "( \"Sesungguhnya Allah SWT menyamakan pohon tauhid di dalam hati dengan pohon yang baik yang akarnya teguh terpacak dan cabangnya menjulang tinggi ke langit, yang sentiasa membuahkan hasilnya pada setiap masa. Sekiranya engkau merenungi perumpamaan ini, nescaya engkau mendapati ia bertepatan persis dengan pohon tauhid yang kukuh tertanam di dalam hati, yang mana cabang-cabangnya berupa amal-amal soleh yang naik menjulang ke langit. Pohon ini sentiasa membuahkan amal-amal soleh pada setiap waktu, setaraf dengan keteguhannya di dalam hati, kecintaan hati terhadapnya, keikhlasan padanya, makrifat terhadap hakikatnya, serta pelaksanaan hak-haknya dan penjagaannya dengan sebaik-baik penjagaan.\" ) <span class=\"fn-ref\" data-fn-id=\"4\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Qayyim, *I&#39;lām al-Muwaqqi&#39;īn &#39;an Rabb al-&#39;Ālamīn*, jld. 1, hlm. 188 (cetakan al-Wakil).\">[4]</span>",
-            "Sebahagian ulama salaf menyatakan bahawa: pohon yang baik tersebut ialah pokok kurma (tamar), dan hal ini disokong oleh hadis Ibnu Umar RA dalam kitab *Sahih*; manakala al-Rabi' bin Anas *rahimahullah* pula berkata: ( \"Itu adalah perumpamaan orang yang beriman; asas amalnya teguh terpacak di bumi, dan sebutan namanya menjulang di langit.\" )",
+            "Sebahagian ulama salaf menyatakan bahawa: pohon yang baik tersebut ialah pokok kurma (tamar), dan hal ini disokong oleh hadis Ibnu Umar RA dalam kitab *Sahih*; manakala al-Rabi' bin Anas *raḥimahullāh* pula berkata: ( \"Itu adalah perumpamaan orang yang beriman; asas amalnya teguh terpacak di bumi, dan sebutan namanya menjulang di langit.\" )",
             "Ibnu al-Qayyim mengulas:",
             "( \"Tiada percanggahan antara kedua-dua pandangan tersebut, kerana maksud perumpamaan ini ialah: orang yang beriman diserupakan dengan pokok tamar, manakala pokok tamar diserupakan dengannya.\" ) <span class=\"fn-ref\" data-fn-id=\"5\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[5]</span>"
           ],
@@ -1754,7 +1754,7 @@ window.ALRAQAIQ_DATA = {
           "paragraphs": [
             "Pohon ini telah menyaksikan kurniaan keredaan (*al-Ridhwan*) tatkala ia dilimpahkan, pada hari diturunkan ayat:",
             "*(Sesungguhnya Allah telah reda terhadap orang-orang yang beriman ketika mereka berbaiah kepadamu di bawah pohon itu; maka Dia mengetahui apa yang ada di dalam hati mereka, lalu Dia menurunkan ketenangan ke atas mereka dan memberi balasan kepada mereka dengan kemenangan yang dekat.)*",
-            "Pada hari ini, sesiapa yang berteduh di bawah naungannya akan berasa tenang tenteram jiwanya, tanpa resah gelisah menghadapi kehilangan atau luputnya sesuatu; dia sentiasa menantikan kemenangan bagi gerakan Islam yang meruntuhkan benteng-benteng kesesatan, yang mana bayaran tebusannya telah pun dipersembahkan dalam bentuk baiah untuk mati di jalan Allah."
+            "Pada hari ini, sesiapa yang berteduh di bawah naungannya akan berasa tenang tenteram jiwanya, tanpa resah gelisah menghadapi kehilangan atau luputnya sesuatu; dia sentiasa menantikan kemenangan bagi gerakan Islam yang meruntuhkan benteng-benteng kesesatan, yang mana bayaran tebusannya telah pun dipersembahkan dalam bentuk bay‘ah untuk mati di jalan Allah."
           ],
           "footnotes": [],
           "summary": "### *(Pohon Ketaatan)*\n\n* Sentiasa berbunga dengan ketaatan melaksanakan perintah syariat dan memelihara disiplin tanzim haraki tanpa bertangguh.\n    * Ketaatan kepada Allah dan kepimpinan dakwah merupakan benteng utama yang memelihara saf daripada perpecahan.\n    * 🔑 **Kunci Amal:** Buktikan keimanan melalui ketaatan amali yang segera terhadap arahan syarak dan amanah dakwah."
@@ -1796,10 +1796,10 @@ window.ALRAQAIQ_DATA = {
           "title": "Pohon Kelima: Pohon Keteguhan (Tsabat)",
           "paragraphs": [
             "Engkau berlindung di sisinya pada hari manusia berpecah-belah mengikut hawa nafsu; maka engkau mencari jalan keselamatan dengan memencilkan diri daripada seluruh firqah yang sesat itu, *( \"Walaupun engkau terpaksa menggigit pangkal pohon.\" )* <span class=\"fn-ref\" data-fn-id=\"7\" role=\"button\" tabindex=\"0\" title=\"*Ṣaḥīḥ al-Bukhārī*, jld. 9, hlm. 65.\">[7]</span>",
-            "Dan engkau memelihara lidahmu melainkan daripada ucapanmu bersama Abdullah bin Abi Mulaikah *rahimahullah*:",
+            "Dan engkau memelihara lidahmu melainkan daripada ucapanmu bersama Abdullah bin Abi Mulaikah *raḥimahullāh*:",
             "( \"Ya Allah, kami berlindung kepada-Mu daripada berpaling ke belakang di atas tumit kami atau ditimpa fitnah.\" ) <span class=\"fn-ref\" data-fn-id=\"8\" role=\"button\" tabindex=\"0\" title=\"*Ṣaḥīḥ al-Bukhārī*, jld. 9, hlm. 58.\">[8]</span>",
             "Perkara ini bukanlah seperti apa yang kita ungkapkan semata-mata; sesungguhnya tindakan berpegang teguh pada pohon ini diiringi desakan yang menambahkan lagi kegigihan orang yang berpegang dengannya dengan cengkaman gigi geraham yang kuat. Sekiranya engkau membayangkannya, nescaya hatimu bergoncang resah, berada di antara ketakutan daripada sikap lemah yang meresap lalu menghanyutkan, dengan pengharapan pada kesempurnaan iman yang menyelamatkan.",
-            "Kecuali bahawa pati madu pohon ini akan menyegarkan dahagamu tatkala manusia lain tercungap-cungap kehausan; ia membasahi kerongkongmu dengan kesejukan, maka engkau menggandakan gigitanmu dengan bersungguh-sungguh, seolah-olah engkau sedang menghisap keteguhan itu laksana bayi yang menyusu."
+            "Kecuali bahawa pati mad‘ū pohon ini akan menyegarkan dahagamu tatkala manusia lain tercungap-cungap kehausan; ia membasahi kerongkongmu dengan kesejukan, maka engkau menggandakan gigitanmu dengan bersungguh-sungguh, seolah-olah engkau sedang menghisap keteguhan itu laksana bayi yang menyusu."
           ],
           "footnotes": [
             {
@@ -1837,7 +1837,7 @@ window.ALRAQAIQ_DATA = {
             "Ia telah menyaksikan bagaimana tercapainya kemandirian sarana (*istiqlal al-wasilah*) di sisi orang Islam, yang melambangkan kemandirian matlamat perjuangan. Hal itu berlaku tatkala seorang musyrik mengekori tentera kaum Muhajirin dan Ansar ketika mereka sedang mara menuju ke medan Badar, dengan niat mahu berperang bersama mereka atas dasar semangat puak dan membela kaumnya. Apabila mereka sampai di sepohon pokok yang besar yang menjadi mercu tanda di tengah jalan — yang diceritakan oleh Aisyah RA — lelaki itu berjaya mengejar mereka, lalu Nabi SAW berpaling kepadanya dan bersabda:",
             "*( \"Kembalilah, kerana sesungguhnya aku tidak akan sekali-kali meminta pertolongan daripada orang musyrik.\" )* <span class=\"fn-ref\" data-fn-id=\"10\" role=\"button\" tabindex=\"0\" title=\"*Ṣaḥīḥ Muslim*, jld. 5, hlm. 201.\">[10]</span>",
             "Maka ketetapan ini kekal sebagai suatu kaedah dasar yang tidak dimasuki sebarang pengecualian melainkan dalam peristiwa-peristiwa yang amat terhad.",
-            "Pada hari ini, pelbagai pakatan musuh mengepung seruan dakwah yang benar; mereka menyebarkan dakyah palsu, menuduh gerakan dakwah ketinggalan daripada arus perikatan politik masyarakat. Maka para da'i menuju ke pohon-pohon mercu tanda yang agung ini, lalu mereka menyaksikan runtuhnya sikap bergantung harap kepada selain Allah, serta melihat betapa aibnya kerendahan jiwa selepas mengecap kemuliaan iman."
+            "Pada hari ini, pelbagai pakatan musuh mengepung seruan dakwah yang benar; mereka menyebarkan dakyah palsu, menuduh gerakan dakwah ketinggalan daripada arus perikatan politik masyarakat. Maka para da‘i menuju ke pohon-pohon mercu tanda yang agung ini, lalu mereka menyaksikan runtuhnya sikap bergantung harap kepada selain Allah, serta melihat betapa aibnya kerendahan jiwa selepas mengecap kemuliaan iman."
           ],
           "footnotes": [
             {
@@ -1855,9 +1855,9 @@ window.ALRAQAIQ_DATA = {
             "Pada hari yang kesepuluh, isteri kepada pemilik pohon itu berkata kepada suaminya: \"Bukan begini adab melayan tetamu; sebaliknya aku berpandangan jika engkau menjemput saudaramu, lalu dia memakan separuh daripada buah itu, hendaklah engkau turut menghulurkan tanganmu makan bersamanya, sebagai tanda kemesraan, keramahan dan pemuliaan terhadapnya.\"",
             "Maka si suami menjawab: \"Pasti aku akan melakukannya esok hari.\"",
             "Keesokan harinya, tatkala tetamu itu telah memakan separuh daripada gugusan anggur tersebut, si suami menghulurkan tangannya lalu mengambil sebutir buah anggur; tiba-tiba dia mendapati rasanya amat masam sehingga tidak tertelan, lalu dia meludahkannya, mengerutkan dahinya dan menzahirkan kehairanannya terhadap kesabaran tetamunya yang mampu memakan buah-buah yang masam seperti itu!",
-            "Abu Hayan al-Tauhidi menceritakan: Maka si tetamu itu berkata:",
+            "Abu Hayan al-Tawḥīdī menceritakan: Maka si tetamu itu berkata:",
             "( \"Sesungguhnya aku telah berkali-kali memakan buah yang manis daripada tanganmu selama hari-hari yang lalu; maka aku tidak suka untuk memperlihatkan kepadamu rasa tidak senang hatiku yang boleh mencemarkan kemurnian pemberianmu yang terdahulu.\" ) <span class=\"fn-ref\" data-fn-id=\"11\" role=\"button\" tabindex=\"0\" title=\"Abū Ḥayān al-Tawḥīdī, *al-Imtā&#39; wa al-Mu&#39;ānasah*, jld. 2, hlm. 121.   ---\">[11]</span>",
-            "Kisah ini bukanlah sekadar cerita dongeng yang direka-reka; sebaliknya ia merupakan perumpamaan yang digambarkan untukmu, wahai saudaraku para da'i, maka dengarkanlah ia! Ia adalah pintu laluan yang terbuka di hadapanmu menuju keadilan.",
+            "Kisah ini bukanlah sekadar cerita dongeng yang direka-reka; sebaliknya ia merupakan perumpamaan yang digambarkan untukmu, wahai saudaraku para da‘i, maka dengarkanlah ia! Ia adalah pintu laluan yang terbuka di hadapanmu menuju keadilan.",
             "Tiada seorang pun di sekelilingmu yang dikurniakan sifat ma'sum (terpelihara daripada kesilapan) dan sentiasa berada di atas kebenaran semata-mata. Sekiranya seorang saudaramu melakukan kesilapan terhadapmu, janganlah keterlanjurannya itu mendorongmu memulaukannya, merasa jengkel, merungut, atau menjatuhkan maruahnya; bahkan jangan pula engkau berterusan menegurnya dengan celaan! Sebaliknya engkau hendaklah bersabar, menahan kemarahan dan memaafkannya dalam rahsia hatimu, sambil menghadirkan keindahan kebaikan-kebaikannya yang lalu, amalan-amalannya yang terpuji, serta kemanisan budinya. Ini kerana barangkali dialah yang pernah membantumu untuk bertaubat, atau menyokongmu ketika engkau menuntut ilmu sebagai teman rapat dan pendamping berbual, atau mengajarmu suatu bab daripada ilmu yang telah diajarkan oleh Allah kepadanya."
           ],
           "footnotes": [
@@ -1874,19 +1874,19 @@ window.ALRAQAIQ_DATA = {
           "paragraphs": [
             "Namanya: **Pohon Zuhud**.",
             "Ia adalah pohon sanubari yang tiada tandingan; tiada sesiapa pun yang pernah mendahului pemiliknya dalam menanam benih yang seumpamanya, lalu kemunculannya menjadi suatu keindahan yang luar biasa. Dia menyifatkannya seraya bersyair:",
-            "**غَرَسَ الزُّهْدُ بِقَلْبِي شَجَرَهْ**  \n*Zuhud telah menanam sebatang pohon di dalam hatiku,*  \n**بَعْدَ أَنْ نَقَّى بِجُهْدٍ حَجَرَهْ**  \n*setelah ia membersihkan bebatuan di dalamnya dengan penuh jerih payah.*  \n**وَسَقَاهَا إِثْرَ مَا أَوْدَعَهَا**  \n*Dan ia menyiramnya sejurus setelah membenihkannya*  \n**كَبِدَ الأَرْضِ بِدَمْعٍ فَجَّرَهْ**  \n*ke dalam lubuk tanah dengan air mata yang dipancarkannya.*  \n**وَمَتَى أَبْصَرَ طَيْرًا مُفْسِدًا**  \n*Dan setiap kali ia melihat burung perosak*  \n**حَائِمًا حَوْلَ حِمَاهَا زَجَرَهْ**  \n*berlegar-legar di sekeliling kawasannya, ia segera menghalaunya.*  \n**نِمْتُ فِي ظِلٍّ ظَلِيْلٍ تَحْتَهَا**  \n*Aku lena di bawah naungannya yang rendang,*  \n**رَوَّحَ القَلْبَ وَنَحَّى ضَجَرَهْ**  \n*yang merehatkan jiwa dan melenyapkan kegelisahannya.*  \n**ثُمَّ بَايَعْتُ إِلَهِي وَكَذَا**  \n*Kemudian aku berbaiah kepada Tuhanku, dan demikianlah*  \n**بَيْعَةُ الرِّضْوَانِ تَحْتَ الشَّجَرَهْ**  \n*baiah al-Ridhwan di bawah pohon yang bersejarah itu.*",
-            "Maka perhatikanlah peringkat-peringkat penjagaannya terhadap pohon itu dan keprihatinannya padanya: bagaimana dia memulakannya dengan menyucikan hatinya daripada bebatuan hasad dengki, riyak, takbur dan sangka buruk; bagaimana dia menyiramnya dengan air mata khusyuk pada waktu sepertiga malam yang terakhir; dan bagaimana dia menghalau syaitan-syaitan manusia dan jin apabila mereka berlegar-legar di sekeliling benihnya untuk meragutnya! Terapkanlah tindakannya dan contohilah teladannya: nescaya pohon itu akan mengeluarkan daun-daun yang merimbun untukmu, serta mekar kuntuman bunganya dengan aneka warna dan haruman wangi. Lalu engkau tidur lena di bawah naungannya sebagaimana dia tidur, menghayati perasaan ahli Baiah al-Ridhwan; seolah-olah engkau berada dalam kalangan mereka dan bersama mereka, diselubungi kemanisan baiah untuk mati di jalan Allah demi mempertahankan Islam."
+            "**غَرَسَ الزُّهْدُ بِقَلْبِي شَجَرَهْ**  \n*Zuhud telah menanam sebatang pohon di dalam hatiku,*  \n**بَعْدَ أَنْ نَقَّى بِجُهْدٍ حَجَرَهْ**  \n*setelah ia membersihkan bebatuan di dalamnya dengan penuh jerih payah.*  \n**وَسَقَاهَا إِثْرَ مَا أَوْدَعَهَا**  \n*Dan ia menyiramnya sejurus setelah membenihkannya*  \n**كَبِدَ الأَرْضِ بِدَمْعٍ فَجَّرَهْ**  \n*ke dalam lubuk tanah dengan air mata yang dipancarkannya.*  \n**وَمَتَى أَبْصَرَ طَيْرًا مُفْسِدًا**  \n*Dan setiap kali ia melihat burung perosak*  \n**حَائِمًا حَوْلَ حِمَاهَا زَجَرَهْ**  \n*berlegar-legar di sekeliling kawasannya, ia segera menghalaunya.*  \n**نِمْتُ فِي ظِلٍّ ظَلِيْلٍ تَحْتَهَا**  \n*Aku lena di bawah naungannya yang rendang,*  \n**رَوَّحَ القَلْبَ وَنَحَّى ضَجَرَهْ**  \n*yang merehatkan jiwa dan melenyapkan kegelisahannya.*  \n**ثُمَّ بَايَعْتُ إِلَهِي وَكَذَا**  \n*Kemudian aku berbaiah kepada Tuhanku, dan demikianlah*  \n**بَيْعَةُ الرِّضْوَانِ تَحْتَ الشَّجَرَهْ**  \n*bay‘ah al-Ridhwan di bawah pohon yang bersejarah itu.*",
+            "Maka perhatikanlah peringkat-peringkat penjagaannya terhadap pohon itu dan keprihatinannya padanya: bagaimana dia memulakannya dengan menyucikan hatinya daripada bebatuan hasad dengki, riyak, takbur dan sangka buruk; bagaimana dia menyiramnya dengan air mata khusyuk pada waktu sepertiga malam yang terakhir; dan bagaimana dia menghalau syaitan-syaitan manusia dan jin apabila mereka berlegar-legar di sekeliling benihnya untuk meragutnya! Terapkanlah tindakannya dan contohilah teladannya: nescaya pohon itu akan mengeluarkan daun-daun yang merimbun untukmu, serta mekar kuntuman bunganya dengan aneka warna dan haruman wangi. Lalu engkau tidur lena di bawah naungannya sebagaimana dia tidur, menghayati perasaan ahli Bay‘ah al-Ridhwan; seolah-olah engkau berada dalam kalangan mereka dan bersama mereka, diselubungi kemanisan bay‘ah untuk mati di jalan Allah demi mempertahankan Islam."
           ],
           "footnotes": [],
           "summary": "### *(Pohon Kesembilan: Pohon Zuhud)*\n\n* Memandang dunia sekadar bekal musafir, melepaskan keterikatan hati daripada kemewahan, dan mendambakan kampung akhirat.\n    * Zuhud yang sebenar memerdekakan tangan dan jiwa da'i daripada dibeli oleh habuan dunia atau jawatan sementara.\n    * 🔑 **Kunci Amal:** Jadikan harta dan kedudukan sebagai alat berkhidmat untuk agama, bukan matlamat kehidupan."
         },
         {
           "id": "c8_s10",
-          "title": "Pohon Kesepuluh: Pohon Santun (al-Hilm) — Sulaman Hasan al-Banna",
+          "title": "Pohon Kesepuluh: Pohon Santun (al-Hilm) — Sulaman Ḥasan al-Bannā",
           "paragraphs": [
-            "Beliau menyifatkannya ketika berpesan kepada para da'i:",
+            "Beliau menyifatkannya ketika berpesan kepada para da‘i:",
             "> **« كُونُوا كَالشَّجَرِ ، يَرْمِيهِ النَّاسُ بِالحَجَرِ ، وَيَرْمِيهِمْ بِالثَّمَرِ »**  \n> *“(Jadilah kamu seperti pohon; orang melemparkannya dengan batu, tetapi ia membalas mereka dengan buah.)”*",
-            "Sesungguhnya kata-kata beliau ini amat indah dan memberi faedah yang besar; ini kerana kebanyakan manusia mudah terdorong kepada kejahilan, yang membawa mereka mendustakan para da'i Islam dan menyakiti mereka dengan kebatilan. Kalaulah seorang da'i bersikap jahil sama seperti kejahilan orang-orang yang jahil itu, serta membalas keburukan dengan keburukan, nescaya lenyaplah syiar-syiar ihsan dan terkubur segala kebaikan. Akan tetapi, kelapangan dada, sikap mengharapkan pahala (*ihtisab*), serta memohon keampunan buat kaumnya yang tidak mengetahui, itulah bentengnya.",
+            "Sesungguhnya kata-kata beliau ini amat indah dan memberi faedah yang besar; ini kerana kebanyakan manusia mudah terdorong kepada kejahilan, yang membawa mereka mendustakan para da‘i Islam dan menyakiti mereka dengan kebatilan. Kalaulah seorang da‘i bersikap jahil sama seperti kejahilan orang-orang yang jahil itu, serta membalas keburukan dengan keburukan, nescaya lenyaplah syiar-syiar ihsan dan terkubur segala kebaikan. Akan tetapi, kelapangan dada, sikap mengharapkan pahala (*ihtisab*), serta memohon keampunan buat kaumnya yang tidak mengetahui, itulah bentengnya.",
             "Amma ba'du:",
             "Imam al-Banna bukanlah penanam terakhir di dalam rimba keimanan ini; sebaliknya kami telah meletakkan kapak di tanganmu dan memberikan benih kepadamu. Oleh itu, semailah ia: nescaya engkau mendapati buah yang melimpah ruah lagi diberkati.",
             "Keluarlah dan berjalanlah sambil bertafakur: nescaya engkau mendapati akhlak keimanan telah berpadu mesra dengan kehijauan alam, dan bagi setiap pohon terdapat pengungkapan tentang sebahagian keindahan pekerti yang bersatu dengan rupa sujudnya, bergandingan dengan manifestasi ubudiahnya kepada Allah SWT Penciptanya.",
@@ -1905,7 +1905,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 2,
-          "text": "Muhammad Iqbal, *Payām-i Mashriq* (*Dīwān Risālah al-Mashriq*), hlm. 30."
+          "text": "Muḥammad Iqbāl, *Payām-i Mashriq* (*Dīwān Risālah al-Mashriq*), hlm. 30."
         },
         {
           "id": 3,
@@ -1944,7 +1944,7 @@ window.ALRAQAIQ_DATA = {
           "text": "Abū Ḥayān al-Tawḥīdī, *al-Imtā' wa al-Mu'ānasah*, jld. 2, hlm. 121.   ---"
         }
       ],
-      "summary": "BAB 6: POHON-POHON KEIMANAN\n### *(Pohon-Pohon Keimanan - أَشْجَارُ الإِيمَانِ)*\n\n* **Ringkasan Am Bab 6:**\n  Syeikh al-Rasyid membina metafora sastera yang amat memukau: mengibaratkan jiwa mukmin laksana sebuah rimba keimanan yang sarat dengan pohon-pohon yang rendang dan berbuah lebat. Sepuluh pohon keimanan dihuraikan secara artistik dan mendalam sebagai paksi keperibadian da'i.\n\n* **Intisari Subtajuk:**\n  * **• Pohon-Pohon Keimanan:**\n    * Jiwa mukmin laksana rimba keimanan yang sarat dengan pepohon rendang dan berbuah lebat; hakikat ubudiah alam semesta yang tunduk sepenuhnya kepada Allah SWT.\n    * Keteraturan alam membuktikan bahawa iman yang subur memerlukan akar tauhid yang menghunjam dalam ke lubuk jiwa da'i.\n    * 🔑 **Kunci Amal:** Renungi keteraturan ubudiah alam dan semai rimba keimanan di dalam jiwa sebelum melangkah ke medan jihad.\n  * **• Mengejutkanmu Padanya: Pohon Tauhid:**\n    * Akar umbi yang menembusi bumi keyakinan, menolak segala bentuk syirik, pergantungan kepada makhluk, dan kegusaran terhadap rezeki.\n    * Keimanan sejati membebaskan jiwa daripada ketakutan kepada ancaman kuasa duniawi dan menyandarkan segalanya kepada Allah semata-mata.\n    * 🔑 **Kunci Amal:** Siram pohon tauhid dengan air mata taubat dan nikmati kemanisan berkhilwat dengan Allah di hening malam.\n  * **• Pohon Ketaatan:**\n    * Sentiasa berbunga dengan ketaatan melaksanakan perintah syariat dan memelihara disiplin tanzim haraki tanpa bertangguh.\n    * Ketaatan kepada Allah dan kepimpinan dakwah merupakan benteng utama yang memelihara saf daripada perpecahan.\n    * 🔑 **Kunci Amal:** Buktikan keimanan melalui ketaatan amali yang segera terhadap arahan syarak dan amanah dakwah.\n  * **• Pohon Keikhlasan (Ujian Mehnah sebagai Jalan Menuju Kurniaan):**\n    * Melindungi diri daripada debu-debu riak dan tuntutan sanjungan manusia; mehnah adalah \"baja penyubur\" yang menguji ketulenan niat.\n    * Ujian kepayahan dan pemulauan membersihkan saf daripada anasir munafik dan mengekalkan barisan yang benar-benar ikhlas.\n    * 🔑 **Kunci Amal:** Hadapi mehnah dengan sabar dan sangka baik bahawa ujian adalah pembuka pintu kurniaan Ilahi.\n  * **• Pohon Sabar (Tanaman Nabi SAW di dalam Rimba Ini):**\n    * Ditanam oleh sunnah Rasulullah SAW; bertahan ketika diuji dan teguh melangkah tatkala berdepan tentangan musuh.\n    * Kesabaran para pejuang bukan kepasifan yang lemah, tetapi ketabahan aktif yang menyalakan harapan kemenangan.\n    * 🔑 **Kunci Amal:** Pasakkan kesabaran meneladani jejak langkah Rasulullah SAW ketika menempuh kesukaran dakwah.\n  * **• Pohon Kelima: Pohon Keteguhan (Tsabat):**\n    * Tidak goyah oleh tiupan angin fitnah, ujian penjara, ugutan musuh, mahupun kilauan kemewahan kebendaan duniawi.\n    * Kecekalan hati berpaut pada tali Allah memastikan da'i tidak berpaling tadah di saat ujian memuncak.\n    * 🔑 **Kunci Amal:** Pelihara keteguhan pendirian dan tolak sebarang kompromi yang mencairkan prinsip akidah.\n  * **• Pohon Keenam: Pohon Ketenangan (al-Uns):**\n    * Merasai ketenteraman batin dan kelazatan bermunajat tatkala bersendirian menghadap Allah SWT.\n    * Jiwa yang tenang dengan zikrullah tidak akan berasa sepi walaupun dipulaukan oleh seluruh manusia.\n    * 🔑 **Kunci Amal:** Basahkan lidah dan tenangkan jiwa dengan zikir munajat ketika berada dalam kesendirian.\n  * **• Pohon Ketujuh: Pemisahan Mutlak (al-Mufashalah):**\n    * Garis pemisah yang tegas dan berani antara iman dan kufur, kebenaran dan kebatilan, tanpa rasa rendah diri.\n    * Pemisahan fikrah dan amalan mencegah saf daripada terperangkap dalam lumpur kompromi jahiliah.\n    * 🔑 **Kunci Amal:** Zahirkan identiti Islam dengan izzah dan asingkan diri daripada persekitaran maksiat serta kefasiqan.\n  * **• Pohon Kelapan: Pohon Memaafkan (al-Ightifar):**\n    * Berlapang dada terhadap kesilapan saudara seakidah, memaafkan kelemahan manusia, dan menolak penyakit dendam.\n    * Hati yang pemaaf merawat keretakan saf ukhuwah dan menyatukan kembali hati-hati para pendakwah.\n    * 🔑 **Kunci Amal:** Buka pintu kemaafan seluas-luasnya untuk saudara seiman demi memelihara kesucian saf ukhuwah.\n  * **• Pohon Kesembilan: Pohon Zuhud:**\n    * Memandang dunia sekadar bekal musafir, melepaskan keterikatan hati daripada kemewahan, dan mendambakan kampung akhirat.\n    * Zuhud yang sebenar memerdekakan tangan dan jiwa da'i daripada dibeli oleh habuan dunia atau jawatan sementara.\n    * 🔑 **Kunci Amal:** Jadikan harta dan kedudukan sebagai alat berkhidmat untuk agama, bukan matlamat kehidupan.\n  * **• Pohon Kesepuluh: Pohon Santun (al-Hilm) — Sulaman Hasan al-Banna:**\n    * Bersikap lemah-lembut, menahan kemarahan, membalas kejahatan dengan kebaikan, dan mendidik mad'u dengan hikmah yang mendalam.\n    * Sulaman hilm Imam al-Banna membentuk keperibadian da'i yang merangkul umat dengan kasih sayang dan kesabaran dakwah.\n    * 🔑 **Kunci Amal:** Hadapi provokasi mad'u dengan kesantunan jiwa dan doa kebaikan sebagaimana teladan para mursyid.\n\n---"
+      "summary": "BAB 6: POHON-POHON KEIMANAN\n### *(Pohon-Pohon Keimanan - أَشْجَارُ الإِيمَانِ)*\n\n* **Ringkasan Am Bab 6:**\n  Syeikh al-Rāsyid membina metafora sastera yang amat memukau: mengibaratkan jiwa mukmin laksana sebuah rimba keimanan yang sarat dengan pohon-pohon yang rendang dan berbuah lebat. Sepuluh pohon keimanan dihuraikan secara artistik dan mendalam sebagai paksi keperibadian da‘i.\n\n* **Intisari Subtajuk:**\n  * **• Pohon-Pohon Keimanan:**\n    * Jiwa mukmin laksana rimba keimanan yang sarat dengan pepohon rendang dan berbuah lebat; hakikat ubudiah alam semesta yang tunduk sepenuhnya kepada Allah SWT.\n    * Keteraturan alam membuktikan bahawa iman yang subur memerlukan akar tauhid yang menghunjam dalam ke lubuk jiwa da‘i.\n    * 🔑 **Kunci Amal:** Renungi keteraturan ubudiah alam dan semai rimba keimanan di dalam jiwa sebelum melangkah ke medan jihad.\n  * **• Mengejutkanmu Padanya: Pohon Tauhid:**\n    * Akar umbi yang menembusi bumi keyakinan, menolak segala bentuk syirik, pergantungan kepada makhluk, dan kegusaran terhadap rezeki.\n    * Keimanan sejati membebaskan jiwa daripada ketakutan kepada ancaman kuasa duniawi dan menyandarkan segalanya kepada Allah semata-mata.\n    * 🔑 **Kunci Amal:** Siram pohon tauhid dengan air mata taubat dan nikmati kemanisan berkhilwat dengan Allah di hening malam.\n  * **• Pohon Ketaatan:**\n    * Sentiasa berbunga dengan ketaatan melaksanakan perintah syariat dan memelihara disiplin tanzim haraki tanpa bertangguh.\n    * Ketaatan kepada Allah dan kepimpinan dakwah merupakan benteng utama yang memelihara saf daripada perpecahan.\n    * 🔑 **Kunci Amal:** Buktikan keimanan melalui ketaatan amali yang segera terhadap arahan syarak dan amanah dakwah.\n  * **• Pohon Keikhlasan (Ujian Mehnah sebagai Jalan Menuju Kurniaan):**\n    * Melindungi diri daripada debu-debu riak dan tuntutan sanjungan manusia; mehnah adalah \"baja penyubur\" yang menguji ketulenan niat.\n    * Ujian kepayahan dan pemulauan membersihkan saf daripada anasir munafik dan mengekalkan barisan yang benar-benar ikhlas.\n    * 🔑 **Kunci Amal:** Hadapi mehnah dengan sabar dan sangka baik bahawa ujian adalah pembuka pintu kurniaan Ilahi.\n  * **• Pohon Sabar (Tanaman Nabi SAW di dalam Rimba Ini):**\n    * Ditanam oleh sunnah Rasulullah SAW; bertahan ketika diuji dan teguh melangkah tatkala berdepan tentangan musuh.\n    * Kesabaran para pejuang bukan kepasifan yang lemah, tetapi ketabahan aktif yang menyalakan harapan kemenangan.\n    * 🔑 **Kunci Amal:** Pasakkan kesabaran meneladani jejak langkah Rasulullah SAW ketika menempuh kesukaran dakwah.\n  * **• Pohon Kelima: Pohon Keteguhan (Tsabat):**\n    * Tidak goyah oleh tiupan angin fitnah, ujian penjara, ugutan musuh, mahupun kilauan kemewahan kebendaan duniawi.\n    * Kecekalan hati berpaut pada tali Allah memastikan da‘i tidak berpaling tadah di saat ujian memuncak.\n    * 🔑 **Kunci Amal:** Pelihara keteguhan pendirian dan tolak sebarang kompromi yang mencairkan prinsip akidah.\n  * **• Pohon Keenam: Pohon Ketenangan (al-Uns):**\n    * Merasai ketenteraman batin dan kelazatan bermunajat tatkala bersendirian menghadap Allah SWT.\n    * Jiwa yang tenang dengan zikrullah tidak akan berasa sepi walaupun dipulaukan oleh seluruh manusia.\n    * 🔑 **Kunci Amal:** Basahkan lidah dan tenangkan jiwa dengan zikir munajat ketika berada dalam kesendirian.\n  * **• Pohon Ketujuh: Pemisahan Mutlak (al-Mufashalah):**\n    * Garis pemisah yang tegas dan berani antara iman dan kufur, kebenaran dan kebatilan, tanpa rasa rendah diri.\n    * Pemisahan fikrah dan amalan mencegah saf daripada terperangkap dalam lumpur kompromi jahiliah.\n    * 🔑 **Kunci Amal:** Zahirkan identiti Islam dengan izzah dan asingkan diri daripada persekitaran maksiat serta kefasiqan.\n  * **• Pohon Kelapan: Pohon Memaafkan (al-Ightifar):**\n    * Berlapang dada terhadap kesilapan saudara seakidah, memaafkan kelemahan manusia, dan menolak penyakit dendam.\n    * Hati yang pemaaf merawat keretakan saf ukhuwah dan menyatukan kembali hati-hati para pendakwah.\n    * 🔑 **Kunci Amal:** Buka pintu kemaafan seluas-luasnya untuk saudara seiman demi memelihara kesucian saf ukhuwah.\n  * **• Pohon Kesembilan: Pohon Zuhud:**\n    * Memandang dunia sekadar bekal musafir, melepaskan keterikatan hati daripada kemewahan, dan mendambakan kampung akhirat.\n    * Zuhud yang sebenar memerdekakan tangan dan jiwa da‘i daripada dibeli oleh habuan dunia atau jawatan sementara.\n    * 🔑 **Kunci Amal:** Jadikan harta dan kedudukan sebagai alat berkhidmat untuk agama, bukan matlamat kehidupan.\n  * **• Pohon Kesepuluh: Pohon Santun (al-Hilm) — Sulaman Ḥasan al-Bannā:**\n    * Bersikap lemah-lembut, menahan kemarahan, membalas kejahatan dengan kebaikan, dan mendidik mad‘ū dengan hikmah yang mendalam.\n    * Sulaman hilm Imam al-Banna membentuk keperibadian da‘i yang merangkul umat dengan kasih sayang dan kesabaran dakwah.\n    * 🔑 **Kunci Amal:** Hadapi provokasi mad‘ū dengan kesantunan jiwa dan doa kebaikan sebagaimana teladan para mursyid.\n\n---"
     },
     {
       "id": 9,
@@ -1963,8 +1963,8 @@ window.ALRAQAIQ_DATA = {
             "Tidak diragukan lagi bahawa melangkaui sekadar pemerhatian zahir, lalu memahami punca dan sebab di sebalik sesuatu urusan, merupakan kedudukan yang paling ideal yang memandu kepada keimanan yang paling sempurna dan mendalam. Pandangan inilah yang disangka oleh sebahagian orang sebagai percanggahan zahir; oleh sebab itu, akidah Islam datang untuk merungkai dan menjelaskan persoalan tersebut, agar orang yang binasa itu binasa di atas hujah yang nyata, dan orang yang hidup itu hidup di atas keterangan yang terang. Oleh sebab itu jugalah, pelbagai aliran falsafah cuba memahami faktor penggerak kehidupan; ada yang menghampiri kebenaran seperti pendekatan Socrates terhadap akidah tauhid, dan ada pula yang tersasar jauh seperti kebanyakan golongan pemikir yang lain.",
             "Melalui huraian para ulama yang menjelaskan kesempurnaan akidah Islam, atau melalui perbincangan para failasuf dalam usaha mereka mencapai tahap idealisme: perbahasan meluas mengenai persoalan takdir, antara paksaan (*jabr*) dengan pilihan (*ikhtiyar*), serta rahsia pergolakan jiwa antara ketakwaan dengan kefasatan. Begitu juga hikmah penciptaan syaitan dan campakannnya ke dalam jiwa manusia sehingga ia memilih kemudaratan yang nyata dan melakukan perkara yang tidak serasi dengan fitrah; serta kemenangan pendukung kejahatan pada sesetengah ketika di samping banyaknya kerosakan yang mereka lakukan dan kezaliman yang mereka timpakan ke atas manusia; dan banyaknya ujian mehnah yang dihadapi oleh pendukung kebaikan serta penolakan manusia terhadap mereka di sebalik besarnya pengorbanan dan manfaat yang mereka curahkan kepada masyarakat, dan seumpamanya.",
             "Akan tetapi, kehidupan hari ini telah diselubungi oleh kerumitan kebendaan dari segenap penjurunya; ia meninggalkan sebahagian besar umat Islam — persis dengan keadaan kebanyakan manusia — terhimpit di dalam kesibukan tuntutan hidup dan pelbagai hajat keperluan yang meragut masa lapang mereka daripada bertafakur secara tenang bagi menganalisis dan memahami hakikat kehidupan ini.",
-            "Oleh yang demikian, pandangan analitikal seumpama ini tidak lagi mampu dicapai oleh semua orang, apatah lagi untuk difahami oleh masyarakat umum; sedangkan pada masa yang sama, setiap Muslim dituntut dan dipertanggungjawabkan untuk melaksanakan kewajipan memberi pengaruh kebaikan dalam kehidupan, mengajak kepada yang ma'ruf, berdakwah kepadanya, dan mencegah daripada kemungkaran — suatu ketetapan yang mengikatnya tanpa sebarang ruang untuk berdolak-dalik.",
-            "Daripada sinilah, kepantasan pertembungan kita pada masa kini dengan pelbagai bentuk kekufuran baharu menuntut kita bersegera mencari perlindungan kepada kesederhanaan pandangan yang berpijak pada realiti; demi membekalkan kekuatan kepada Muslim yang sedang berdiri di barisan hadapan pertembungan ini dengan keyakinan dan keberanian. Keyakinan inilah yang mendorongnya meredah lorong-lorong pengorbanan yang diwajibkan ke atas dirinya untuk memimpin sekelian alam — sama ada secara umat mahupun individu — melalui seruan amar ma'ruf dan nahi munkar, sebagai pembimbing dan pembaik pulih bagi mereka.",
+            "Oleh yang demikian, pandangan analitikal seumpama ini tidak lagi mampu dicapai oleh semua orang, apatah lagi untuk difahami oleh masyarakat umum; sedangkan pada masa yang sama, setiap Muslim dituntut dan dipertanggungjawabkan untuk melaksanakan kewajipan memberi pengaruh kebaikan dalam kehidupan, mengajak kepada yang ma‘rūf, berdakwah kepadanya, dan mencegah daripada kemungkaran — suatu ketetapan yang mengikatnya tanpa sebarang ruang untuk berdolak-dalik.",
+            "Daripada sinilah, kepantasan pertembungan kita pada masa kini dengan pelbagai bentuk kekufuran baharu menuntut kita bersegera mencari perlindungan kepada kesederhanaan pandangan yang berpijak pada realiti; demi membekalkan kekuatan kepada Muslim yang sedang berdiri di barisan hadapan pertembungan ini dengan keyakinan dan keberanian. Keyakinan inilah yang mendorongnya meredah lorong-lorong pengorbanan yang diwajibkan ke atas dirinya untuk memimpin sekelian alam — sama ada secara umat mahupun individu — melalui seruan amar ma‘rūf dan nahi munkar, sebagai pembimbing dan pembaik pulih bagi mereka.",
             "Gerakan Islam tidak akan menemui suatu sudut pandang yang bebas daripada sebarang kesesatan melainkan apabila ia menatap hakikat kehidupan daripada suatu panorama yang menyeluruh lagi ringkas; sama seperti ia memandang kepada hakikat kematian — iaitu suatu hakikat yang tidak memerlukan sebarang dalil pembuktian dan analisis falsafah, yang sentiasa melaungkan peringatan kepada manusia pada setiap pagi dan petang."
           ],
           "footnotes": [],
@@ -1975,11 +1975,11 @@ window.ALRAQAIQ_DATA = {
           "title": "Keagungan Perkara yang Disaksikan: Dalil Perkara Ghaib",
           "paragraphs": [
             "Hal tersebut merupakan sebahagian daripada kesempurnaan akidah Islam dan kemuncak seni orang-orang yang beriman dalam berdakwah kepadanya; iaitu kesungguhan mereka untuk membimbing orang yang kebingungan atau teragak-agak melalui jalan yang paling dekat menuju keimanan.",
-            "Perumpamaannya adalah persis dengan keadaan seseorang yang sukar memahami perkara-perkara ghaib yang dikhabarkan oleh para nabi 'alaihimussalam — seperti hari kebangkitan, hisab amalan, syurga dan neraka — lalu engkau membawanya menelusuri sirah al-Mustafa SAW. Engkau memperlihatkan kepadanya mukjizat perjuangan baginda: bermula daripada seruan tauhid yang dilaungkan secara bersendirian lagi didustakan, sehinggalah gema azan takbir berkumandang sebelum berakhirnya era Khulafa' al-Rasyidin di atas segenap puncak pergunungan dunia bertamadun. Pemandangan mukjizat sirah ini membuka pintu pembenaran dalam jiwanya, membimbingnya hingga hampir-hampir menyaksikan sendiri kebenaran alam ghaib tersebut; maka dengan itu engkau telah menjadikan keimanan kepada Rasul SAW sebagai jambatan menuju keimanan kepada Allah SWT. Kita tidak mengetahui ada fuqaha' yang melarang kaedah ini melainkan al-Baqillani *rahimahullah*; sesungguhnya beliau mewajibkan keimanan kepada Allah Taala terlebih dahulu sebelum beriman kepada Rasul-Nya SAW, namun larangan beliau itu tiada hujah yang kukuh.",
+            "Perumpamaannya adalah persis dengan keadaan seseorang yang sukar memahami perkara-perkara ghaib yang dikhabarkan oleh para nabi 'alaihimussalam — seperti hari kebangkitan, hisab amalan, syurga dan neraka — lalu engkau membawanya menelusuri sirah al-Mustafa SAW. Engkau memperlihatkan kepadanya mukjizat perjuangan baginda: bermula daripada seruan tauhid yang dilaungkan secara bersendirian lagi didustakan, sehinggalah gema azan takbir berkumandang sebelum berakhirnya era Khulafa' al-Rasyidin di atas segenap puncak pergunungan dunia bertamadun. Pemandangan mukjizat sirah ini membuka pintu pembenaran dalam jiwanya, membimbingnya hingga hampir-hampir menyaksikan sendiri kebenaran alam ghaib tersebut; maka dengan itu engkau telah menjadikan keimanan kepada Rasul SAW sebagai jambatan menuju keimanan kepada Allah SWT. Kita tidak mengetahui ada fuqahā’' yang melarang kaedah ini melainkan al-Baqillani *raḥimahullāh*; sesungguhnya beliau mewajibkan keimanan kepada Allah Taala terlebih dahulu sebelum beriman kepada Rasul-Nya SAW, namun larangan beliau itu tiada hujah yang kukuh.",
             "Bahkan, al-Quran sendiri sarat dengan seruan-seruan yang mudah dan ajakan untuk bertafakur mengenai penciptaan langit dan bumi yang memandu terus kepada keimanan kepada Allah.",
             "Kesemua ini membuktikan kesempurnaan akidah Islam yang mempelbagaikan seruannya mengikut kepelbagaian akal manusia dan kadar kecerdasan mereka. Sesiapa yang mendapati kaedah analisis falsafah itu sukar difahami, engkau memasukkannya melalui pintu perkara yang dapat dirasai dan disentuh oleh pancainderanya, lalu menggantikan analisis yang rumit itu dengan pengulangan peringatan.",
             "Realiti yang kita mahu manfaatkan pada hari ini tidak lain melainkan apa yang telah disediakan oleh akidah kita sejak zaman-berzaman; iaitu ketika ia memperincikan peringatan tentang kematian, dan memperingatkan melalui Kitab-Nya tentang saat sakaratulmaut yang pasti akan menimpa setiap jiwa, walau ke mana pun jiwa itu cuba mengelak dan melarikan diri daripadanya.",
-            "Oleh sebab itulah, pelan tindakan tarbiah harakah Islam wajib meletakkan peringatan tentang kematian sebagai salah satu asas pentingnya; membimbing setiap da'i agar dapat menyentuh secara dekat hakikatnya dan kerendahan dunia ini, lalu bangkit mencerahkan langkah pengorbanannya serta membersihkan diri daripada belenggu kebendaan yang cuba membenamkan setiap orang yang terpedaya dengannya ke perut bumi."
+            "Oleh sebab itulah, pelan tindakan tarbiah harakah Islam wajib meletakkan peringatan tentang kematian sebagai salah satu asas pentingnya; membimbing setiap da‘i agar dapat menyentuh secara dekat hakikatnya dan kerendahan dunia ini, lalu bangkit mencerahkan langkah pengorbanannya serta membersihkan diri daripada belenggu kebendaan yang cuba membenamkan setiap orang yang terpedaya dengannya ke perut bumi."
           ],
           "footnotes": [],
           "summary": "### *(Keagungan Perkara yang Disaksikan: Dalil Perkara Ghaib)*\n\n* Memerhatikan kematian orang lain sebagai bukti nyata bahawa giliran kita pasti akan tiba.\n    * 🔑 **Kunci Amal:** Ambil iktibar daripada pemergian orang-orang terdahulu sebagai bukti nyata bahawa giliran kita pasti tiba."
@@ -1988,9 +1988,9 @@ window.ALRAQAIQ_DATA = {
           "id": "c9_s2",
           "title": "Lukisan daripada Seni Kesenian Islam",
           "paragraphs": [
-            "Sekiranya para panglima perang menghimpunkan bala tentera mereka sebelum pertempuran lalu membentuk bulatan di sekeliling mereka demi melakarkan pelan kepungan musuh di atas tanah; sesungguhnya para pemimpin gerakan Islam lebih utama untuk melakarkan pelan kepungan ajal terhadap angan-angan palsu di hadapan halaqah-halaqah para da'i. Mereka memperingatkan para da'i dengan pelan ini persis sebagaimana yang pernah dilakarkan oleh Nabi SAW pada suatu hari untuk para sahabat baginda di atas tanah Madinah, sehingga terbukalah kota-kota agung buat mereka tatkala mereka memahami garisan-garisan tersebut.",
-            "Antara sahabat yang hadir pada hari itu ialah Abdullah bin Mas'ud RA; beliau menggambarkan detik tersebut seraya berkata:",
-            "**عَنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ قَالَ : « خَطَّ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خَطًّا مُرَبَّعًا ، وَخَطَّ خَطًّا فِي الوَسَطِ خَارِجًا مِنْهُ ، وَخَطَّ خُطَطًا صِغَارًا إِلَى هَذَا الَّذِي فِي الوَسَطِ ، مِنْ جَانِبِهِ الَّذِي فِي الوَسَطِ ، وَقَالَ : هَذَا الإِنْسَانُ ، وَهَذَا أَجَلُهُ مُحِيطٌ بِهِ ـ أَوْ : قَدْ أَحَاطَ بِهِ ـ وَهَذَا الَّذِي هُوَ خَارِجٌ : أَمَلُهُ ، وَهَذِهِ الخُطَطُ الصِّغَارُ : الأَعْرَاضُ ، فَإِنْ أَخْطَأَهُ هَذَا نَهَشَهُ هَذَا ، وَإِنْ أَخْطَأَهُ هَذَا نَهَشَهُ هَذَا »** <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"*Ṣaḥīḥ al-Bukhārī*, jld. 8, hlm. 111.\">[1]</span>  \n*Daripada Abdullah bin Mas'ud RA katanya: “Nabi SAW pernah melakarkan satu garisan segi empat, dan melakarkan satu garisan di tengah-tengahnya yang terkeluar melangkaui garisan segi empat itu. Baginda juga melakarkan beberapa garisan kecil yang menghala ke garisan tengah ini dari sisi garisan tengah itu, lalu baginda bersabda: ‘Ini adalah manusia, dan ini pula ajalnya yang mengepungnya — atau telah sedia mengepungnya — manakala garisan yang terkeluar panjang ini adalah angan-angannya. Garisan-garisan kecil ini pula ialah rintangan dan penyakit; sekiranya dia terlepas daripada rintangan yang ini, rintangan yang itu akan menerkamnya, dan sekiranya dia terlepas daripada rintangan yang itu, rintangan yang ini pula akan menerkamnya.’”*",
+            "Sekiranya para panglima perang menghimpunkan bala tentera mereka sebelum pertempuran lalu membentuk bulatan di sekeliling mereka demi melakarkan pelan kepungan musuh di atas tanah; sesungguhnya para pemimpin gerakan Islam lebih utama untuk melakarkan pelan kepungan ajal terhadap angan-angan palsu di hadapan halaqah-halaqah para da‘i. Mereka memperingatkan para da‘i dengan pelan ini persis sebagaimana yang pernah dilakarkan oleh Nabi SAW pada suatu hari untuk para sahabat baginda di atas tanah Madinah, sehingga terbukalah kota-kota agung buat mereka tatkala mereka memahami garisan-garisan tersebut.",
+            "Antara sahabat yang hadir pada hari itu ialah Abdullah bin Mas‘ūd RA; beliau menggambarkan detik tersebut seraya berkata:",
+            "**عَنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ قَالَ : « خَطَّ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خَطًّا مُرَبَّعًا ، وَخَطَّ خَطًّا فِي الوَسَطِ خَارِجًا مِنْهُ ، وَخَطَّ خُطَطًا صِغَارًا إِلَى هَذَا الَّذِي فِي الوَسَطِ ، مِنْ جَانِبِهِ الَّذِي فِي الوَسَطِ ، وَقَالَ : هَذَا الإِنْسَانُ ، وَهَذَا أَجَلُهُ مُحِيطٌ بِهِ ـ أَوْ : قَدْ أَحَاطَ بِهِ ـ وَهَذَا الَّذِي هُوَ خَارِجٌ : أَمَلُهُ ، وَهَذِهِ الخُطَطُ الصِّغَارُ : الأَعْرَاضُ ، فَإِنْ أَخْطَأَهُ هَذَا نَهَشَهُ هَذَا ، وَإِنْ أَخْطَأَهُ هَذَا نَهَشَهُ هَذَا »** <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"*Ṣaḥīḥ al-Bukhārī*, jld. 8, hlm. 111.\">[1]</span>  \n*Daripada Abdullah bin Mas‘ūd RA katanya: “Nabi SAW pernah melakarkan satu garisan segi empat, dan melakarkan satu garisan di tengah-tengahnya yang terkeluar melangkaui garisan segi empat itu. Baginda juga melakarkan beberapa garisan kecil yang menghala ke garisan tengah ini dari sisi garisan tengah itu, lalu baginda bersabda: ‘Ini adalah manusia, dan ini pula ajalnya yang mengepungnya — atau telah sedia mengepungnya — manakala garisan yang terkeluar panjang ini adalah angan-angannya. Garisan-garisan kecil ini pula ialah rintangan dan penyakit; sekiranya dia terlepas daripada rintangan yang ini, rintangan yang itu akan menerkamnya, dan sekiranya dia terlepas daripada rintangan yang itu, rintangan yang ini pula akan menerkamnya.’”*",
             "Antara yang turut hadir bersama mereka ialah Anas bin Malik RA; beliau turut memperihalkannya seraya berkata:",
             "**عَنْ أَنَسِ بْنِ مَالِكٍ رَضِيَ اللهُ عَنْهُ قَالَ : « خَطَّ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خُطُوطًا ، فَقَالَ : هَذَا الأَمَلُ ، وَهَذَا أَجَلُهُ ، فَبَيْنَمَا هُوَ كَذَلِكَ إِذْ جَاءَهُ الخَطُّ الأَقْرَبُ »** <span class=\"fn-ref\" data-fn-id=\"2\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[2]</span>  \n*Daripada Anas bin Malik RA katanya: “Nabi SAW telah melakarkan beberapa garisan, lalu baginda bersabda: ‘Ini adalah angan-angannya, dan ini pula ajalnya; tatkala manusia berada dalam keadaan mengejar angan-angannya, tiba-tiba datanglah garisan yang lebih dekat (iaitu ajal).’”*",
             "Dan dalam satu riwayat yang lain:  \n**« مَثَلُ ابْنِ آدَمَ وَجَنْبِهِ تِسْعٌ وَتِسْعُونَ مَنِيَّةً ، إِنْ أَخْطَأَتْهُ وَقَعَ فِي الهَرَمِ »**  \n*“Perumpamaan anak Adam itu ialah di sampingnya terdapat sembilan puluh sembilan sebab kematian; sekiranya dia terlepas daripada kesemuanya, dia pasti akan tersungkur ke dalam usia tua kerepot.”*",
@@ -2000,7 +2000,7 @@ window.ALRAQAIQ_DATA = {
             "Sekiranya nafsu angan-angannya terus memanjang: maut pasti datang menuntut balas daripadanya:",
             "﴿قُلْ إِنَّ ٱلْمَوْتَ ٱلَّذِى تَفِرُّونَ مِنْهُ فَإِنَّهُۥ مُلَـٰقِيكُمْ﴾  \n*“Katakanlah: Sesungguhnya kematian yang kamu cuba lari daripadanya itu, sesungguhnya ia tetap akan menemui kamu.”*",
             "Sebab-sebab kematian beraneka rupa, namun maut itu tetap satu; ia mengepung angan-angan yang cuba melarikan diri dengan satu kepungan yang amat ketat.",
-            "Angan-angan yang cerah bercahaya, setiap kali ia menyilaukan pandangan pemiliknya: mengaburi matanya dengan harta benda, wanita-wanita jelita, wewangian harum, mahligai mewah, pangkat kebesaran, dan ijazah-ijazah kelayakan; lalu dia terlupa pandangan mendalam mengenai tuntutan dakwahnya. Pandangannya menjadi buta daripada menatap tanah suci yang sedang dirosakkan oleh golongan Yahudi; hidungnya tidak lagi terhidu aroma daging para da'i yang dipanggang rentung di Somalia; dan dia melupakan bangkai-bangkai saudara seakidahnya yang bergelimpangan di bawah runtuhan tembok di perkampungan Cyprus, serta memekakkan telinganya daripada dentuman kasut tentera kafir di Bengal!",
+            "Angan-angan yang cerah bercahaya, setiap kali ia menyilaukan pandangan pemiliknya: mengaburi matanya dengan harta benda, wanita-wanita jelita, wewangian harum, mahligai mewah, pangkat kebesaran, dan ijazah-ijazah kelayakan; lalu dia terlupa pandangan mendalam mengenai tuntutan dakwahnya. Pandangannya menjadi buta daripada menatap tanah suci yang sedang dirosakkan oleh golongan Yahudi; hidungnya tidak lagi terhidu aroma daging para da‘i yang dipanggang rentung di Somalia; dan dia melupakan bangkai-bangkai saudara seakidahnya yang bergelimpangan di bawah runtuhan tembok di perkampungan Cyprus, serta memekakkan telinganya daripada dentuman kasut tentera kafir di Bengal!",
             "Akan tetapi, kalaulah dia memandang dengan mata hatinya, nescaya dia mengetahui bahawa angan-angannya yang bercahaya itu sebenarnya dikepung oleh lingkaran hitam pekat; dia tersesat di dalam kegelapan selagi mana dia tidak menuruti langkah keluar yang ditunjukkan oleh ketakwaan.",
             "**فَهُوَ تَرَقُّبٌ جَمِيلٌ ، لَكِنَّهُ يَتَنَغَّصُ .**  \n**وَظِلٌّ ظَلِيلٌ ...... لَكِنَّهُ يَتَقَلَّصُ .**  \n**وَمَطَامِعُ وَرَاءَ الأَوْدِيَةِ وَالمَفَاوِزِ ، وَلَيْسَ هُوَ لِمَا قُدِّرَ لَهُ بِمُجَاوِزٍ .**  \n**وَأَنْفَاسٌ قَبْلَ كُلِّ ذَلِكَ .... تُعَدُّ .**  \n**وَرِحَالُهُ .... تُشَدُّ .**  \n**وَعَارِيَتُهُ .... تُرَدُّ .**  \n**وَالتُّرَابُ مِنْ بَعْدُ ... ... يَنْتَظِرُ الخَدَّ .**  \n**فَإِنَّهُ لَيْسَ عُقْبَى البَاقِي غَيْرَ اللِّحَاقِ بِالمَاضِي .**  \n**وَعَلَى أَثَرِ مَنْ سَلَفَ ... ... يَمْشِي مَنْ خَلَفَ .**  \n**وَمَا ثَمَّ إِلَّا أَمَلٌ مَكْذُوبٌ ... ... وَأَجَلٌ مَكْتُوبٌ .**",
             "*Maka penantiannya yang indah itu akhirnya bertukar menjadi keresahan yang mencengkam; naungannya yang rendang semakin mengecut; cita-citanya yang menjangkau lembah dan padang pasir tidak akan mampu melangkau apa yang telah ditakdirkan untuknya; hembusan nafasnya sebelum semua itu berlaku telah pun dihitung; dan barang-barang bawaannya telah siap diikat untuk berangkat.*",
@@ -2034,7 +2034,7 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 3,
-              "text": "Mustafa Sadiq al-Rafi'i, *Waḥy al-Qalam*, jld. 2, hlm. 198, dan jld. 1, hlm. 75, bersama ungkapan terdahulu daripada al-Zamakhsyarī dan Ibnu al-Jauzī."
+              "text": "Mustafa Sadiq al-Rāfi‘ī, *Waḥy al-Qalam*, jld. 2, hlm. 198, dan jld. 1, hlm. 75, bersama ungkapan terdahulu daripada al-Zamakhsyarī dan Ibnu al-Jauzī."
             },
             {
               "id": 4,
@@ -2052,14 +2052,14 @@ window.ALRAQAIQ_DATA = {
           "title": "Melupakan Kematian Permulaan Penyelewengan",
           "paragraphs": [
             "Tangisan tersebut bukanlah tangisan kesedihan semata-mata kerana beliau tidak dapat melihat saudaranya mengecap kemewahan; sebaliknya ia adalah tangisan ketakutan terhadap sebahagian perkara mubah yang boleh menjadi ganjaran baik yang disegerakan di dunia lalu menyekat bahagian akhiratnya. Ia adalah titisan air mata keinsafan yang dilahirkan oleh ketulusan jihad tatkala melihat pemergian para pahlawannya seorang demi seorang; lalu mereka bimbang sekiranya generasi selepas mereka memiliki limpahan harta kekayaan sehingga mereka berlumba-lumba merebutnya, lalu terhentilah denyutan nadi pembukaan wilayah-wilayah petunjuk Islam.",
-            "Tangisan beliau ini menyamai linangan air mata yang menyekat kerongkong Abu al-Darda' RA berulang kali, seraya berkata:",
+            "Tangisan beliau ini menyamai linangan air mata yang menyekat kerongkong Abu al-Dardā’' RA berulang kali, seraya berkata:",
             "( \"Perpisahan dengan para kekasih telah membuatkanku menangis: iaitu perpisahan dengan Nabi Muhammad SAW dan para sahabat baginda.\" ) <span class=\"fn-ref\" data-fn-id=\"6\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Mubārak, *Kitāb al-Zuhd*, hlm. 84.\">[6]</span>",
-            "Melalui tangisan itu, beliau menzahirkan kegelisahannya yang mendalam terhadap perwatakan baharu yang mula meresap ke dalam keperibadian generasi kedua; sama seperti beliau ingin menzahirkan kepedihannya kerana berpisah dengan saudara-saudara seakidah yang dahulunya menjadi asbab hidayah dan keteguhan imannya, yang saling memahami antara satu sama lain dalam pergaulan yang berterusan. Generasi baharu ini — walau bagaimanapun usaha Abu al-Darda' RA untuk menenangkan hatinya daripada mereka — tidak mampu merawat kerinduannya; seolah-olah ia merupakan suatu keadaan keterasingan yang terus mencengkam para da'i yang terasing yang sukar digambarkan dengan kata-kata.",
-            "Namun begitu, kesedihan pejuang yang faqih ini tidak sesekali menjatuhkan Abu al-Darda' ke lembah ratapan yang memusnahkan tekad; sebaliknya kesedihan itu memacunya mendaki tangga tarbiah. Beliau berdiri di atas anak tangga masjid Damsyik seraya menyeru:",
+            "Melalui tangisan itu, beliau menzahirkan kegelisahannya yang mendalam terhadap perwatakan baharu yang mula meresap ke dalam keperibadian generasi kedua; sama seperti beliau ingin menzahirkan kepedihannya kerana berpisah dengan saudara-saudara seakidah yang dahulunya menjadi asbab hidayah dan keteguhan imannya, yang saling memahami antara satu sama lain dalam pergaulan yang berterusan. Generasi baharu ini — walau bagaimanapun usaha Abu al-Dardā’' RA untuk menenangkan hatinya daripada mereka — tidak mampu merawat kerinduannya; seolah-olah ia merupakan suatu keadaan keterasingan yang terus mencengkam para da‘i yang terasing yang sukar digambarkan dengan kata-kata.",
+            "Namun begitu, kesedihan pejuang yang faqih ini tidak sesekali menjatuhkan Abu al-Dardā’' ke lembah ratapan yang memusnahkan tekad; sebaliknya kesedihan itu memacunya mendaki tangga tarbiah. Beliau berdiri di atas anak tangga masjid Damsyik seraya menyeru:",
             "( \"Wahai penduduk Damsyik! Tidakkah kamu mahu mendengar nasihat daripada seorang saudara yang ikhlas menasihati kamu? Sesungguhnya orang-orang sebelum kamu dahulunya mengumpulkan harta yang amat banyak, membina bangunan-bangunan yang kukuh, dan menaruh angan-angan yang teramat jauh; kesudahannya himpunan harta mereka musnah binasa, binaan mahligai mereka menjadi kuburan, dan angan-angan mereka menjadi tipu daya yang memperdayakan!\" ) <span class=\"fn-ref\" data-fn-id=\"7\" role=\"button\" tabindex=\"0\" title=\"*Ibid*, hlm. 291.\">[7]</span>",
-            "Beliau menetap dalam kalangan penduduk Damsyik selama bertahun-tahun untuk meredakan gelombang limpahan harta kebendaan yang mula mencemari kehidupan masyarakatnya. Pernah seorang lelaki datang menemui isteri beliau, Ummu al-Darda', untuk meminta nasihat, seraya berkata:",
+            "Beliau menetap dalam kalangan penduduk Damsyik selama bertahun-tahun untuk meredakan gelombang limpahan harta kebendaan yang mula mencemari kehidupan masyarakatnya. Pernah seorang lelaki datang menemui isteri beliau, Ummu al-Dardā’', untuk meminta nasihat, seraya berkata:",
             "( \"Sesungguhnya aku mendapati di dalam hatiku suatu penyakit yang tidak kutemui ubatnya: iaitu aku mendapati kekerasan hati yang amat sangat dan angan-angan yang teramat jauh!\" )",
-            "Maka Ummu al-Darda' menjawab:",
+            "Maka Ummu al-Dardā’' menjawab:",
             "( \"Ziarahilah kubur-kubur dan saksikanlah kematian orang-orang yang mati!\" ) <span class=\"fn-ref\" data-fn-id=\"8\" role=\"button\" tabindex=\"0\" title=\"Ibnu Qutaibah, *&#39;Uyūn al-Akhbār*, jld. 2, hlm. 371.\">[8]</span>"
           ],
           "footnotes": [
@@ -2082,13 +2082,13 @@ window.ALRAQAIQ_DATA = {
           "id": "c9_s5",
           "title": "Menghidupkan Umat dengan Mengingati Kematian",
           "paragraphs": [
-            "Langkah pembetulan ini hampir mencapai kesempurnaannya pada zaman Khalifah Rasyid yang kelima (Umar bin Abdul Aziz *rahimahullah*), kalaulah tidak kerana baginda diracun.",
+            "Langkah pembetulan ini hampir mencapai kesempurnaannya pada zaman Khalifah Rasyid yang kelima (Umar bin Abdul Aziz *raḥimahullāh*), kalaulah tidak kerana baginda diracun.",
             "Umar bin Abdul Aziz menyambung kembali manhaj ini; baginda menggoncangkan hati-hati generasi zamannya dengan mengingati kematian sehingga lenyaplah karat kelalaian daripada sanubari mereka, kemudian baginda menggerakkan kerinduan mereka kepada syahid di jalan Allah.",
             "Kerap kali Umar bin Abdul Aziz berdiri di atas tangga mimbar masjid Damsyik untuk memperbaharui peringatan terdahulu, seraya menegaskan kepada mereka:",
             "( \"Sesungguhnya keamanan pada hari esok hanyalah bagi sesiapa yang takut kepada Allah dan berwaspada terhadap-Nya pada hari ini, serta menjual perkara yang sedikit demi memperoleh perkara yang banyak, dan menjual perkara yang fana demi mendapatkan perkara yang kekal abadi.\" )",
             "Sehinggalah apabila mereka menyedari keuntungan perniagaan iman ini: baginda memperlihatkan kepada mereka hakikat kehidupan harian mereka melalui pandangan tafakur, iaitu perkara yang tidak dapat dilihat oleh mata kelalaian, seraya berkata kepada mereka:",
             "( \"Tidakkah kamu melihat bahawa pada setiap hari dan malam kamu mengiringi orang yang berangkat kembali kepada Allah, telah selesai tempoh ajalnya dan terputus amalannya; kemudian kamu meletakkannya di dalam rekahan bumi, di dalam liang lahad, lalu kamu meninggalkannya tanpa beralas dan tanpa bertilam, telah menanggalkan segala pakaian kemuliaan, berpisah dengan segala kekasih, dan kini dihadapkan kepada hisab: menjadi kaya daripada apa yang ditinggalkannya, dan menjadi fakir kepada apa yang telah dipersembahkannya?\" )",
-            "Kadangkala baginda mendudukkan seseorang di hadapannya untuk mendidiknya, sebagaimana pesanan baginda kepada 'Anbasah bin Said:",
+            "Kadangkala baginda mendudukkan seseorang di hadapannya untuk mendidiknya, sebagaimana pesanan baginda kepada 'Anbasah bin Sa‘īd:",
             "( \"Wahai 'Anbasah, perbanyakkanlah mengingati kematian! Sesungguhnya engkau tidak mengingatinya ketika berada dalam kesempitan hidup melainkan ia akan melapangkannya untukmu; dan engkau tidak mengingatinya ketika berada dalam kelapangan dan kemewahan melainkan ia akan menyempitkannya (mengelakkannya daripada melampaui batas).\" ) <span class=\"fn-ref\" data-fn-id=\"9\" role=\"button\" tabindex=\"0\" title=\"Ibnu Sa&#39;d, *al-Ṭabaqāt al-Kubrā*, jld. 5, hlm. 372.\">[9]</span>",
             "Sehinggalah apabila baginda berjaya mentarbiah para pembantunya dan membebaskan mereka daripada ilusi angan-angan yang panjang: baginda mula menyebarkan manhaj ini ke segenap wilayah, lalu mengutuskan utusan kepada para pembesar Kufah. Para pembesar itu segera menyambut inisiatif baginda dengan membawa penyair mereka, A'sya Hamdan, untuk mengisytiharkan keyakinan dan kebebasan mereka daripada angan-angan yang diperangi oleh Umar — mereka menyedari kesungguhan baginda membersihkan bumi Islam daripada angan-angan palsu itu.",
             "Lalu meluncurlah bait-bait syair A'sya Hamdan di hadapan Umar bin Abdul Aziz:",
@@ -2098,7 +2098,7 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 9,
-              "text": "Ibnu Sa'd, *al-Ṭabaqāt al-Kubrā*, jld. 5, hlm. 372."
+              "text": "Ibnu Sa‘d, *al-Ṭabaqāt al-Kubrā*, jld. 5, hlm. 372."
             }
           ],
           "summary": "### *(Menghidupkan Umat dengan Mengingati Kematian)*\n\n* Ingatan maut bukanlah keputusasaan, tetapi suntikan keberanian untuk menjual diri demi syurga Allah.\n\n    * 🔑 **Kunci Amal:** Hidupkan roh pengorbanan umat dengan menanam kesedaran tentang hakikat kematian dan hisab yang menanti.\n---"
@@ -2107,7 +2107,7 @@ window.ALRAQAIQ_DATA = {
           "id": "c9_s6",
           "title": "Kembali kepada Kematangan Fikiran",
           "paragraphs": [
-            "Sekiranya hari ini kita menyaksikan pemergian demi pemergian para kekasih dan perpisahan dengan generasi awal pelopor yang tawaduk yang mengasaskan gerakan Islam kontemporari: wajarlah kita menangisi pemergian mereka bersama ancaman limpahan harta kemewahan — sama seperti tangisan Abu al-Darda' atau tangisan Salman al-Farisi RA dalam riwayat yang lain, kerana bimbang dan berasa asing tatkala kehilangan mereka. Namun begitu, gerakan dakwah yang menelusuri jejak langkah Nabi Muhammad SAW tidak wajar membiarkan tangisan kita menjatuhkan kita ke lembah keluh-kesah yang melumpuhkan tekad; sebaliknya tiada pilihan bagi kita — dengan bermulanya fasa baharu yang menuntut gerakan kita mengisi kekosongan akibat kegagalan fahaman nasionalisme dan komunisme yang melampau — melainkan meningkatkan tahap kesedaran tarbiah. Kita membisikkan nasihat-nasihat Umar ini ke telinga setiap da'i, agar jiwa mudanya kembali bersemangat, berani mara dan berwawasan akhirat; kerana sesungguhnya langkah kita telah terlalu lama berlegar dalam kesia-siaan, dan kecenderungan bersenang-senang telah berpanjangan seolah-olah dia telah terpedaya:",
+            "Sekiranya hari ini kita menyaksikan pemergian demi pemergian para kekasih dan perpisahan dengan generasi awal pelopor yang tawaduk yang mengasaskan gerakan Islam kontemporari: wajarlah kita menangisi pemergian mereka bersama ancaman limpahan harta kemewahan — sama seperti tangisan Abu al-Dardā’' atau tangisan Salman al-Farisi RA dalam riwayat yang lain, kerana bimbang dan berasa asing tatkala kehilangan mereka. Namun begitu, gerakan dakwah yang menelusuri jejak langkah Nabi Muhammad SAW tidak wajar membiarkan tangisan kita menjatuhkan kita ke lembah keluh-kesah yang melumpuhkan tekad; sebaliknya tiada pilihan bagi kita — dengan bermulanya fasa baharu yang menuntut gerakan kita mengisi kekosongan akibat kegagalan fahaman nasionalisme dan komunisme yang melampau — melainkan meningkatkan tahap kesedaran tarbiah. Kita membisikkan nasihat-nasihat Umar ini ke telinga setiap da‘i, agar jiwa mudanya kembali bersemangat, berani mara dan berwawasan akhirat; kerana sesungguhnya langkah kita telah terlalu lama berlegar dalam kesia-siaan, dan kecenderungan bersenang-senang telah berpanjangan seolah-olah dia telah terpedaya:",
             "**وَكَأَنَّ بِالدَّاعِ قَدْ يَبْكِي عَلَيْهِ أَقْرَبُوْهْ**  \n*Seolah-olah penyeru maut telah tiba, kerabat terdekat menangisinya,*  \n**وَكَأَنَّ القَوْمَ قَدْ قَامُوا فَقَالُوا : أَدْرِكُوْهْ**  \n*seakan-akan orang ramai telah bangkit seraya berkata: Dapatkanlah dia!*  \n**سَائِلُوْهُ ، كَلِّمُوْهُ ، حَرِّكُوْهُ ، لَقِّنُوْهُ**  \n*Tanyalah dia, bicaralah dengannya, gerakkanlah dia, ajarilah dia (syahadah)!*  \n**حَرِّفُوْهُ ، وَجِّهُوْهُ ، مَدِّدُوْهُ ، غَمِّضُوْهُ**  \n*Miringkanlah badannya, hadapkanlah dia (ke kiblat), luruskanlah anggotanya, pejamkanlah matanya!*  \n**عَجِّلُوْهُ لِرَحِيْلٍ ، عَجِّلُوْا لَا تَحْبِسُوْهُ**  \n*Segerakanlah dia untuk berangkat, segerakanlah dan jangan tahan dia!*  \n**ارْفَعُوْهُ ، غَسِّلُوْهُ ، كَفِّنُوْهُ ، حَنِّطُوْهُ**  \n*Angkatlah dia, mandikanlah dia, kapankanlah dia, harumkanlah dia!*  \n**فَإِذَا مَا لُفَّ فِي الأَكْفَانِ قَالُوا : فَاحْمِلُوْهُ**  \n*Maka apabila dia telah dibalut dengan kain kafan, mereka berkata: Usunglah dia!*  \n**أَخْرِجُوْهُ فَوْقَ أَعْوَادِ المَنَايَا ، شَيِّعُوْهُ**  \n*Keluarkanlah dia di atas usungan kematian, iringilah jenazahnya!*  \n**فَإِذَا صَلَّوْا عَلَيْهِ قِيْلَ : هَاتُوْا وَاقْبِرُوْهُ**  \n*Maka apabila mereka selesai menyolatkannya, dikatakan: Bawalah ke mari dan kuburkanlah dia!*  \n**فَإِذَا مَا اسْتَوْدَعُوْهُ الأَرْضَ رَهْنًا تَرَكُوْهُ**  \n*Maka apabila mereka telah menyerahkannya ke dalam perut bumi sebagai gadaian, mereka meninggalkannya!*  \n**خَلَّفُوْهُ تَحْتَ رَمْسٍ أَوْقَرُوْهُ ، أَثْقَلُوْهُ**  \n*Mereka membiarkannya di bawah timbunan tanah kubur yang menindih dan membebaninya,*  \n**أَبْعَدُوْهُ ، أَسْحَقُوْهُ ، أَوْحَدُوْهُ ، أَفْرَدُوْهُ**  \n*mereka menjauhkannya, memencilkannya, membiarkannya seorang diri terasing,*  \n**وَدَّعُوْهُ ، فَارَقُوْهُ ، أَسْلَمُوْهُ ، خَلَّفُوْهُ**  \n*mereka mengucapkan selamat tinggal, berpisah dengannya, melepaskannya, meninggalkannya di belakang,*  \n**وَانْثَنَوْا عَنْهُ وَخَلَّوْهُ كَأَنْ لَمْ يَعْرِفُوْهُ** <span class=\"fn-ref\" data-fn-id=\"10\" role=\"button\" tabindex=\"0\" title=\"Dinyatakan bahawa rima akhir bagi setiap bait ini juga harus dibaca secara sukun (waqaf). Diriwayatkan juga daripada Imam Ahmad, *Kitāb al-Zuhd*, hlm. 295, dan al-Iṣfahānī, *al-Aghānī*, jld. 6, hlm. 570.  ---\">[10]</span>  \n*lalu mereka berpaling meninggalkannya, seolah-olah mereka tidak pernah mengenalinya sama sekali.*"
           ],
           "footnotes": [
@@ -2130,7 +2130,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 3,
-          "text": "Mustafa Sadiq al-Rafi'i, *Waḥy al-Qalam*, jld. 2, hlm. 198, dan jld. 1, hlm. 75, bersama ungkapan terdahulu daripada al-Zamakhsyarī dan Ibnu al-Jauzī."
+          "text": "Mustafa Sadiq al-Rāfi‘ī, *Waḥy al-Qalam*, jld. 2, hlm. 198, dan jld. 1, hlm. 75, bersama ungkapan terdahulu daripada al-Zamakhsyarī dan Ibnu al-Jauzī."
         },
         {
           "id": 4,
@@ -2154,14 +2154,14 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 9,
-          "text": "Ibnu Sa'd, *al-Ṭabaqāt al-Kubrā*, jld. 5, hlm. 372."
+          "text": "Ibnu Sa‘d, *al-Ṭabaqāt al-Kubrā*, jld. 5, hlm. 372."
         },
         {
           "id": 10,
           "text": "Dinyatakan bahawa rima akhir bagi setiap bait ini juga harus dibaca secara sukun (waqaf). Diriwayatkan juga daripada Imam Ahmad, *Kitāb al-Zuhd*, hlm. 295, dan al-Iṣfahānī, *al-Aghānī*, jld. 6, hlm. 570.  ---"
         }
       ],
-      "summary": "BAB 7: KEPUNGAN ANGAN-ANGAN\n### *(Kepungan Angan-angan - حِصَارُ الأَمَلِ)*\n\n* **Ringkasan Am Bab 7:**\n  Angan-angan panjang (*tūl al-amal*) adalah racun pembunuh yang melalaikan manusia daripada persiapan akhirat. Syeikh al-Rasyid melukiskan bagaimana angan-angan mengepung da'i dengan ilusi masa depan duniawi, lalu mencadangkan penawarnya: menghidupkan ingatan terhadap mati dan merasai betapa hampirnya ajal.\n\n* **Intisari Subtajuk:**\n  * **• Keagungan Perkara yang Disaksikan: Dalil Perkara Ghaib:**\n    * Memerhatikan kematian orang lain sebagai bukti nyata bahawa giliran kita pasti akan tiba.\n    * 🔑 **Kunci Amal:** Ambil iktibar daripada pemergian orang-orang terdahulu sebagai bukti nyata bahawa giliran kita pasti tiba.\n  * **• Lukisan daripada Seni Kesenian Islam:**\n    * Menghayati hadis garisan Nabi SAW di atas pasir: kotak yang mengepung manusia, cita-cita yang menjulur keluar, dan ajal yang memintas tiba-tiba.\n    * 🔑 **Kunci Amal:** Hayati garisan Nabi SAW di atas pasir: sedarilah bahawa ajal sentiasa memintas angan-angan manusia sebelum ia sempat digapai.\n  * **• Puisi Bebas Syeikh al-Rasyid:**\n    * *\"Maka penantiannya yang indah itu akhirnya bertukar menjadi keresahan yang mencengkam; naungannya yang rendang semakin mengecut; cita-citanya yang menjangkau lembah dan padang pasir tidak akan mampu melangkau apa yang telah ditakdirkan untuknya...\"*\n    * 🔑 **Kunci Amal:** Hayati rintihan puisi para pejuang agar kelembutan rasa membuahkan keinsafan yang mendalam terhadap fana dunia.\n  * **• Pandangan yang Menjangkau Jauh:**\n    * Menembusi tirai masa kini untuk melihat hakikat kubur dan kebangkitan semula.\n    * 🔑 **Kunci Amal:** Luaskan pandangan melangkaui batas duniawi menuju ke alam barzakh dan mahsyar agar jiwa tidak terpaut pada perhiasan fana.\n  * **• Melupakan Kematian Permulaan Penyelewengan:**\n    * Apabila rasa takut kepada kematian pudar, da'i mula berundur ke belakang dan mencari kompromi dengan kebatilan.\n    * 🔑 **Kunci Amal:** Tetapkan asas permulaan langkah dakwah di atas landasan akidah yang teguh dan niat yang bebas daripada kepentingan peribadi.\n  * **• Menghidupkan Umat dengan Mengingati Kematian:**\n    * Ingatan maut bukanlah keputusasaan, tetapi suntikan keberanian untuk menjual diri demi syurga Allah.\n\n    * 🔑 **Kunci Amal:** Hidupkan roh pengorbanan umat dengan menanam kesedaran tentang hakikat kematian dan hisab yang menanti.\n---"
+      "summary": "BAB 7: KEPUNGAN ANGAN-ANGAN\n### *(Kepungan Angan-angan - حِصَارُ الأَمَلِ)*\n\n* **Ringkasan Am Bab 7:**\n  Angan-angan panjang (*tūl al-amal*) adalah racun pembunuh yang melalaikan manusia daripada persiapan akhirat. Syeikh al-Rāsyid melukiskan bagaimana angan-angan mengepung da‘i dengan ilusi masa depan duniawi, lalu mencadangkan penawarnya: menghidupkan ingatan terhadap mati dan merasai betapa hampirnya ajal.\n\n* **Intisari Subtajuk:**\n  * **• Keagungan Perkara yang Disaksikan: Dalil Perkara Ghaib:**\n    * Memerhatikan kematian orang lain sebagai bukti nyata bahawa giliran kita pasti akan tiba.\n    * 🔑 **Kunci Amal:** Ambil iktibar daripada pemergian orang-orang terdahulu sebagai bukti nyata bahawa giliran kita pasti tiba.\n  * **• Lukisan daripada Seni Kesenian Islam:**\n    * Menghayati hadis garisan Nabi SAW di atas pasir: kotak yang mengepung manusia, cita-cita yang menjulur keluar, dan ajal yang memintas tiba-tiba.\n    * 🔑 **Kunci Amal:** Hayati garisan Nabi SAW di atas pasir: sedarilah bahawa ajal sentiasa memintas angan-angan manusia sebelum ia sempat digapai.\n  * **• Puisi Bebas Syeikh al-Rāsyid:**\n    * *\"Maka penantiannya yang indah itu akhirnya bertukar menjadi keresahan yang mencengkam; naungannya yang rendang semakin mengecut; cita-citanya yang menjangkau lembah dan padang pasir tidak akan mampu melangkau apa yang telah ditakdirkan untuknya...\"*\n    * 🔑 **Kunci Amal:** Hayati rintihan puisi para pejuang agar kelembutan rasa membuahkan keinsafan yang mendalam terhadap fana dunia.\n  * **• Pandangan yang Menjangkau Jauh:**\n    * Menembusi tirai masa kini untuk melihat hakikat kubur dan kebangkitan semula.\n    * 🔑 **Kunci Amal:** Luaskan pandangan melangkaui batas duniawi menuju ke alam barzakh dan mahsyar agar jiwa tidak terpaut pada perhiasan fana.\n  * **• Melupakan Kematian Permulaan Penyelewengan:**\n    * Apabila rasa takut kepada kematian pudar, da‘i mula berundur ke belakang dan mencari kompromi dengan kebatilan.\n    * 🔑 **Kunci Amal:** Tetapkan asas permulaan langkah dakwah di atas landasan akidah yang teguh dan niat yang bebas daripada kepentingan peribadi.\n  * **• Menghidupkan Umat dengan Mengingati Kematian:**\n    * Ingatan maut bukanlah keputusasaan, tetapi suntikan keberanian untuk menjual diri demi syurga Allah.\n\n    * 🔑 **Kunci Amal:** Hidupkan roh pengorbanan umat dengan menanam kesedaran tentang hakikat kematian dan hisab yang menanti.\n---"
     },
     {
       "id": 10,
@@ -2176,14 +2176,14 @@ window.ALRAQAIQ_DATA = {
           "id": "c10_s0",
           "title": "Hari Penuaian",
           "paragraphs": [
-            "Sekiranya kita melihat Abu al-Darda' RA menangis setelah berpisah daripada perhimpunan para sahabat Muhammad SAW, maka dengan cepat tangisan itu bertukar menjadi ketawa, seraya beliau berkata:",
+            "Sekiranya kita melihat Abu al-Dardā’' RA menangis setelah berpisah daripada perhimpunan para sahabat Muhammad SAW, maka dengan cepat tangisan itu bertukar menjadi ketawa, seraya beliau berkata:",
             "> *\"Ada tiga perkara yang membuatkan aku ketawa:*  \n> *Orang yang menggunung angan-angannya terhadap dunia, sedangkan maut sentiasa memburunya.*  \n> *Orang yang lalai, sedangkan dia tidak pernah dilalaikan (sentiasa diperhatikan).*  \n> *Dan orang yang ketawa memenuhi mulutnya (terbahak-bahak), sedangkan dia tidak tahu sama ada Allah meredainya ataupun memurkainya.\"* <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Mubārak, *Kitāb al-Zuhd*, hlm. 84 / 554.\">[1]</span>",
             "Ketawa beliau itu tidak lain hanyalah ketawa kehairanan terhadap gambaran hidup yang disaksikan oleh setiap pemerhati perjalanan hidup manusia. Melaluinya, dia melihat pelbagai corak kelalaian di mana ketamakan yang bersangatan memalingkan sebahagian manusia daripada melihat kesudahan ngeri yang meragut orang-orang lain di sekeliling mereka; sedangkan mereka langsung tidak memiliki sebarang jaminan untuk menolaknya sekiranya maut itu datang menerpa mereka sebagaimana ia mendatangi orang-orang tersebut.",
             "**فَالنَّاسُ فِي غَفَلاَتِهِمْ**  \n*Manusia lalai tenggelam dalam kealpaan mereka,*  \n**وَرَحَى المَنِيَّةِ تَطْحَنُ**  \n*Sedang kisaran maut terus mengisar menghancurkan.*",
             "Ia adalah ketawa yang mungkin menerpa pemiliknya pada saat pertama ketika dia buntu menafsirkan fenomena ini. Namun, ia segera bertukar menjadi belas kasihan dan rahmat yang enggan membiarkan orang yang lalai itu melainkan dengan menggoncangnya melalui kejutan peringatan yang menyentaknya keluar daripada kelesuannya.",
-            "Rahmat inilah yang menggerakkan Abu al-Darda' dengan lemah lembut. Lalu beliau mendatangi lelaki yang telah membuatnya ketawa itu, lantas mengetuk bahunya perlahan dengan jarinya. Apabila lelaki itu berpaling, beliau berbisik ke telinganya:",
+            "Rahmat inilah yang menggerakkan Abu al-Dardā’' dengan lemah lembut. Lalu beliau mendatangi lelaki yang telah membuatnya ketawa itu, lantas mengetuk bahunya perlahan dengan jarinya. Apabila lelaki itu berpaling, beliau berbisik ke telinganya:",
             "> *\"Celakalah engkau!*  \n> *Bagaimanakah keadaanmu sekiranya telah digalikan untukmu empat hasta tanah di bumi ini?\"* <span class=\"fn-ref\" data-fn-id=\"2\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[2]</span>",
-            "Kita tidak mengetahui sejauh mana bahagian taufik yang diperoleh lelaki itu; sama ada dia tersentak keluar daripada kelalaiannya ataupun terus hanyut di dalamnya. Akan tetapi, kita tahu bahawa bisikan Abu al-Darda' itu masih tetap hidup, dan apa yang telah diukurnya tidak pernah ditambahkan oleh peredaran masa dari segi keluasan mahupun panjangnya. Bahkan sebelum dan selepas empat hasta ini, terdapat kisah yang bersambung babak-babaknya, yang diceritakan oleh para perawi bagi sesiapa yang memasang pendengaran sedangkan dia menyaksikan dengan mata hatinya.",
+            "Kita tidak mengetahui sejauh mana bahagian taufik yang diperoleh lelaki itu; sama ada dia tersentak keluar daripada kelalaiannya ataupun terus hanyut di dalamnya. Akan tetapi, kita tahu bahawa bisikan Abu al-Dardā’' itu masih tetap hidup, dan apa yang telah diukurnya tidak pernah ditambahkan oleh peredaran masa dari segi keluasan mahupun panjangnya. Bahkan sebelum dan selepas empat hasta ini, terdapat kisah yang bersambung babak-babaknya, yang diceritakan oleh para perawi bagi sesiapa yang memasang pendengaran sedangkan dia menyaksikan dengan mata hatinya.",
             "Babak pertamanya ialah: hari penuaian, iaitu hari apabila maut menuai roh sebagaimana sabit menuai tanaman.",
             "Tiada keganjilan pada perumpamaan ini, kerana penuaian roh-roh ini mengandungi faedah yang seumpamanya; antara kematian syahid yang nyata kemanfaatannya, dan kematian selain itu yang menjadi iktibar serta peringatan bagi orang lain.",
             "Hal itulah yang digambarkan oleh penyair tatkala berbicara denganmu:",
@@ -2359,7 +2359,7 @@ window.ALRAQAIQ_DATA = {
           "text": "Surah al-Ḥijr, ayat 3.  ---"
         }
       ],
-      "summary": "BAB 8: \"KUBUR-KUBUR\" KITA YANG KAKU\n### *(Tilālunā al-Hāmidah - تِلاَلُنَا الهَامِدَةُ)*\n\n* **Ringkasan Am Bab 8:**\n  Menggambarkan kubur-kubur yang sunyi sepi (\"bukit-bukit kita yang kaku\") di mana jasad manusia terbujur kaku di bawah timbunan tanah debu. Melalui dialog penuh hikmah Abu al-Darda' RA, bab ini mengupas kepalsuan gelak tawa manusia yang lalai sedangkan maut sedang mengejar di belakangnya.\n\n* **Intisari Subtajuk:**\n  * **• Tiga Perkara yang Menggelikan Hati Abu al-Darda' RA:**\n    1. Orang yang mengejar dunia sedangkan maut giat memburunya.\n    2. Orang yang lalai sedangkan Allah tidak pernah lalai terhadapnya.\n    3. Orang yang ketawa terbahak-bahak sedangkan dia tidak tahu adakah Tuhannya reda atau murka kepadanya.\n    * 🔑 **Kunci Amal:** Insafi tiga kelalaian manusia menurut Abu al-Darda' RA: memburu dunia sedang mati mengejarnya, lalai sedang dia tidak dilalaikan, dan tertawa sedang dia tidak tahu Tuhannya reda atau murka.\n  * **• Hari Penuaian:**\n    * Saat kematian tiba menuai nyawa manusia laksana sabit menuai tanaman yang telah masak; tiada penangguhan walau sesaat.\n    * 🔑 **Kunci Amal:** Semai benih amal kebajikan sebanyak-banyaknya di dunia hari ini kerana esok di akhirat adalah hari menuai balasan.\n  * **• Kemudian Hari Tidur yang Panjang:**\n    * Tempoh penantian alam barzakh di bawah timbunan tanah, menunggu tiupan sangkakala.\n    * 🔑 **Kunci Amal:** Terangi kegelapan tidur panjang di alam kubur dengan cahaya sedekah jariah, ilmu bermanfaat, dan amal soleh.\n  * **• Hisab dan Kitab Amalan:**\n    * Lembaran amalan yang dibentangkan tanpa ada satu kejahatan atau kebaikan kecil pun yang tertinggal.\n    * 🔑 **Kunci Amal:** Hisablah dirimu sebelum kamu dihisab di hadapan Allah dan hiasi lembaran kitab amalanmu dengan istighfar.\n  * **• Tiada Selepas Ini Melainkan Menyingsing Lengan Baju:**\n    * Kesedaran bahawa waktu untuk beramal adalah sangat singkat; menyeru para da'i untuk segera bangkit menyingsing lengan berkhidmat untuk Islam.\n\n    * 🔑 **Kunci Amal:** Singkaplah lengan baju untuk bekerja dan berjihad bagi agama Allah; tiada lagi masa untuk bermalas-malas dan berlengah.\n---"
+      "summary": "BAB 8: \"KUBUR-KUBUR\" KITA YANG KAKU\n### *(Tilālunā al-Hāmidah - تِلاَلُنَا الهَامِدَةُ)*\n\n* **Ringkasan Am Bab 8:**\n  Menggambarkan kubur-kubur yang sunyi sepi (\"bukit-bukit kita yang kaku\") di mana jasad manusia terbujur kaku di bawah timbunan tanah debu. Melalui dialog penuh hikmah Abu al-Dardā’' RA, bab ini mengupas kepalsuan gelak tawa manusia yang lalai sedangkan maut sedang mengejar di belakangnya.\n\n* **Intisari Subtajuk:**\n  * **• Tiga Perkara yang Menggelikan Hati Abu al-Dardā’' RA:**\n    1. Orang yang mengejar dunia sedangkan maut giat memburunya.\n    2. Orang yang lalai sedangkan Allah tidak pernah lalai terhadapnya.\n    3. Orang yang ketawa terbahak-bahak sedangkan dia tidak tahu adakah Tuhannya reda atau murka kepadanya.\n    * 🔑 **Kunci Amal:** Insafi tiga kelalaian manusia menurut Abu al-Dardā’' RA: memburu dunia sedang mati mengejarnya, lalai sedang dia tidak dilalaikan, dan tertawa sedang dia tidak tahu Tuhannya reda atau murka.\n  * **• Hari Penuaian:**\n    * Saat kematian tiba menuai nyawa manusia laksana sabit menuai tanaman yang telah masak; tiada penangguhan walau sesaat.\n    * 🔑 **Kunci Amal:** Semai benih amal kebajikan sebanyak-banyaknya di dunia hari ini kerana esok di akhirat adalah hari menuai balasan.\n  * **• Kemudian Hari Tidur yang Panjang:**\n    * Tempoh penantian alam barzakh di bawah timbunan tanah, menunggu tiupan sangkakala.\n    * 🔑 **Kunci Amal:** Terangi kegelapan tidur panjang di alam kubur dengan cahaya sedekah jariah, ilmu bermanfaat, dan amal soleh.\n  * **• Hisab dan Kitab Amalan:**\n    * Lembaran amalan yang dibentangkan tanpa ada satu kejahatan atau kebaikan kecil pun yang tertinggal.\n    * 🔑 **Kunci Amal:** Hisablah dirimu sebelum kamu dihisab di hadapan Allah dan hiasi lembaran kitab amalanmu dengan istighfar.\n  * **• Tiada Selepas Ini Melainkan Menyingsing Lengan Baju:**\n    * Kesedaran bahawa waktu untuk beramal adalah sangat singkat; menyeru para da‘i untuk segera bangkit menyingsing lengan berkhidmat untuk Islam.\n\n    * 🔑 **Kunci Amal:** Singkaplah lengan baju untuk bekerja dan berjihad bagi agama Allah; tiada lagi masa untuk bermalas-malas dan berlengah.\n---"
     },
     {
       "id": 11,
@@ -2378,28 +2378,28 @@ window.ALRAQAIQ_DATA = {
             "Melainkan al-Faruq Umar RA; sesungguhnya beliau telah menghimpunkan antara meninggalkan angan-angan kosong dengan rasa cemas serta tidak menyukai kematian. Melalui penghimpunan dua perkara yang kelihatan bertentangan ini, beliau telah membuka suatu pintu yang membolehkan sesiapa yang diberi taufik melangkah masuk ke arah penambahan kefahaman dalam fiqh dakwah.",
             "Hal itu berlaku tatkala seorang Majusi menikam Abu Hafs (Umar RA) dengan tikamannya, lalu lukanya memancutkan darah yang banyak sehingga membawanya ke dalam keadaan cemas dan gelisah. Keadaan itu berbetulan pula dengan masuknya Abdullah bin Abbas R.Anhuma menemuinya. Ibnu Abbas ternganga kehairanan melihat keadaan itu, lalu Umar berkata:",
             "> *“Adapun kecemasan yang engkau lihat padaku ini, tiadalah ia melainkan keranamu dan kerana sahabat-sahabatmu!”* <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"*Ṣaḥīḥ al-Bukhārī*, jld. 5, hlm. 16.\">[1]</span>",
-            "Melalui patah-patah perkataan ini, beliau RA menutup lembaran sirah kehidupan yang telah meletihkan seluruh da'i Islam selepasnya.",
-            "Sesungguhnya kehidupan ini dituntut dan dicari oleh seorang da'i yang cemburu terhadap agamanya, dan dia berasa amat cemas menghadapi kehadiran maut, disebabkan maut itulah yang bakal menghalang antaranya dengan khidmat bakti kepada kaum muslimin serta pelaksanaan urusan dakwah Islam.",
-            "Lalu konsep ini — dengan kadar timbangan seumpama ini — menjadi wajah pelengkap bagi tarbiah harakah yang mengekang ledakan angan-angan keduniaan. Seorang da'i, melalui pandangannya yang berulang kali terhadap konsep ini, mengamalkan suatu kepositifan yang menjauhkannya daripada keputusasaan yang pasif serta sikap memandang remeh terhadap amal yang berpunca daripada pandangan sempit yang sekadar mengekang angan-angan semata-mata.",
+            "Melalui patah-patah perkataan ini, beliau RA menutup lembaran sirah kehidupan yang telah meletihkan seluruh da‘i Islam selepasnya.",
+            "Sesungguhnya kehidupan ini dituntut dan dicari oleh seorang da‘i yang cemburu terhadap agamanya, dan dia berasa amat cemas menghadapi kehadiran maut, disebabkan maut itulah yang bakal menghalang antaranya dengan khidmat bakti kepada kaum muslimin serta pelaksanaan urusan dakwah Islam.",
+            "Lalu konsep ini — dengan kadar timbangan seumpama ini — menjadi wajah pelengkap bagi tarbiah harakah yang mengekang ledakan angan-angan keduniaan. Seorang da‘i, melalui pandangannya yang berulang kali terhadap konsep ini, mengamalkan suatu kepositifan yang menjauhkannya daripada keputusasaan yang pasif serta sikap memandang remeh terhadap amal yang berpunca daripada pandangan sempit yang sekadar mengekang angan-angan semata-mata.",
             "Sekiranya kata-kata ini — pada penghujung kekhalifahan Umar — telah menyingkap di satu sudut kepada orang-orang yang lalai akan rahsia kepenatan, sengkang mata, dan tafakur yang disaksikan oleh kaum muslimin daripada diri beliau, lalu mereka bersiap siaga untuk mencontohinya; namun fitnah Abdullah bin Saba' pada zaman Uthman RA telah melalaikan dan mengguncangkan mereka. Sesungguhnya kesungguhan dan penyingsingan lengan baju yang dilihat oleh orang ramai pada permulaan kekhalifahan Ali RA — dari sudut yang lain — amat memerlukan, selepas kegoncangan tersebut, kepada patah-patah kata lain yang memberi peringatan serta mencela angan-angan kosong yang sempat mencari ruang untuk bercambah sepanjang tahun-tahun fitnah, yang telah menyebabkan pudarnya keazaman orang-orang yang ingin mencontohi jejak langkah salaf.",
             "Daripada keperluan inilah lahirnya Madrasah Kufah dalam mengingatkan manusia kepada kematian; apabila Ali RA mula mengumpulkan orang ramai di masjid pusat pemerintahannya, berbicara secara berterus-terang kepada mereka seraya berkata:",
             "> *“Sesungguhnya perkara yang paling aku takuti menimpa kamu ada dua perkara: panjang angan-angan dan menurut hawa nafsu. Sesungguhnya panjang angan-angan itu melupakan hari akhirat, manakala menurut hawa nafsu pula menghalang daripada kebenaran.”* <span class=\"fn-ref\" data-fn-id=\"2\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Mubārak, *Kitāb al-Zuhd*, hlm. 86.\">[2]</span>",
             "Maka sekumpulan tokoh fakih dalam kalangan sahabatnya bangkit menawarkan diri untuk membantunya. Sahabat Nabi, al-Aghlab bin Jusyam al-'Ijli, berdiri selepas ucapan Ali lalu melantunkan bait-bait qasidahnya yang bermula:",
             "**المَرْءُ تَوَّاقٌ إِلَى مَا لَمْ يَنَلْ**  \n*Manusia sentiasa merindukan apa yang belum dicapainya,*  \n**وَالمَوْتُ يَتْلُو، وَيُلْهِيهِ الأَمَلْ**  \n*Sedang maut mengekorinya, dan dia dilalaikan oleh angan-angan.*",
-            "Kemudian ia disusuli oleh penghulu ahli zuhud dalam kalangan tabi'in, Uwais bin 'Amir al-Qarani, seraya beliau berkata:",
+            "Kemudian ia disusuli oleh penghulu ahli zuhud dalam kalangan tābi‘īn, Uwais bin 'Amir al-Qarani, seraya beliau berkata:",
             "> *“Wahai penduduk Kufah! Jadikanlah kematian itu bantal tidurmu apabila kamu hendak tidur, dan letakkanlah ia di hadapan matamu apabila kamu bangkit berdiri.”*",
             "Sehinggalah apabila Ali RA gugur syahid setelah hati-hati manusia kembali khusyuk dan beringat: sekumpulan sahabatnya tetap meneruskan manhaj beliau dalam menyampaikan nasihat peringatan. Al-Rabi' bin Khutsaim sering berkata kepada mereka:",
             "> *“Perbanyakkanlah mengingati kematian ini, yang belum pernah kamu merasai sesuatu yang seumpamanya sebelum ini.”* <span class=\"fn-ref\" data-fn-id=\"3\" role=\"button\" tabindex=\"0\" title=\"Ibnu Sa&#39;d, *al-Ṭabaqāt al-Kubrā*, jld. 6, hlm. 184.\">[3]</span>",
             "Beliau menggali sebuah liang kubur untuk dirinya, lalu turun ke dalamnya pada setiap hari dan berbaring membujur di dalamnya. Kemudian beliau bangkit dan menceritakan kepada mereka perasaannya tatkala berada di dasar liang lahad itu.",
-            "Said bin Jubair turut menceritakan kepada mereka sejauh mana kata-kata Ali RA telah membersihkan jiwanya, seraya berkata:",
+            "Sa‘īd bin Jubair turut menceritakan kepada mereka sejauh mana kata-kata Ali RA telah membersihkan jiwanya, seraya berkata:",
             "> *“Sekiranya ingatan terhadap kematian berpisah daripada hatiku, nescaya aku bimbang hatiku akan menjadi rosak binasa.”* <span class=\"fn-ref\" data-fn-id=\"4\" role=\"button\" tabindex=\"0\" title=\"Imam Ahmad, *Kitāb al-Zuhd*, hlm. 371.\">[4]</span>",
-            "Kesemua tokoh ini: Said, al-Rabi', Uwais (rahimahumullah), dan al-Aghlab RA, merupakan tokoh-tokoh terpercaya penduduk Kufah yang dididik oleh Ali RA. Apabila mereka wafat, mereka mewariskannya kepada generasi berikutnya yang tetap memelihara keperibadian Kufah ini. Maka 'Aun bin Abdillah bin 'Utbah bin Mas'ud al-Huzali menaiki mimbar lalu bertanya kepada mereka:",
+            "Kesemua tokoh ini: Sa‘īd, al-Rabi', Uwais (raḥimahumullāh), dan al-Aghlab RA, merupakan tokoh-tokoh terpercaya penduduk Kufah yang dididik oleh Ali RA. Apabila mereka wafat, mereka mewariskannya kepada generasi berikutnya yang tetap memelihara keperibadian Kufah ini. Maka 'Aun bin Abdillah bin 'Utbah bin Mas‘ūd al-Huzali menaiki mimbar lalu bertanya kepada mereka:",
             "> *“Betapa ramai orang yang menyongsong hari esok namun tidak sempat menyempurnakannya, dan betapa ramai orang yang menanti hari esok namun tidak sempat mencapainya. Sekiranya kamu melihat kepada ajal dan perjalanannya, nescaya kamu pasti membenci angan-angan dan tipu dayanya.”* <span class=\"fn-ref\" data-fn-id=\"5\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Mubārak, *Kitāb al-Zuhd*, hlm. 4.\">[5]</span>",
             "Apabila beliau turun: Umar bin Dzar menaiki mimbar pula lalu berkhutbah kepada mereka:",
             "> *“Adapun maut, sesungguhnya ia telah nyata terpampang buat kamu, dan kamu menyaksikannya pada setiap siang dan malam; antara orang mulia yang dipindahkan daripada keluarganya, dihormati dalam kaum kerabatnya, dan ditaati dalam kaumnya, menuju ke liang kubur yang kering kontang dan batu-batu pejal yang bisu. Kaum kerabatnya tidak mampu menyediakannya sebarang bantalan melainkan ia bercampur dengan ulat-ulat tanah, maka bantalannya pada hari itu tidak lain hanyalah amalannya. Antara orang asing yang dirundung duka, yang bertimbun-timbun kegelisahannya terhadap dunia, panjang usahanya padanya, dan penat lelah badannya mengejarnya, tiba-tiba maut datang menerpanya sebelum sempat dia mencapai impiannya, lalu maut meragutnya secara mengejut. Dan antara bayi yang masih menyusu, orang sakit yang terlantar kesakitan, serta orang yang tergadai dalam keburukan dan terpedaya; kesemua mereka pasti diketuk oleh anak panah maut.”*",
             "Apabila tokoh-tokoh ini meninggal dunia, dan terhimpunlah ilmu mereka serta ilmu guru-guru mereka daripada Ali RA pada diri Sufyan al-Thawri: beliau memegang erat jalan ini dan menjadikan kematian sebagai nyanyian jiwanya, sehinggakan salah seorang muridnya berkata:",
             "> *“Tidak pernah aku duduk bersama Sufyan di dalam sesuatu majlis melainkan beliau pasti mengingati kematian, dan tidak pernah aku melihat sesiapa pun yang lebih banyak mengingati kematian daripada beliau.”* <span class=\"fn-ref\" data-fn-id=\"6\" role=\"button\" tabindex=\"0\" title=\"Al-Khaṭīb al-Baghdādī, *Tārīkh Baghdād*, jld. 9, hlm. 157.\">[6]</span>",
-            "Demikianlah kehendak Allah SWT memberikan peranan kepada Madrasah Kufah selepas pemergian Umar bin al-Khattab RA dalam mengawasi jalan lurus umat beriman, serta memeliharanya daripada penyelewengan dan ledakan angan-angan kosong. Allah memuliakan madrasah ini, lalu terjelmalah padanya saki-baki golongan yang mencegah kemungkaran; adakalanya bertambah ramai, atau adakalanya berkurang tanpa pernah pupus. Tiadalah dakwah Islam kontemporari melainkan kesinambungan daripada jaminan takdir ilahi terhadap kewujudannya, dan tiadalah pewarisan kita terhadapnya melainkan warisan hubungan kerabat dalam keturunan dakwah dan perkongsian pada sumber mata airnya."
+            "Demikianlah kehendak Allah SWT memberikan peranan kepada Madrasah Kufah selepas pemergian Umar bin al-Khaṭṭāb RA dalam mengawasi jalan lurus umat beriman, serta memeliharanya daripada penyelewengan dan ledakan angan-angan kosong. Allah memuliakan madrasah ini, lalu terjelmalah padanya saki-baki golongan yang mencegah kemungkaran; adakalanya bertambah ramai, atau adakalanya berkurang tanpa pernah pupus. Tiadalah dakwah Islam kontemporari melainkan kesinambungan daripada jaminan takdir ilahi terhadap kewujudannya, dan tiadalah pewarisan kita terhadapnya melainkan warisan hubungan kerabat dalam keturunan dakwah dan perkongsian pada sumber mata airnya."
           ],
           "footnotes": [
             {
@@ -2412,7 +2412,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 3,
-              "text": "Ibnu Sa'd, *al-Ṭabaqāt al-Kubrā*, jld. 6, hlm. 184."
+              "text": "Ibnu Sa‘d, *al-Ṭabaqāt al-Kubrā*, jld. 6, hlm. 184."
             },
             {
               "id": 4,
@@ -2447,8 +2447,8 @@ window.ALRAQAIQ_DATA = {
           "id": "c11_s2",
           "title": "Madrasah Basrah Menyokong",
           "paragraphs": [
-            "Sekiranya 'Anbasah ataupun al-Qurazhi bersegera menyahut seruan Umar bersama sekumpulan ulama Syam dan Madinah, sesungguhnya al-Hasan al-Basri — melalui kepimpinannya ke atas seluruh generasi pertengahan tabi'in, dan melalui pengaruh intipati yang diceduknya daripada Ali RA dan madrasah Kufahnya — telah meletakkan Basrah di mercu kepimpinan pengaruh tarbiah ke atas umat sebelum Umar memerintah lagi. Hal itu membolehkan Basrah mendahului wilayah-wilayah lain dalam melakar semula garisan penjara harapan (*hisār al-amal*), meriwayatkan kisah tidur yang panjang di alam barzakh, serta menegaskan dan menyebarluaskan mazhab Umar. Sehinggakan nasihat-nasihat al-Hasan menjadi wasilah tarbiah yang disalin dalam lembaran-lembaran dan diedarkan bersama pos khilafah sebagaimana diedarkannya akhbar-akhbar pada hari ini. Maka seorang Muslim yang berkawal di kubu perbatasan paling jauh mendapati dalam ketegasan nada suaranya suatu kehangatan yang menggetarkan hatinya ke arah syahid, setara dengan kelembutan jiwa yang menggetarkan tubuh penuntut ilmu yang tekun beribadah, petani yang lurus, mahupun pedagang yang gigih berusaha.",
-            "Demikianlah titisan air mata keinsafan berpadu dengan kefahaman yang mendalam di sisi imam penduduk Basrah ini. Angan-angan mula dipendekkan tatkala al-Hasan menggambarkan kesudahannya yang membawa kepada kebinasaan, serta mengingatkan mereka akan kedahsyatan hari mendatang yang bakal mereka hadapi, di mana kepedihan sakratulmaut hanyalah permulaan hisab dan anak tangga pertama pintunya. Lalu beliau berseru:",
+            "Sekiranya 'Anbasah ataupun al-Qurazhi bersegera menyahut seruan Umar bersama sekumpulan ulama Syam dan Madinah, sesungguhnya al-Ḥasan al-Baṣrī — melalui kepimpinannya ke atas seluruh generasi pertengahan tābi‘īn, dan melalui pengaruh intipati yang diceduknya daripada Ali RA dan madrasah Kufahnya — telah meletakkan Basrah di mercu kepimpinan pengaruh tarbiah ke atas umat sebelum Umar memerintah lagi. Hal itu membolehkan Basrah mendahului wilayah-wilayah lain dalam melakar semula garisan penjara harapan (*hisār al-amal*), meriwayatkan kisah tidur yang panjang di alam barzakh, serta menegaskan dan menyebarluaskan mazhab Umar. Sehinggakan nasihat-nasihat al-Ḥasan menjadi wasilah tarbiah yang disalin dalam lembaran-lembaran dan diedarkan bersama pos khilafah sebagaimana diedarkannya akhbar-akhbar pada hari ini. Maka seorang Muslim yang berkawal di kubu perbatasan paling jauh mendapati dalam ketegasan nada suaranya suatu kehangatan yang menggetarkan hatinya ke arah syahid, setara dengan kelembutan jiwa yang menggetarkan tubuh penuntut ilmu yang tekun beribadah, petani yang lurus, mahupun pedagang yang gigih berusaha.",
+            "Demikianlah titisan air mata keinsafan berpadu dengan kefahaman yang mendalam di sisi imam penduduk Basrah ini. Angan-angan mula dipendekkan tatkala al-Ḥasan menggambarkan kesudahannya yang membawa kepada kebinasaan, serta mengingatkan mereka akan kedahsyatan hari mendatang yang bakal mereka hadapi, di mana kepedihan sakratulmaut hanyalah permulaan hisab dan anak tangga pertama pintunya. Lalu beliau berseru:",
             "> *“Segeralah beramal, segeralah beramal!*  \n> *Sesungguhnya ia hanyalah hembusan nafas; sekiranya ia tersekat, terputuslah segala amalan kamu.*  \n> *Sesungguhnya kamu kini berada dalam tempoh ajal yang sentiasa berkurang, sedangkan amalan kamu terpelihara dan tercatat rapi; dan maut — demi Allah — berada di tengkuk-tengkuk kamu, manakala neraka berada di hadapan kamu. Oleh itu, nantikanlah ketetapan Allah 'Azza wa Jalla pada setiap siang dan malam.*  \n> *Sesungguhnya kematian telah membongkar hakikat keduniaan, sehingga ia tidak meninggalkan sebarang kegembiraan pun bagi orang yang berakal.*  \n> *Dan sesungguhnya suatu urusan yang kematian menjadi pengakhirannya, amatlah wajar untuk dizuhudi permulaannya.*  \n> *Dan sesungguhnya suatu urusan yang kematian menjadi permulaannya, amatlah wajar untuk ditakuti pengakhirannya.”* <span class=\"fn-ref\" data-fn-id=\"7\" role=\"button\" tabindex=\"0\" title=\"Imam Ahmad, *Kitāb al-Zuhd*, hlm. 285.\">[7]</span>"
           ],
           "footnotes": [
@@ -2461,14 +2461,14 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": "c11_s3",
-          "title": "Neraca Hasan al-Basri dalam Fiqh Dakwah",
+          "title": "Neraca Hasan al-Baṣrī dalam Fiqh Dakwah",
           "paragraphs": [
-            "Melalui pendekatan tersebut, al-Hasan membentuk suatu neraca keimanan yang dibekalkan oleh realiti yang nyata dengan dalil-dalil keyakinan yang mencukupi, yang barangkali kita boleh menamakannya sebagai: *“Tarjīh al-Takhwīf”* (memberatkan timbangan rasa takut). Beliau menyampaikannya dalam bentuk seruan dialog, seraya berkata:",
+            "Melalui pendekatan tersebut, al-Ḥasan membentuk suatu neraca keimanan yang dibekalkan oleh realiti yang nyata dengan dalil-dalil keyakinan yang mencukupi, yang barangkali kita boleh menamakannya sebagai: *“Tarjīh al-Takhwīf”* (memberatkan timbangan rasa takut). Beliau menyampaikannya dalam bentuk seruan dialog, seraya berkata:",
             "> *“Sesungguhnya engkau — demi Allah — sekiranya bersahabat dengan kaum yang menakut-nakutkanmu (terhadap azab Allah) sehinggalah engkau mencapai rasa aman, adalah jauh lebih baik bagimu daripada engkau bersahabat dengan kaum yang memberikan rasa aman kepadamu sehinggalah segala ketakutan itu menimpamu!”* <span class=\"fn-ref\" data-fn-id=\"8\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Mubārak, *Kitāb al-Zuhd*, hlm. 102.\">[8]</span>",
-            "Ia merupakan neraca yang mewakili sebahagian daripada apa yang ditambahkan oleh al-Hasan ke dalam fiqh dakwah.",
+            "Ia merupakan neraca yang mewakili sebahagian daripada apa yang ditambahkan oleh al-Ḥasan ke dalam fiqh dakwah.",
             "Rasa takut segera di sisinya, yang membawa kepada ketakwaan, dan seterusnya membuahkan keamanan yang abadi di bawah naungan syurga: adalah jauh lebih baik daripada pandangan luas yang hanya memandang kepada sifat-sifat Allah SWT dalam hal rahmat, kelembutan, dan keampunan semata-mata.",
             "Kedua-dua keadaan itu sememangnya dituntut, dan hakikat perkara ini terikat dengan prinsip nisbi (*nisbiyah*) yang jelas; yang kadangkala mewajibkan kita meringankan rasa gerun sebahagian jiwa dengan membuka pintu-pintu harapan (*rajā'*) yang tertutup rapat disebabkan rasa takut (*khasyah*) yang melampau. Namun, jiwa yang sedemikian amatlah langka, sedangkan tipu daya angan-angan duniawi menyelubungi majoriti besar manusia; dan tiada ubat baginya melainkan menimbulkan rasa gerun melalui kisah busut-busut perkuburan yang kaku membisu.",
-            "Bagi mengingatkan tentang prinsip nisbi ini, Ibnu al-Jauzi berkata:",
+            "Bagi mengingatkan tentang prinsip nisbi ini, Ibnu al-Jawzī berkata:",
             "> *“Sekiranya kita melihat para pemburu dunia telah dikuasai oleh angan-angan mereka, dan amalan mereka telah rosak daripada melakukan kebaikan: kita memerintahkan mereka untuk mengingati kematian, kubur, dan hari akhirat.*  \n> *Adapun sekiranya seorang alim itu tidak pernah lekang ingatan kematian daripada hatinya, dan hadis-hadis akhirat sentiasa dibacakan kepadanya serta mengalir di lidahnya, maka peringatan terhadap kematian yang berlebihan ke atasnya tidak akan mendatangkan faedah melainkan hanya memutuskan amalannya sama sekali.*  \n> *Bahkan sewajarnya bagi orang alim yang sangat takut kepada Allah Taala dan banyak mengingati akhirat ini, untuk menyibukkan dirinya daripada mengingati kematian, agar angan-angannya (untuk berkhidmat) dapat bernafas sedikit, lalu dia dapat mengarang kitab dan melakukan pelbagai amal kebajikan.”* <span class=\"fn-ref\" data-fn-id=\"9\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Jauzī, *Ṣayd al-Khāṭir*, hlm. 158.\">[9]</span>"
           ],
           "footnotes": [
@@ -2491,10 +2491,10 @@ window.ALRAQAIQ_DATA = {
             "> *“Sesungguhnya di dalam rumah ini ada seekor semut yang mengumpulkan bijirin pada musim panas, untuk dimakannya pada musim sejuk. Apabila tiba suatu hari, ia mengambil sebutir bijirin di mulutnya; tiba-tiba datang seekor burung pipit lalu menyambar semut itu bersama bijirinnya. Maka apa yang dikumpulkannya tidak sempat dimakannya, dan apa yang dicita-citakannya tidak sempat dicapainya.”* <span class=\"fn-ref\" data-fn-id=\"10\" role=\"button\" tabindex=\"0\" title=\"Al-Khaṭīb al-Baghdādī, *Tārīkh Baghdād*, jld. 3, hlm. 321.\">[10]</span>",
             "Inilah hakikat kehidupan di sisi Bisyr.  \nManusia yang gigih mengumpul, lalu maut datang menerpanya, lantas meragutnya bersama segala apa yang dikumpulkannya.  \nBegitulah, tanpa memerlukan bait-bait syair, dan tanpa pelbagai seni bahasa dan keindahan sastera yang kita cari-cari pada hari ini sehingga menyibukkan kita daripada intipati nasihat itu sendiri.  \nBagi orang-orang yang berakal, memadailah catatan harian burung pipit dan semut itu sebagai peringatan.",
             "Kemudian kesederhanaan Baghdad ini mencapai kemuncaknya tatkala Imam Ahmad memegang teraju tarbiah. Beliau melangkah lebih jauh daripada sahabatnya, Bisyr; di mana beliau memilih untuk banyak berdiam diri, sehinggakan kitab-kitab hampir tidak meriwayatkan kata-kata nasihat yang panjang daripada beliau. Beliau menggantikannya buat murid-muridnya dan generasi umat ini dengan raut wajah yang penuh bererti: seolah-olah beliau sedang menyaksikan Hari Kiamat di hadapan matanya. Kesabarannya menanggung azab siksaan dan godaan pangkat telah meneguhkan umat di hadapan dakyah golongan pembuat bidaah, serta sirah kehidupannya yang penuh wara' dan berpada-pada telah membuatkan cita-cita mengejar kekayaan berasa malu di hadapannya.",
-            "Apabila beliau wafat pada tahun 241 Hijrah, dan guru Imam al-Bukhari, iaitu al-Hasan bin Abdul Aziz al-Jarawi, berpindah dari Mesir ke Baghdad lalu menetap di sana dan tergolong dalam kalangan tokoh Baghdad: beliau melihat pentingnya meneruskan teladan bisu ini. Beliau langsung tidak mengambil walau sedikit pun daripada harta pusaka peninggalan ayahnya disebabkan syubhat yang bercampur padanya, seraya berkata:",
+            "Apabila beliau wafat pada tahun 241 Hijrah, dan guru Imam al-Bukhārī, iaitu al-Ḥasan bin Abdul Aziz al-Jarawi, berpindah dari Mesir ke Baghdad lalu menetap di sana dan tergolong dalam kalangan tokoh Baghdad: beliau melihat pentingnya meneruskan teladan bisu ini. Beliau langsung tidak mengambil walau sedikit pun daripada harta pusaka peninggalan ayahnya disebabkan syubhat yang bercampur padanya, seraya berkata:",
             "> *“Sesiapa yang tidak dapat dicegah oleh al-Quran dan kematian, sekiranya gunung-ganang berlaga di hadapan matanya sekalipun nescaya dia tetap tidak akan tercegah.”* <span class=\"fn-ref\" data-fn-id=\"11\" role=\"button\" tabindex=\"0\" title=\"Ibnu Abī Ya&#39;lā, *Ṭabaqāt al-Ḥanābilah*, jld. 1, hlm. 135.\">[11]</span>",
             "Pengarang *Tārīkh Tinnīs* menyatakan:",
-            "> *“Ayahnya dahulunya adalah pemerintah kota Tinnis, kemudian digantikan oleh saudaranya, Ali. Namun al-Hasan langsung tidak menerima apa-apa pun daripada harta pusaka ayahnya, sedangkan keluarganya disamakan dengan Qarun dari segi kekayaan.”* <span class=\"fn-ref\" data-fn-id=\"12\" role=\"button\" tabindex=\"0\" title=\"Ibnu Ḥajar, *Tahdhīb al-Tahdhīb*, jld. 2, hlm. 292.\">[12]</span>"
+            "> *“Ayahnya dahulunya adalah pemerintah kota Tinnis, kemudian digantikan oleh saudaranya, Ali. Namun al-Ḥasan langsung tidak menerima apa-apa pun daripada harta pusaka ayahnya, sedangkan keluarganya disamakan dengan Qarun dari segi kekayaan.”* <span class=\"fn-ref\" data-fn-id=\"12\" role=\"button\" tabindex=\"0\" title=\"Ibnu Ḥajar, *Tahdhīb al-Tahdhīb*, jld. 2, hlm. 292.\">[12]</span>"
           ],
           "footnotes": [
             {
@@ -2516,7 +2516,7 @@ window.ALRAQAIQ_DATA = {
           "id": "c11_s5",
           "title": "Tarbiah Melalui Pengakuan",
           "paragraphs": [
-            "Para murabbi selepas Imam Ahmad dan al-Hasan al-Jarawi mula mengamalkan dua pendekatan dalam tarbiah:",
+            "Para murabbi selepas Imam Ahmad dan al-Ḥasan al-Jarawi mula mengamalkan dua pendekatan dalam tarbiah:",
             "Sesiapa yang mencapai kedudukan martabat Ahmad dari segi kezuhudan, kewarakan, dan hidupnya mata hati: dia mencontohi sikap diamnya, lalu membiarkan keadaannya berbicara kepada pandangan mata orang ramai.",
             "Manakala sesiapa yang tidak mencapai keluhuran seperti Ahmad dan berada di bawah tahap itu: dia menempuh pendekatan pengakuan (*ṭarīqah al-i'tirāf*), lalu dia menggoncang pendengaran manusia. Sebagaimana yang pernah digoncangkan oleh Khalifah Abbasiyah, al-Radi billah, tatkala beliau menghimpunkan orang-orang yang lalai di Baghdad, dan berusaha — selepas zaman al-Mutawakkil — untuk menyerupai Ali RA dan Umar bin Abdul Aziz serta mencontohi pendekatan mereka berdua. Beliau mula melantunkan bait-bait syair gubahannya di hadapan mereka:",
             "**كُلُّ صَفْوٍ إِلَى كَدَرْ**  \n*Setiap kejernihan pasti berakhir dengan kekeruhan,*  \n**كُلُّ أَمْنٍ إِلَى حَذَرْ**  \n*Setiap keamanan pasti berhujung dengan ketakutan.*  \n**وَمَصِيرُ الشَّبَابِ لِلْمَوْ**  \n*Dan kesudahan usia muda adalah menuju kematian,*  \n**تِ فِيهِ أَوِ الكِبَرْ**  \n*Pada waktu muda itu atau pada hari tua kelak.*  \n**أَيُّهَا الآمِلُ الَّذِي**  \n*Wahai orang yang panjang angan-angannya,*  \n**تَاهَ فِي لُجَّةِ الغَرَرْ**  \n*Yang tersesat di dalam lautan tipu daya.*  \n**أَيْنَ مَنْ كَانَ قَبْلَنَا**  \n*Di manakah orang-orang yang hidup sebelum kita?*  \n**دَرَسَ الشَّخْصُ وَالأَثَرْ**  \n*Telah lenyap jasad mereka dan terhapus segala kesan.*  \n**سِرُّ ذَا العَارِ مَنْ**  \n*Rahsia keaiban ini adalah bagi sesiapa yang,*  \n**عُمْرُهُ كُلُّهُ خَطَرْ**  \n*Seluruh umurnya sentiasa diancam bahaya binasa.*  \n**رَبِّ إِنِّي ذَخَرْتُ عِنْـ**  \n*Wahai Tuhanku, sesungguhnya aku menyimpan di sisi-Mu,*  \n**ـدَكَ أَرْجُوكَ مُدَّخَرْ**  \n*Pengharapan yang aku pohonkan sebagai simpanan bekalan.*  \n**إِنَّنِي مُؤْمِنٌ بِمَا**  \n*Sesungguhnya aku beriman dengan apa yang,*  \n**بَيَّنَ الوَحْيُ فِي السُّوَرْ**  \n*Diterangkan oleh wahyu di dalam surah-surah al-Quran.*  \n**وَاعْتِرَافِي بِتَرْكِ نَفْـ**  \n*Dan pengakuanku atas kelalaian diriku,*  \n**ـسِي وَإِيثَارِي الضَّرَرْ**  \n*Serta tindakanku yang mengutamakan kemudaratan.*  \n**رَبِّ فَاغْفِرْ لِيَ الخَطِيـ**  \n*Wahai Tuhanku, ampunkanlah bagiku segala dosa kesilapan,*  \n**ـئَةَ يَا خَيْرَ مَنْ غَفَرْ** <span class=\"fn-ref\" data-fn-id=\"13\" role=\"button\" tabindex=\"0\" title=\"Al-Khaṭīb al-Baghdādī, *Tārīkh Baghdād*, jld. 2, hlm. 144.\">[13]</span>  \n*Wahai sebaik-baik Zat Yang Mengampunkan!*",
@@ -2539,7 +2539,7 @@ window.ALRAQAIQ_DATA = {
           "id": "c11_s6",
           "title": "Selepas Itu...",
           "paragraphs": [
-            "Dan selepas itu wahai para pendakwah Islam...  \nSesungguhnya sesiapa yang bersungguh-sungguh pasti akan berjaya, dan tidaklah sama orang yang bersengkang mata dengan orang yang lena tidur.  \nOleh itu, janganlah engkau menjadi orang yang jasadnya berada di dalam barisan ketumbukan tentera dakwah, sedangkan hatinya ghaib daripada penyertaan yang sebenar.  \nDan maut ini berada daripadamu hanya sekadar sejengkal orang yang merentangkan jengkalnya.  \nInilah dia detik malam yang merayap perlahan, mencuri setiap jam daripada umur usiamu.  \nDan sesungguhnya barangan kemuliaan yang tinggi itu amat mahal harganya; dan tiadalah harganya melainkan dengan mencontohi madrasah-madrasah Kufah dan Syam, serta madrasah imam penduduk Basrah, al-Hasan.",
+            "Dan selepas itu wahai para pendakwah Islam...  \nSesungguhnya sesiapa yang bersungguh-sungguh pasti akan berjaya, dan tidaklah sama orang yang bersengkang mata dengan orang yang lena tidur.  \nOleh itu, janganlah engkau menjadi orang yang jasadnya berada di dalam barisan ketumbukan tentera dakwah, sedangkan hatinya ghaib daripada penyertaan yang sebenar.  \nDan maut ini berada daripadamu hanya sekadar sejengkal orang yang merentangkan jengkalnya.  \nInilah dia detik malam yang merayap perlahan, mencuri setiap jam daripada umur usiamu.  \nDan sesungguhnya barangan kemuliaan yang tinggi itu amat mahal harganya; dan tiadalah harganya melainkan dengan mencontohi madrasah-madrasah Kufah dan Syam, serta madrasah imam penduduk Basrah, al-Ḥasan.",
             "Maka perhatikanlah nasib dirimu.  \nDan rebutlah peluang waktumu.",
             "> *“Sesungguhnya tempoh menetap di dunia ini amatlah singkat, saat keberangkatan sudah amat hampir, jalan yang ditempuh amat menakutkan, tipu daya amat menguasai, bahayanya amat besar, dan Zat Penilai Maha Melihat.”* <span class=\"fn-ref\" data-fn-id=\"15\" role=\"button\" tabindex=\"0\" title=\"Al-Khaṭīb al-Baghdādī, *Iqtiḍā&#39; al-&#39;Ilm al-&#39;Amal*, hlm. 16.  ---\">[15]</span>",
             "Semoga Allah memberikan taufik kepada kami dan kepadamu."
@@ -2564,7 +2564,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 3,
-          "text": "Ibnu Sa'd, *al-Ṭabaqāt al-Kubrā*, jld. 6, hlm. 184."
+          "text": "Ibnu Sa‘d, *al-Ṭabaqāt al-Kubrā*, jld. 6, hlm. 184."
         },
         {
           "id": 4,
@@ -2615,7 +2615,7 @@ window.ALRAQAIQ_DATA = {
           "text": "Al-Khaṭīb al-Baghdādī, *Iqtiḍā' al-'Ilm al-'Amal*, hlm. 16.  ---"
         }
       ],
-      "summary": "BAB 9: SEKOLAH-SEKOLAH KEMATIAN\n### *(Madāris al-Mawt - مَدَارِسُ المَوْتِ)*\n\n* **Ringkasan Am Bab 9:**\n  Mengembara menelusuri sejarah keemasan Islam untuk melihat bagaimana empat madrasah tarbiah agung (Kufah, Syam, Basrah, dan Baghdad) mendidik para rijal dengan zikir kematian sehingga mereka menjadi tokoh-tokoh pembimbing umat yang zuhud dan berani.\n\n* **Intisari Subtajuk:**\n  * **• Madrasah Kufah Meneruskan Peringatan:**\n    * Dipimpin oleh sahabat agung Abdullah bin Mas'ud RA dan murid-muridnya (seperti Al-Rabi' bin Khutsaim yang menggali kubur di dalam rumahnya untuk mengingati maut).\n    * 🔑 **Kunci Amal:** Ambil pengajaran daripada ketajaman peringatan ulama Kufah yang sentiasa mengingatkan tentang kedahsyatan sakaratul maut.\n  * **• Muncullah Umar bin Abdul Aziz di Syam:**\n    * Khalifah Umar bin Abdul Aziz mentarbiah para gabenor dan tenteranya dengan peringatan maut, meruntuhkan keangkuhan kuasa dan mengalirkan air mata keinsafan.\n    * 🔑 **Kunci Amal:** Teladani zuhud dan takutnya Khalifah Umar bin Abdul Aziz kepada Allah di sebalik takhta kekuasaan empayar Islam.\n  * **• Madrasah Basrah Menyokong:**\n    * Al-Hasan al-Basri memimpin gelombang zuhud di Basrah; kata-katanya laksana panah yang merobek kelalaian hati para pembesar dan pedagang.\n    * 🔑 **Kunci Amal:** Hidupkan kepekaan rohani Madrasah Basrah dengan membasahi mata meratapi dosa dan kekurangan diri.\n  * **• Neraca Hasan al-Basri dalam Fiqh Dakwah:**\n    * Mengimbangi antara tuntutan mencari rezeki dengan penumpuan jiwa kepada dakwah; dunia di tangan, akhirat di hati.\n    * 🔑 **Kunci Amal:** Praktikkan neraca Hasan al-Basri: anggaplah setiap hari yang dilalui adalah harimu yang terakhir di atas muka bumi.\n  * **• Madrasah Baghdad Cenderung kepada Kesederhanaan:**\n    * Dipelopori oleh Imam Ahmad bin Hanbal dan para muhaddisin; kesederhanaan hidup yang menewaskan fitnah kemewahan khalifah Abbasiyah.\n    * 🔑 **Kunci Amal:** Amalkan kesederhanaan dalam urusan kehidupan duniawi agar beban hisab menjadi ringan di mahkamah Ilahi.\n  * **• Tarbiah Melalui Pengakuan & Selepas Itu...:**\n    * Muhasabah harian secara jujur dan berterusan; pengakuan terhadap kelemahan diri di hadapan Allah melahirkan kekuatan luar biasa di medan masyarakat.\n\n    * 🔑 **Kunci Amal:** Akui segala kelemahan dan dosa di hadapan Allah dengan taubat nasuha tanpa cuba membela diri.\n---"
+      "summary": "BAB 9: SEKOLAH-SEKOLAH KEMATIAN\n### *(Madāris al-Mawt - مَدَارِسُ المَوْتِ)*\n\n* **Ringkasan Am Bab 9:**\n  Mengembara menelusuri sejarah keemasan Islam untuk melihat bagaimana empat madrasah tarbiah agung (Kufah, Syam, Basrah, dan Baghdad) mendidik para rijal dengan zikir kematian sehingga mereka menjadi tokoh-tokoh pembimbing umat yang zuhud dan berani.\n\n* **Intisari Subtajuk:**\n  * **• Madrasah Kufah Meneruskan Peringatan:**\n    * Dipimpin oleh sahabat agung Abdullah bin Mas‘ūd RA dan murid-muridnya (seperti Al-Rabi' bin Khutsaim yang menggali kubur di dalam rumahnya untuk mengingati maut).\n    * 🔑 **Kunci Amal:** Ambil pengajaran daripada ketajaman peringatan ulama Kufah yang sentiasa mengingatkan tentang kedahsyatan sakaratul maut.\n  * **• Muncullah Umar bin Abdul Aziz di Syam:**\n    * Khalifah Umar bin Abdul Aziz mentarbiah para gabenor dan tenteranya dengan peringatan maut, meruntuhkan keangkuhan kuasa dan mengalirkan air mata keinsafan.\n    * 🔑 **Kunci Amal:** Teladani zuhud dan takutnya Khalifah Umar bin Abdul Aziz kepada Allah di sebalik takhta kekuasaan empayar Islam.\n  * **• Madrasah Basrah Menyokong:**\n    * Al-Hasan al-Baṣrī memimpin gelombang zuhud di Basrah; kata-katanya laksana panah yang merobek kelalaian hati para pembesar dan pedagang.\n    * 🔑 **Kunci Amal:** Hidupkan kepekaan rohani Madrasah Basrah dengan membasahi mata meratapi dosa dan kekurangan diri.\n  * **• Neraca Hasan al-Baṣrī dalam Fiqh Dakwah:**\n    * Mengimbangi antara tuntutan mencari rezeki dengan penumpuan jiwa kepada dakwah; dunia di tangan, akhirat di hati.\n    * 🔑 **Kunci Amal:** Praktikkan neraca Hasan al-Baṣrī: anggaplah setiap hari yang dilalui adalah harimu yang terakhir di atas muka bumi.\n  * **• Madrasah Baghdad Cenderung kepada Kesederhanaan:**\n    * Dipelopori oleh Imam Ahmad bin Hanbal dan para muhaddisin; kesederhanaan hidup yang menewaskan fitnah kemewahan khalifah Abbasiyah.\n    * 🔑 **Kunci Amal:** Amalkan kesederhanaan dalam urusan kehidupan duniawi agar beban hisab menjadi ringan di mahkamah Ilahi.\n  * **• Tarbiah Melalui Pengakuan & Selepas Itu...:**\n    * Muhasabah harian secara jujur dan berterusan; pengakuan terhadap kelemahan diri di hadapan Allah melahirkan kekuatan luar biasa di medan masyarakat.\n\n    * 🔑 **Kunci Amal:** Akui segala kelemahan dan dosa di hadapan Allah dengan taubat nasuha tanpa cuba membela diri.\n---"
     },
     {
       "id": 12,
@@ -2630,16 +2630,16 @@ window.ALRAQAIQ_DATA = {
           "id": "c12_s0",
           "title": "Menolak Keluhan Pasif dan Menyahut Seruan Himmah",
           "paragraphs": [
-            "Sekiranya para pendakwah kepada Allah telah memahami jalan untuk membuat pembetulan (*istidrāk*), enggan tunduk kepada kerosakan yang semakin berleluasa, memberontak terhadap proses penjinakan jiwa, serta memulakan usaha-usaha peneguhan dan tarbiah bagi mereka yang memiliki fitrah yang sejahtera; sesungguhnya selain mereka pula hanya mampu meratapi realiti kaum muslimin sambil mengeluh dan mengaduh. Mereka tidak melangkah lebih daripada sekadar menzahirkan kesedihan, lalu berkurung di rumah atau di masjid masing-masing dalam keadaan diselubungi keputusasaan, meninggalkan para da'i Islam bersendirian di medan pertempuran, sambil menyangka bahawa dengan kesedihannya itu dia telah melepaskan tanggungjawabnya, bahkan barangkali menyangka bahawa dia telah meraih keutamaan dan darjat kepujian.",
+            "Sekiranya para pendakwah kepada Allah telah memahami jalan untuk membuat pembetulan (*istidrāk*), enggan tunduk kepada kerosakan yang semakin berleluasa, memberontak terhadap proses penjinakan jiwa, serta memulakan usaha-usaha peneguhan dan tarbiah bagi mereka yang memiliki fitrah yang sejahtera; sesungguhnya selain mereka pula hanya mampu meratapi realiti kaum muslimin sambil mengeluh dan mengaduh. Mereka tidak melangkah lebih daripada sekadar menzahirkan kesedihan, lalu berkurung di rumah atau di masjid masing-masing dalam keadaan diselubungi keputusasaan, meninggalkan para da‘i Islam bersendirian di medan pertempuran, sambil menyangka bahawa dengan kesedihannya itu dia telah melepaskan tanggungjawabnya, bahkan barangkali menyangka bahawa dia telah meraih keutamaan dan darjat kepujian.",
             "Hakikatnya tidaklah seperti yang disangkanya, meskipun kesedihannya itu mungkin disertai dengan sesuatu yang diberi pahala dan ganjaran. Sesungguhnya seorang Muslim yang menginginkan darjat kesempurnaan turut berasa sedih melihat realiti umat Islam, namun dia mencampakkan rumahnya ke belakang punggungnya lalu tampil berhadapan dengan masyarakat; sebagai pemberi nasihat, pembimbing, pendidik, dan memimpin mereka meredah jalan-jalan jihad.",
-            "Ibnu Taimiyah rahimahullah berkata:",
+            "Ibnu Taimiyah raḥimahullāh berkata:",
             "> *“Kadangkala kesedihan itu diiringi dengan sesuatu yang pelakunya diberi pahala dan dipuji kerananya, maka dia dipuji dari sudut tersebut, bukan dari sudut kesedihan itu semata-mata; seperti orang yang bersedih atas musibah yang menimpa agamanya, dan atas musibah yang menimpa kaum muslimin secara umum. Maka orang ini diberi pahala atas apa yang ada di dalam hatinya berupa kecintaan kepada kebaikan dan kebencian kepada kejahatan serta perkara-perkara yang mengikutinya. Akan tetapi, sekiranya kesedihan terhadap perkara tersebut membawa kepada meninggalkan perkara yang diperintahkan berupa kesabaran, jihad, menarik kemanfaatan, dan menolak kemudaratan; maka kesedihan itu ditegah. Sekiranya tidak demikian, cukuplah baginya sekadar diangkat dosa daripadanya.”* <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"Ibnu Taimiyah, *Majmū&#39; Fatāwā*, jld. 10, hlm. 17.\">[1]</span>",
             "Oleh itu, fahami hakikat ini wahai orang yang berangan-angan agar Allah mengubah keadaan tanpa sebarang usaha dan tindakan daripada dirimu dan orang-orang yang seumpamamu!",
             "Sedangkan di sekelilingmu terdapat orang yang sedang gigih beramal dan menyeru kepadamu...",
             "**أَيُّهَا المَشْدُودُ فِي تِيهِ الأَمَانِي**  \n*Wahai orang yang terikat di dalam kesesatan angan-angan,*  \n**خَفِّفِ الآهَاتِ دَعْ عَنْكَ التَّوَانِي**  \n*Kurangkanlah keluhan rintihan, tinggalkanlah sikap berlengah-lengah.*  \n**لاَ تُبَالِ إِنْ بَغَتْ كَفُّ الزَّمَانِ**  \n*Jangan pedulikan sekiranya tangan zaman bertindak zalim,*  \n**وَاعْتَصِمْ بِاللهِ ذَا اسْمَى وَأَفْضَلْ**  \n*Dan berpegang teguhlah kepada Allah, itu adalah setinggi-tinggi dan semulia-mulia jalan.*  \n**أَنْتَ تَدْرِي أَيُّهَا الحَيْرَانُ عَنَّا**  \n*Engkau mengetahui wahai orang yang bingung tentang perjuangan kami,*  \n**كَيْفَ فَوْقَ الشَّمْسِ أَزْمَانًا حَلَلْنَا**  \n*Bagaimanakah dahulunya kami bertakhta megah di atas matahari sepanjang zaman.*  \n**أَيُّهَا المَذْهُولُ لاَ تَيْأَسْ فَإِنَّا :**  \n*Wahai orang yang terpana janganlah berputus asa, sesungguhnya kami:*  \n**لِبِنَاءِ الأُمَّةِ العَصْمَاءِ نَعْمَلْ** <span class=\"fn-ref\" data-fn-id=\"2\" role=\"button\" tabindex=\"0\" title=\"Mahmud Al Ja&#39;far, *Ḥanīn ilā al-Fajr*, hlm. 140.\">[2]</span>  \n*Sedang gigih beramal membina sebuah umat yang terpelihara mulia.*",
             "Maka jadilah engkau bersama golongan yang beramal wahai orang yang terpukau!  \nSesungguhnya jika engkau mengetahui bahawa kami adalah sebaik-baik golongan yang beramal, dan sebersih-bersih saf yang tampil ke hadapan, mengapa pula engkau mahu melarikan diri daripada kami?",
             "> *“Sesungguhnya rasa sesal, kesakitan jiwa, dan helaian nafas keluhan tidak lebih daripada sekadar wasilah pasif yang langsung tidak mencederakan kekuatan kebatilan — bahkan tidak mampu mencalarkannya sedikit pun —. Ia sememangnya tidak mengapa pada awalnya, namun ia akan bertukar menjadi suatu perkara yang amat berbahaya sekiranya ia tidak disusuli oleh amal positif yang membuahkan hasil. Ini kerana keluhan pasif tersebut akan menjadi alat untuk menyerap kemarahan terhadap suasana yang rosak, lalu membawa kepada sikap berpeluk tubuh dan pasrah kepadanya. Dan dalam keadaan yang paling baik sekalipun: kemarahan ini berterusan dalam bentuk yang kaku tanpa ada kehidupan padanya, yang akhirnya melumpuhkan pergerakan. Dan tiada perkara yang lebih menguntungkan bagi kuasa-kuasa kebatilan selain daripada suasana sebegini.”* <span class=\"fn-ref\" data-fn-id=\"3\" role=\"button\" tabindex=\"0\" title=\"Salahuddin Majid, majalah *al-Tarbiah al-Islāmiah*, jld. 5, hlm. 594.\">[3]</span>",
-            "Sebaliknya, apa yang benar pada setiap masa adalah engkau menempuh jalan *himmah* (cita-cita dan keazaman tinggi). Itulah jalan yang disifatkan oleh ikutan bumi Iraq pada penghujung zaman Abbasiyah, Syeikh Abdul Qadir al-Kailani rahimahullah, tatkala beliau menyeru penduduk Baghdad dengan suaranya yang menggegar:",
+            "Sebaliknya, apa yang benar pada setiap masa adalah engkau menempuh jalan *himmah* (cita-cita dan keazaman tinggi). Itulah jalan yang disifatkan oleh ikutan bumi Iraq pada penghujung zaman Abbasiyah, Syeikh Abdul Qadir al-Kailānī raḥimahullāh, tatkala beliau menyeru penduduk Baghdad dengan suaranya yang menggegar:",
             "> *“Berjalanlah kamu bersama pemilik himmah yang tinggi!”* <span class=\"fn-ref\" data-fn-id=\"4\" role=\"button\" tabindex=\"0\" title=\"Abdul Qadir al-Kailani, *al-Fatḥ al-Rabbānī*, hlm. 298.\">[4]</span>",
             "Janganlah kamu bersembunyi dan janganlah berundur, bahkan berjalanlah bersama pemilik keazaman yang tinggi!  \nDan jalan inilah yang kekal menjadi satu-satunya jalan raya yang terbina kemas di dalam peta perjuangan kita.  \nAdapun sikap pengecut, mengasingkan diri, dan mengeluh panjang, maka ia adalah padang pasir yang membinasakan.",
             "Orang lain telah pun mencuba pelbagai pembantu selainnya, lalu dia memberikan keputusannya kepadamu seraya berkata:",
@@ -2653,15 +2653,15 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 2,
-              "text": "Mahmud Al Ja'far, *Ḥanīn ilā al-Fajr*, hlm. 140."
+              "text": "Mahmud Al Ja‘far, *Ḥanīn ilā al-Fajr*, hlm. 140."
             },
             {
               "id": 3,
-              "text": "Salahuddin Majid, majalah *al-Tarbiah al-Islāmiah*, jld. 5, hlm. 594."
+              "text": "Salahuddin Majid, majalah *al-Tarbiyah al-Islāmiah*, jld. 5, hlm. 594."
             },
             {
               "id": 4,
-              "text": "Abdul Qadir al-Kailani, *al-Fatḥ al-Rabbānī*, hlm. 298."
+              "text": "Abdul Qadir al-Kailānī, *al-Fatḥ al-Rabbānī*, hlm. 298."
             }
           ],
           "summary": "### *(Menolak Keluhan Pasif dan Menyahut Seruan Himmah)*\n\n* Membongkar hakikat bahawa kesedihan dan rintihan pasif melihat kemunduran umat langsung tidak memberi manfaat jika tidak diiringi dengan tindakan pembetulan (*istidrāk*). Menyahut seruan Syeikh Abdul Qadir al-Kailani agar bangkit melangkah bersama para pemilik himmah yang tinggi.\n    * 🔑 **Kunci Amal:** Tolak keluhan malas dan sahut seruan jihad serta himmah tinggi untuk mengangkat martabat ummah."
@@ -2674,12 +2674,12 @@ window.ALRAQAIQ_DATA = {
             "> *“Kamu lalai daripada apa yang sedang dihadapi oleh kaum solihin! Kamu terus-menerus berpenat lelah memanjakan nafsu yang sebenarnya adalah musuh kamu. Kamu merelakan kemurkaan Tuhan kamu 'Azza wa Jalla demi mencari keredaan isteri-isteri kamu. Betapa ramai makhluk yang mendahulukan keredaan isteri dan anak-anak mereka melebihi keredaan al-Haq 'Azza wa Jalla!”*",
             "Dan kamus hidup kita tidak pernah berbicara melainkan dengan bahasa pengorbanan:",
             "> *“Akan tetapi orang-orang yang berhati kasar tersilap dalam memahami erti kehidupan; di mana mereka menyangka bahawa kehidupan itu adalah bersenang-lenang dengan pelbagai makanan, minuman, pakaian, dan perkahwinan, atau kelazatan takhta, harta, menundukkan musuh, serta mempelbagaikan aneka syahwat. Tidak syak lagi bahawa ini semua adalah kelazatan yang turut dikongsi bersama binatang ternakan, bahkan bahagian kebanyakan binatang daripadanya kadangkala jauh lebih banyak daripada bahagian manusia. Maka sesiapa yang tidak memiliki kelazatan melainkan kelazatan yang dikongsi bersama oleh binatang buas, haiwan melata, dan binatang ternakan, orang itu adalah daripada kalangan mereka yang diseru dari tempat yang jauh! Akan tetapi, di manakah kelazatan ini jika dibandingkan dengan kelazatan suatu urusan yang apabila kemanisannya menyerap ke dalam sanubari, dia akan melupakan anak-anak, isteri, tanah air, harta benda, sahabat-handai, dan tempat kediaman; lalu dia rela meninggalkan kesemuanya sekali dan keluar daripadanya secara total, serta mendedahkan dirinya kepada pelbagai perkara yang tidak disukai dan kepayahan yang berat, dalam keadaan dadanya lapang dan tenang dengannya. Dia berasa bahagia untuk meninggalkan anak, ayah, isteri, dan saudaranya tanpa mempedulikan sebarang celaan orang yang mencela; sehinggakan salah seorang daripada mereka tatkala lembing menusuk tepat ke dadanya, dia berseru: 'Demi Tuhan Kaabah, aku telah berjaya!' Manakala seorang lagi merasakan bahawa hidupnya terlalu panjang tatkala dia mencampakkan kurma dari tangannya seraya berkata: 'Sesungguhnya ia adalah kehidupan yang terlalu panjang sekiranya aku bersabar sehingga habis memakannya!' Kemudian dia melangkah mara menuju kematian dalam keadaan gembira dan berseri-seri!”* <span class=\"fn-ref\" data-fn-id=\"5\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Qayyim, *Miftāḥ Dār al-Sa&#39;ādah*, jld. 1, hlm. 35.\">[5]</span>",
-            "Inilah hakikat yang kita kenali mengenai keperibadian seorang da'i. Tidak akan sempurna penghambaannya kepada Allah sehinggalah dia mencapai keadaan seumpama Nabi Ibrahim AS, tatkala baginda berserah diri, patuh taat, dan meletakkan mata pisau di leher anak kesayangannya.",
+            "Inilah hakikat yang kita kenali mengenai keperibadian seorang da‘i. Tidak akan sempurna penghambaannya kepada Allah sehinggalah dia mencapai keadaan seumpama Nabi Ibrahim AS, tatkala baginda berserah diri, patuh taat, dan meletakkan mata pisau di leher anak kesayangannya.",
             "Dan dengan sifat inilah Iqbal menyifatkannya:",
             "**لَيْسَ يَدْنُو الخَوْفُ مِنْهُ أَبَدًا**  \n*Rasa takut tidak akan pernah menghampirinya selama-lamanya,*  \n**لَيْسَ غَيْرَ اللهِ يَخْشَى أَحَدَا**  \n*Dia tidak gentar kepada sesiapa pun selain Allah semata-mata.*  \n**لَحْنُهُ فِي القَلْبِ نَارًا أَشْعَلاَ**  \n*Alunan suaranya menyalakan api perjuangan di dalam hati,*  \n**مِنْ قُيُودِ الزَّوْجِ وَالوَلَدِ خَلاَ**  \n*Dia bebas merdeka daripada belenggu isteri dan anak-pinak.*  \n**مُعْرِضٌ عَمَّا سِوَى اللهِ الأَحَدْ**  \n*Berpaling daripada segala sesuatu selain Allah Yang Maha Esa,*  \n**يَضَعُ السِّكِّينَ فِي حَلْقِ الوَلَدْ** <span class=\"fn-ref\" data-fn-id=\"6\" role=\"button\" tabindex=\"0\" title=\"Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 39.\">[6]</span>  \n*Sanggup meletakkan mata pisau di leher anaknya demi ketaatan!*",
             "Sesungguhnya kewajipan seorang Muslim dalam usaha mengembalikan semula kehidupan Islam dan menegakkan semula hegemoni Islam selepas peristiwa besar penyingkirannya adalah kewajipan yang amat nyata dan terang. Namun, kebanyakan orang Islam yang kita lihat hanya meratap, berangan-angan, dan mengeluh:",
             "> *“Dia mengetahui kewajipan tersebut, namun keazamannya tidak bangkit melaksanakannya. Maka dia kekal terpenjara di dalam kerendahan tabiat dirinya, dan hatinya terhalang serta terbalik daripada mencapai kesempurnaan fitrah penciptaannya. Dia telah membiarkan dirinya meragut bersama binatang ternakan, berkeliaran bersama haiwan yang terbiar, berasa enak dengan cebisan keselesaan dan pengangguran, serta memilih hamparan kelemahan dan kemalasan. Tidak seperti orang yang telah ditegakkan panji perjuangan di hadapannya lalu dia menyingsing lengan baju menuju ke arahnya; diberkati pengasingannya dalam menuntut kemuliaan, lalu dia melaziminya dan istiqamah di atasnya. Gelora kerinduannya enggan melainkan berhijrah kepada Allah dan Rasul-Nya, dan jiwanya membenci segala teman melainkan musafir fi sabilillah yang menemaninya di jalan perjalanannya.”* <span class=\"fn-ref\" data-fn-id=\"7\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Qayyim, *Miftāḥ Dār al-Sa&#39;ādah*, jld. 1, hlm. 46.\">[7]</span>",
-            "Begitulah bukti nyata yang diberikan oleh seorang Muslim sebagai tanda kejujuran imannya.  \nDan begitulah hakikatnya tindakan gelora kerinduan apabila ia benar-benar tulus.  \nPada saat itu, pemiliknya enggan melainkan berhijrah dan menggabungkan diri ke dalam kafilah dakwah.  \nDia meninggalkan setiap rakan yang melemahkannya dan menghiasi sikap mengutamakan keselamatan diri, melainkan seorang da'i yang berkongsi cita-cita bersamanya, bekerjasama dengannya meredah jalan jihad, serta mengajarkannya ilmu pengorbanan, fiqh dakwah, dan khabar gembira.",
+            "Begitulah bukti nyata yang diberikan oleh seorang Muslim sebagai tanda kejujuran imannya.  \nDan begitulah hakikatnya tindakan gelora kerinduan apabila ia benar-benar tulus.  \nPada saat itu, pemiliknya enggan melainkan berhijrah dan menggabungkan diri ke dalam kafilah dakwah.  \nDia meninggalkan setiap rakan yang melemahkannya dan menghiasi sikap mengutamakan keselamatan diri, melainkan seorang da‘i yang berkongsi cita-cita bersamanya, bekerjasama dengannya meredah jalan jihad, serta mengajarkannya ilmu pengorbanan, fiqh dakwah, dan khabar gembira.",
             "**فَحَيَّهَلاَ إِنْ كُنْتَ ذَا هِمَّةٍ فَقَدْ**  \n*Maka marilah segera jika engkau memiliki keazaman yang tinggi, sesungguhnya,*  \n**حَدَا بِكَ حَادِي الشَّوْقِ فَاطْوِ المَرَاحِلاَ**  \n*Penyeru kerinduan telah mendendangkan lagunya buatmu, maka lipatlah jarak perjalanan!*  \n**وَلاَ تَنْتَظِرْ بِالسَّيْرِ رِفْقَةَ قَاعِدٍ**  \n*Dan janganlah engkau menunggu dalam perjalananmu teman yang duduk berpangku tangan,*  \n**وَدَعْهُ، فَإِنَّ العَزْمَ يَكْفِيكَ حَامِلاَ**  \n*Tinggalkanlah dia, kerana sesungguhnya keazaman yang bulat sudah mencukupi untuk menjulangmu!*",
             "Maka dia bangkit tersentak, meninggalkan setiap orang yang duduk berpangku tangan, lalu berhijrah bersama orang-orang yang berhijrah menuju kepada Allah...  \nDan Ibnu Taimiyah berkhutbah kepadanya seraya menerangkan jalan yang jelas:",
             "> *“Kemerdekaan yang sebenar adalah kemerdekaan hati, dan perhambaan yang sebenar adalah perhambaan hati.”* <span class=\"fn-ref\" data-fn-id=\"8\" role=\"button\" tabindex=\"0\" title=\"Ibnu Taimiyah, *Majmū&#39; Fatāwā*, jld. 10, hlm. 186.\">[8]</span>",
@@ -2692,7 +2692,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 6,
-              "text": "Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 39."
+              "text": "Muḥammad Iqbāl, *Dīwān al-Asrār wa al-Rumūz*, hlm. 39."
             },
             {
               "id": 7,
@@ -2721,10 +2721,10 @@ window.ALRAQAIQ_DATA = {
             "> *Maka inilah empat tempat; pada tiga daripadanya pengangkatan darjat adalah bagi orang-orang yang beriman, iaitu melalui ilmu yang bermanfaat dan amal soleh. Manakala yang keempat ialah pengangkatan darjat melalui jihad. Maka kembalilah seluruh pengangkatan darjat itu kepada ilmu dan jihad.”* <span class=\"fn-ref\" data-fn-id=\"13\" role=\"button\" tabindex=\"0\" title=\"Ibnu al-Qayyim, *Miftāḥ Dār al-Sa&#39;ādah*, jld. 1, hlm. 50.\">[13]</span>",
             "Dan engkau tidak akan sampai kepada ilmu ini dan jihad ini melainkan dengan adanya *himmah* (keazaman yang tinggi). Oleh sebab itu, himmah merupakan pintu masuknya; sesiapa yang memilikinya nescaya akan menjadi mudah baginya segala kesukaran, dan dia mampu mengembalikan umat ini kepada kehidupan walau setipis mana pun nilai-nilai keimanan yang tinggal padanya. Sebagaimana kata Iqbal:",
             "**هِمَمُ الأَحْرَارِ تُحْيِي الرِّمَمَا**  \n*Himmah orang-orang yang merdeka menghidupkan tulang-belulang yang reput,*  \n**نَفْخَةُ الأَبْرَارِ تُحْيِي الأُمَمَا**  \n*Tiupan semangat orang-orang yang berbakti menghidupkan kembali umat-umat!*",
-            "Dan sebaliknya beliau (Iqbal rahimahullah) menegaskan:",
+            "Dan sebaliknya beliau (Iqbal raḥimahullāh) menegaskan:",
             "**كُلُّ دَاءٍ فِي سُقُوطِ الهِمَمِ**  \n*Segala penyakit berpunca daripada kejatuhan dan kelumpuhan himmah.*",
             "Demikian jugalah urusan kaum muslimin tatkala ia menjadi sempit dan terhimpit pada hari ini; tiada yang mampu melapangkannya dan meluaskannya melainkan pemilik himmah yang tinggi semata-mata!",
-            "Oleh itu, antara ajaran dan pesanan Imam Hasan al-Banna ialah:",
+            "Oleh itu, antara ajaran dan pesanan Imam Ḥasan al-Bannā ialah:",
             "> *“Hendaklah engkau sentiasa menyertakan niat jihad dan cinta kepada syahid, serta bersiap sedia untuknya mengikut kadar kemampuanmu.”*  \n> *“Dan hendaklah engkau sentiasa menganggap dirimu sebagai seorang tentera di dalam berek yang sedang menanti arahan!”* <span class=\"fn-ref\" data-fn-id=\"14\" role=\"button\" tabindex=\"0\" title=\"Hasan al-Banna, *Risālah al-Ta&#39;ālīm* dlm. *Majmū&#39;ah Rasā&#39;il al-Imām*, hlm. 24.\">[14]</span>",
             "Sesungguhnya ia adalah suatu kefahaman yang hanya dapat difahami oleh sesiapa yang telah mengecapi erti keluhuran, dan ia terhijab daripada sesiapa yang hanya mencari keselamatan diri.",
             "**قُلْتُ لِلصَّقْرِ وَهْوَ فِي الجَوِّ عَالِ :**  \n*Aku berkata kepada sang helang tatkala ia terbang tinggi di angkasa:*  \n**اهْبِطِ الأَرْضَ فَالهَوَاءُ جَدِيبُ**  \n*“Turunlah ke bumi, kerana udara di atas sana kering tandus!”*  \n**قَالَ لِي الصَّقْرُ : فِي جَنَاحِي وَعَزْمِي**  \n*Sang helang menjawab kepadaku: “Pada kepakku dan keazamanku,*  \n**وَعِنَانِ السَّمَاءِ مَرْعًى خَصِيبُ** <span class=\"fn-ref\" data-fn-id=\"15\" role=\"button\" tabindex=\"0\" title=\"Abdul Wahhab &#39;Azzam, *Dīwān al-Mathānī*, hlm. 35.\">[15]</span>  \n*Serta di keluasan kaki langit terdapat padang ragut yang amat subur!”*",
@@ -2753,7 +2753,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 14,
-              "text": "Hasan al-Banna, *Risālah al-Ta'ālīm* dlm. *Majmū'ah Rasā'il al-Imām*, hlm. 24."
+              "text": "Ḥasan al-Bannā, *Risālah al-Ta'ālīm* dlm. *Majmū'ah Rasā'il al-Imām*, hlm. 24."
             },
             {
               "id": 15,
@@ -2769,7 +2769,7 @@ window.ALRAQAIQ_DATA = {
             "Allah Taala berfirman:",
             "﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ مَا لَكُمْ إِذَا قِيلَ لَكُمُ ٱنفِرُوا۟ فِى سَبِيلِ ٱللَّهِ ٱثَّاقَلْتُمْ إِلَى ٱلْأَرْضِ ۚ أَرَضِيتُم بِٱلْحَيَوٰةِ ٱلدُّنْيَا مِنَ ٱلْـَٔاخِرَةِ ۚ فَمَا مَتَـٰعُ ٱلْحَيَوٰةِ ٱلدُّنْيَا فِى ٱلْـَٔاخِرَةِ إِلَّا قَلِيلٌ﴾ <span class=\"fn-ref\" data-fn-id=\"16\" role=\"button\" tabindex=\"0\" title=\"Surah al-Tawbah, ayat 38.\">[16]</span>",
             "*“Wahai orang-orang yang beriman! Mengapa apabila dikatakan kepada kamu: 'Berangkatlah (untuk berperang) pada jalan Allah', kamu berasa berat dan condong ke bumi? Adakah kamu reda dengan kehidupan dunia berbanding akhirat? Padahal kenikmatan hidup dunia ini (jika dibandingkan dengan) akhirat hanyalah sedikit.”*",
-            "Sayid Qutb rahimahullah berkata:",
+            "Sayyid Quṭb raḥimahullāh berkata:",
             "> *“Ia adalah bebanan tarikan bumi, ketamakan bumi, dan gambaran-gambaran bumi. Bebanan takut terhadap keselamatan nyawa, takut kehilangan harta, dan takut kehilangan kelazatan, kemaslahatan, serta keseronokan. Bebanan ketenangan, kerehatan, dan kestabilan. Bebanan diri yang fana, ajal yang terbatas, dan matlamat jangka pendek yang dekat. Bebanan daging, darah, dan tanah debu. Ungkapan ini melontarkan seluruh bayangannya melalui alunan lafaznya: 'Ith-thāqaltum' — ini adalah qiraat Hafs, dan ia lebih mendalam gambarannya berbanding bacaan lain yang menyebut 'tathāqaltum' —. Melalui alunan sebutannya, ia menggambarkan sekujur tubuh yang rebah layu lagi berat; diangkat oleh orang-orang yang mengangkatnya dengan bersusah payah, lalu ia terlepas jatuh semula daripada pegangan mereka dalam keadaan berat terhempas. Dan ia melontarkannya melalui makna lafaznya 'berasa berat condong ke bumi' bersama segala daya tarikan gravitinya yang menarik kuat ke bawah serta melawan kepakan sayap roh dan pelepasan gelora kerinduan.*  \n> *Sesungguhnya keberangkatan untuk berjihad pada jalan Allah adalah pelepasan daripada belenggu bumi, pengangkatan darjat mengatasi bebanan daging dan darah, serta penzahiran makna keluhuran pada diri insan; mendominasikan unsur kerinduan yang bersayap di dalam dirinya mengatasi unsur ikatan dan keterpaksaan, serta menatap jauh ke arah keabadian yang membentang luas, dan kebebasan daripada kebinasaan yang terbatas:*",
             "﴿أَرَضِيتُم بِٱلْحَيَوٰةِ ٱلدُّنْيَا مِنَ ٱلْـَٔاخِرَةِ ۚ فَمَا مَتَـٰعُ ٱلْحَيَوٰةِ ٱلدُّنْيَا فِى ٱلْـَٔاخِرَةِ إِلَّا قَلِيلٌ﴾",
             "> *Dan tidaklah seseorang yang memiliki akidah kepada Allah itu keberatan untuk berangkat berjihad pada jalan-Nya melainkan pada akidahnya itu terdapat kecacatan, dan pada keimanan pemiliknya terdapat kelemahan. Oleh sebab itu Rasulullah SAW bersabda:*",
@@ -2779,7 +2779,7 @@ window.ALRAQAIQ_DATA = {
             "﴿إِلَّا تَنفِرُوا۟ يُعَذِّبْكُمْ عَذَابًا أَلِيمًۭا وَيَسْتَبْدِلْ قَوْمًا غَيْرَكُمْ وَلَا تَضُرُّوهُ شَيْـًۭٔا ۗ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌ﴾ <span class=\"fn-ref\" data-fn-id=\"17\" role=\"button\" tabindex=\"0\" title=\"Surah al-Tawbah, ayat 39.\">[17]</span>",
             "*“Jika kamu tidak berangkat (untuk berjuang), nescaya Allah akan menyeksa kamu dengan azab yang pedih dan Dia akan menggantikan kamu dengan kaum yang lain, dan kamu tidak akan dapat mendatangkan kemudaratan kepada-Nya sedikit pun. Dan Allah Maha Kuasa atas segala sesuatu.”*",
             "> *Seruan ini ditujukan kepada kaum tertentu pada peristiwa tertentu, namun ia bersifat umum dalam pengertiannya bagi setiap orang yang memiliki akidah kepada Allah. Dan azab yang mengancam mereka bukan sekadar azab akhirat semata-mata, bahkan ia adalah azab dunia; azab kehinaan yang menimpa orang-orang yang duduk berpangku tangan daripada jihad dan perjuangan, penguasaan musuh ke atas mereka, serta terhalangnya mereka daripada kebaikan dan penguasaan hasil bumi mereka oleh musuh-musuh mereka. Bersama semua itu, mereka akhirnya kehilangan nyawa dan harta berkali ganda lebih banyak daripada apa yang mereka korbankan dalam perjuangan dan jihad, dan mereka mempersembahkan di atas mazbah kehinaan berkali ganda daripada apa yang dituntut oleh kemuliaan sekiranya mereka menyerahkan tebusan pengorbanan untuknya!”* <span class=\"fn-ref\" data-fn-id=\"18\" role=\"button\" tabindex=\"0\" title=\"Sayid Qutb, *Fī Zhilāl al-Qur&#39;ān*, jld. 10, hlm. 223.\">[18]</span>",
-            "Oleh sebab itulah al-Maududi melihat pentingnya berterus-terang, lalu beliau memutuskan persoalan himmah ini dengan ungkapan-ungkapan yang disangka oleh pembaca sebagai ungkapan yang keras, di mana beliau berkata:",
+            "Oleh sebab itulah al-Mawdūdī melihat pentingnya berterus-terang, lalu beliau memutuskan persoalan himmah ini dengan ungkapan-ungkapan yang disangka oleh pembaca sebagai ungkapan yang keras, di mana beliau berkata:",
             "> *“Antara perkara yang amat mendukacitakan ialah bahawa mereka yang memiliki bahagian daripada kekuatan pemikiran dan jiwa daripada kualiti tertinggi dalam kalangan individu umat kita, sangat tergila-gila mengejar kenaikan pangkat keduniaan. Mereka berhempas-pulas kerananya siang dan malam, dan mereka tidak menerima tawaran di pasaran melainkan daripada pihak yang sanggup menawar dengan harga yang paling tinggi. Tahap keterikatan mereka dengan dakwah belum lagi sampai kepada tahap bersedia berkorban di jalannya dengan kepentingan-kepentingan peribadi mereka, bahkan belum bersedia mengorbankan sekadar kemungkinan faedah mereka sekalipun! Maka sekiranya kamu berharap — dengan bersandarkan kepada emosi pengorbanan yang dingin ini — untuk menewaskan musuh-musuh yang membuat kerosakan di bumi dalam peperangan ini, iaitu mereka yang mengorbankan jutaan wang pada setiap hari demi mencapai matlamat-matlamat mereka yang batil; maka harapan itu tidak lain hanyalah suatu kebodohan semata-mata!”* <span class=\"fn-ref\" data-fn-id=\"19\" role=\"button\" tabindex=\"0\" title=\"Al-Maududi, *Tadhkirah Du&#39;āt al-Islām*, hlm. 56.\">[19]</span>"
           ],
           "footnotes": [
@@ -2793,7 +2793,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 18,
-              "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 10, hlm. 223."
+              "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 10, hlm. 223."
             },
             {
               "id": 19,
@@ -2806,24 +2806,24 @@ window.ALRAQAIQ_DATA = {
           "id": "c12_s4",
           "title": "Selepas Itu...",
           "paragraphs": [
-            "Dan selepas itu...  \nSesungguhnya kami sentiasa membekalkanmu dengan himpunan kata-kata yang paling fasih dan bicara yang paling indah. Dan sesungguhnya ahli zuhud yang thiqah, Yahya bin Mu'adh rahimahullah, pernah berkata:",
+            "Dan selepas itu...  \nSesungguhnya kami sentiasa membekalkanmu dengan himpunan kata-kata yang paling fasih dan bicara yang paling indah. Dan sesungguhnya ahli zuhud yang thiqah, Yahya bin Mu'adh raḥimahullāh, pernah berkata:",
             "> *“Kalam yang baik itu adalah baik; dan yang lebih baik daripada kalam itu ialah maknanya; dan yang lebih baik daripada maknanya ialah mengamalkannya!”*",
             "Maka bangkitlah melaksanakannya, semoga Allah merahmatimu:",
             "**وَخَلِّ الهُوَيْنَا لِلضَّعِيفِ وَلاَ تَكُنْ**  \n*Tinggalkanlah sikap berlengah-lengah bagi orang yang lemah, dan janganlah engkau menjadi,*  \n**نَؤُومًا فَإِنَّ الحَزْمَ لَيْسَ بِنَائِمِ**  \n*Seorang yang kuat tidur, kerana sesungguhnya keazaman yang teguh itu tidak pernah tidur!*",
             "Dan inilah ketumbukan tentera kebenaran telah menghampirimu dalam perjalanannya dengan nasyid yang menggegar:",
             "**قَدْ نَهَضْنَا لِلْمَعَالِي وَمَضَى عَنَّا الجُمُودْ**  \n*Sesungguhnya kami telah bangkit menuju mercu keluhuran dan lenyaplah daripada kami segala kebekuan,*  \n**وَرَسمْنَاهَا خُطًى لِلْعِزِّ وَالنَّصْرِ تَقُودْ**  \n*Dan kami telah melakarkannya sebagai langkah-langkah yang memimpin kepada kemuliaan dan kemenangan.*  \n**فَتَقَدَّمْ يَا أَخَا الإِسْلاَمِ قَدْ سَارَ الجُنُودْ**  \n*Maka maralah ke hadapan wahai saudaraku seagama Islam, sesungguhnya para perajurit telah berarak mara,*  \n**وَمَضَوْا لِلْمَجْدِ إِنَّ المَجْدَ بِالعَزْمِ يَعُودْ** <span class=\"fn-ref\" data-fn-id=\"20\" role=\"button\" tabindex=\"0\" title=\"Walid al-A&#39;zami, *Aghānī al-Ma&#39;rakah*, hlm. 76.\">[20]</span>  \n*Dan mereka bergerak menuju kemuliaan, sesungguhnya kemuliaan itu hanya akan kembali dengan keazaman!*",
             "Seolah-olah engkau telah mendengar seruan ini, lalu engkau menyedari kelalaian dudukmu yang berpangku tangan, mencampakkan ke tepi usahamu mengejar kenaikan pangkat duniawi, serta meyakini bahawa rezeki itu pasti datang kepadamu tanpa perlu kepada keterlaluan usaha dan ketamakan.",
-            "Kemudian seolah-olah engkau telah mengambil tempatmu di dalam ketumbukan tentera yang sedang berarak itu, lalu engkau mula mendendangkan nasyid kepada mereka sebagai tanda baiah:",
+            "Kemudian seolah-olah engkau telah mengambil tempatmu di dalam ketumbukan tentera yang sedang berarak itu, lalu engkau mula mendendangkan nasyid kepada mereka sebagai tanda bay‘ah:",
             "**مَهْمَا عَتَا الأَقْزَامُ وَالأَعْبُدُ**  \n*Walau sezalim mana pun orang-orang kerdil dan hamba-hamba taghut melampaui batas,*  \n**وَلَوَّحُوا بِالقَيْدِ أَوْ هَدَّدُوا**  \n*Dan walau bagaimana sekalipun mereka mengacung belenggu atau mengugut,*  \n**عَنْ نُصْرَةِ الإِسْلاَمِ هَلْ أَقْعُدُ؟**  \n*Adakah patut aku duduk berpangku tangan daripada menolong Islam?*  \n**لاَ، سَوْفَ أَبْقَى دَائِمًا أَنْشُدُ**  \n*Tidak! Bahkan aku akan sentiasa terus mendendangkan nyanyian:*  \n**بِفَجْرِهِ لاَ بُدَّ يَأْتِي الغَدُ** <span class=\"fn-ref\" data-fn-id=\"21\" role=\"button\" tabindex=\"0\" title=\"Walid al-A&#39;zami, *Aghānī al-Ma&#39;rakah*, hlm. 106.  ---\">[21]</span>  \n*Bahawa bersama fajar kemenangan Islam, hari esok yang gemilang pasti akan menjelma!*"
           ],
           "footnotes": [
             {
               "id": 20,
-              "text": "Walid al-A'zami, *Aghānī al-Ma'rakah*, hlm. 76."
+              "text": "Walid al-A‘ẓamī, *Aghānī al-Ma'rakah*, hlm. 76."
             },
             {
               "id": 21,
-              "text": "Walid al-A'zami, *Aghānī al-Ma'rakah*, hlm. 106.  ---"
+              "text": "Walid al-A‘ẓamī, *Aghānī al-Ma'rakah*, hlm. 106.  ---"
             }
           ],
           "summary": "### *(Selepas Itu...)*\n\n* Da'i yang berjaya melepaskan diri daripada belenggu bumi akan merasai kelapangan jiwa yang luar biasa; langkahnya menjadi ringan dan kata-katanya memiliki wibawa yang menggetarkan musuh.\n\n    * 🔑 **Kunci Amal:** Akui segala kelemahan dan dosa di hadapan Allah dengan taubat nasuha tanpa cuba membela diri.\n---"
@@ -2836,15 +2836,15 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 2,
-          "text": "Mahmud Al Ja'far, *Ḥanīn ilā al-Fajr*, hlm. 140."
+          "text": "Mahmud Al Ja‘far, *Ḥanīn ilā al-Fajr*, hlm. 140."
         },
         {
           "id": 3,
-          "text": "Salahuddin Majid, majalah *al-Tarbiah al-Islāmiah*, jld. 5, hlm. 594."
+          "text": "Salahuddin Majid, majalah *al-Tarbiyah al-Islāmiah*, jld. 5, hlm. 594."
         },
         {
           "id": 4,
-          "text": "Abdul Qadir al-Kailani, *al-Fatḥ al-Rabbānī*, hlm. 298."
+          "text": "Abdul Qadir al-Kailānī, *al-Fatḥ al-Rabbānī*, hlm. 298."
         },
         {
           "id": 5,
@@ -2852,7 +2852,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 6,
-          "text": "Muhammad Iqbal, *Dīwān al-Asrār wa al-Rumūz*, hlm. 39."
+          "text": "Muḥammad Iqbāl, *Dīwān al-Asrār wa al-Rumūz*, hlm. 39."
         },
         {
           "id": 7,
@@ -2884,7 +2884,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 14,
-          "text": "Hasan al-Banna, *Risālah al-Ta'ālīm* dlm. *Majmū'ah Rasā'il al-Imām*, hlm. 24."
+          "text": "Ḥasan al-Bannā, *Risālah al-Ta'ālīm* dlm. *Majmū'ah Rasā'il al-Imām*, hlm. 24."
         },
         {
           "id": 15,
@@ -2900,7 +2900,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 18,
-          "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 10, hlm. 223."
+          "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 10, hlm. 223."
         },
         {
           "id": 19,
@@ -2908,14 +2908,14 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 20,
-          "text": "Walid al-A'zami, *Aghānī al-Ma'rakah*, hlm. 76."
+          "text": "Walid al-A‘ẓamī, *Aghānī al-Ma'rakah*, hlm. 76."
         },
         {
           "id": 21,
-          "text": "Walid al-A'zami, *Aghānī al-Ma'rakah*, hlm. 106.  ---"
+          "text": "Walid al-A‘ẓamī, *Aghānī al-Ma'rakah*, hlm. 106.  ---"
         }
       ],
-      "summary": "BAB 10: TIDAK.. WAHAI BELENGGU-BELENGGU BUMI!\n### *(Lā.. Yā Quyūd al-Arḍ - لاَ.. يَا قُيُودَ الأَرْضِ)*\n\n* **Ringkasan Am Bab 10:**\n  Bab ini merupakan jeritan pembebasan daripada \"belenggu-belenggu bumi\" (*quyūd al-arḍ*) — iaitu harta benda, kemewahan kediaman, jawatan berprestij, sanjungan keluarga, dan ketakutan kehilangan rezeki. Syeikh al-Rasyid menyeru para pemuda dakwah agar memutuskan belenggu ini sebelum ia mengikat leher mereka dan mengheret mereka ke lembah pengkhianatan haraki.\n\n* **Intisari Subtajuk:**\n  * **• Menolak Keluhan Pasif dan Menyahut Seruan Himmah:**\n    * Membongkar hakikat bahawa kesedihan dan rintihan pasif melihat kemunduran umat langsung tidak memberi manfaat jika tidak diiringi dengan tindakan pembetulan (*istidrāk*). Menyahut seruan Syeikh Abdul Qadir al-Kailani agar bangkit melangkah bersama para pemilik himmah yang tinggi.\n    * 🔑 **Kunci Amal:** Tolak keluhan malas dan sahut seruan jihad serta himmah tinggi untuk mengangkat martabat ummah.\n  * **• Memecahkan Belenggu Syahwat dan Tarikan Kerehatan:**\n    * Mendedahkan muslihat nafsu yang memanjakan diri dengan kerehatan, tuntutan anak isteri, dan kemewahan yang mengikat jiwa. Da'i sejati membebaskan hatinya daripada belenggu syahwat dan bersedia menempuh jalan pengorbanan tanpa rasa takut.\n    * 🔑 **Kunci Amal:** Pecahkan rantai syahwat dan tarikan tilam empuk demi menyahut panggilan pengorbanan di medan amal.\n  * **• Kemuliaan Darjat Melalui Ilmu, Jihad, dan Cita-Cita Helang:**\n    * Mengupas empat ayat al-Quran tentang pengangkatan darjat (*al-darajāt al-'ulā*) yang berpaksi kepada ilmu dan jihad. Membina cita-cita tinggi ibarat burung helang yang menolak untuk turun ke tanah tandus, serta menghayati wasiat ketenteraan Imam Hasan al-Banna.\n    * 🔑 **Kunci Amal:** Terbanglah tinggi laksana burung helang dengan sayap ilmu dan jihad, jangan biarkan dirimu terperangkap mematuk bangkai duniawi.\n  * **• Mengutamakan Akhirat daripada Harta dan Keselesaan:**\n    * Memaparkan teladan Mus'ab bin Umair RA yang meninggalkan kekayaan Makkah demi memeluk Islam, serta para sahabat yang menjual perniagaan mereka demi membeli syurga.\n    * 🔑 **Kunci Amal:** Amalkan sifat itsar dengan mendahulukan keperluan saudara melebihi diri sendiri demi mengharap keredaan Allah.\n  * **• Selepas Itu...:**\n    * Da'i yang berjaya melepaskan diri daripada belenggu bumi akan merasai kelapangan jiwa yang luar biasa; langkahnya menjadi ringan dan kata-katanya memiliki wibawa yang menggetarkan musuh.\n\n    * 🔑 **Kunci Amal:** Akui segala kelemahan dan dosa di hadapan Allah dengan taubat nasuha tanpa cuba membela diri.\n---"
+      "summary": "BAB 10: TIDAK.. WAHAI BELENGGU-BELENGGU BUMI!\n### *(Lā.. Yā Quyūd al-Arḍ - لاَ.. يَا قُيُودَ الأَرْضِ)*\n\n* **Ringkasan Am Bab 10:**\n  Bab ini merupakan jeritan pembebasan daripada \"belenggu-belenggu bumi\" (*quyūd al-arḍ*) — iaitu harta benda, kemewahan kediaman, jawatan berprestij, sanjungan keluarga, dan ketakutan kehilangan rezeki. Syeikh al-Rāsyid menyeru para pemuda dakwah agar memutuskan belenggu ini sebelum ia mengikat leher mereka dan mengheret mereka ke lembah pengkhianatan haraki.\n\n* **Intisari Subtajuk:**\n  * **• Menolak Keluhan Pasif dan Menyahut Seruan Himmah:**\n    * Membongkar hakikat bahawa kesedihan dan rintihan pasif melihat kemunduran umat langsung tidak memberi manfaat jika tidak diiringi dengan tindakan pembetulan (*istidrāk*). Menyahut seruan Syeikh Abdul Qadir al-Kailānī agar bangkit melangkah bersama para pemilik himmah yang tinggi.\n    * 🔑 **Kunci Amal:** Tolak keluhan malas dan sahut seruan jihad serta himmah tinggi untuk mengangkat martabat ummah.\n  * **• Memecahkan Belenggu Syahwat dan Tarikan Kerehatan:**\n    * Mendedahkan muslihat nafsu yang memanjakan diri dengan kerehatan, tuntutan anak isteri, dan kemewahan yang mengikat jiwa. Da‘i sejati membebaskan hatinya daripada belenggu syahwat dan bersedia menempuh jalan pengorbanan tanpa rasa takut.\n    * 🔑 **Kunci Amal:** Pecahkan rantai syahwat dan tarikan tilam empuk demi menyahut panggilan pengorbanan di medan amal.\n  * **• Kemuliaan Darjat Melalui Ilmu, Jihad, dan Cita-Cita Helang:**\n    * Mengupas empat ayat al-Quran tentang pengangkatan darjat (*al-darajāt al-'ulā*) yang berpaksi kepada ilmu dan jihad. Membina cita-cita tinggi ibarat burung helang yang menolak untuk turun ke tanah tandus, serta menghayati wasiat ketenteraan Imam Ḥasan al-Bannā.\n    * 🔑 **Kunci Amal:** Terbanglah tinggi laksana burung helang dengan sayap ilmu dan jihad, jangan biarkan dirimu terperangkap mematuk bangkai duniawi.\n  * **• Mengutamakan Akhirat daripada Harta dan Keselesaan:**\n    * Memaparkan teladan Mus'ab bin Umair RA yang meninggalkan kekayaan Makkah demi memeluk Islam, serta para sahabat yang menjual perniagaan mereka demi membeli syurga.\n    * 🔑 **Kunci Amal:** Amalkan sifat itsar dengan mendahulukan keperluan saudara melebihi diri sendiri demi mengharap keredaan Allah.\n  * **• Selepas Itu...:**\n    * Da‘i yang berjaya melepaskan diri daripada belenggu bumi akan merasai kelapangan jiwa yang luar biasa; langkahnya menjadi ringan dan kata-katanya memiliki wibawa yang menggetarkan musuh.\n\n    * 🔑 **Kunci Amal:** Akui segala kelemahan dan dosa di hadapan Allah dengan taubat nasuha tanpa cuba membela diri.\n---"
     },
     {
       "id": 13,
@@ -2931,7 +2931,7 @@ window.ALRAQAIQ_DATA = {
           "title": "Pemisahan Prinsip dan Rukun Tasawur Islam",
           "paragraphs": [
             "Sesungguhnya seorang Muslim yang diseru untuk berjalan bersama keazaman yang tinggi (*al-himam al-'āliyah*), lalu dia bangkit tersentak, melepaskan diri daripada belenggu-belenggu tarikan bumi, dan terbang melayang dengan sayap kemuliaan (*'izzah*): dia adalah seorang Muslim yang sewajarnya menyempurnakan kebangkitannya itu dengan langkah pemisahan prinsip (*tamayyuz*) yang jelas dan nyata.",
-            "Atau sebagaimana yang diungkapkan oleh Sayid Qutb rahimahullah:",
+            "Atau sebagaimana yang diungkapkan oleh Sayyid Quṭb raḥimahullāh:",
             "> *“Sesungguhnya langkah pertama di jalan ini ialah manhaj ini mestilah berbeza dan unik, para pendukungnya tidak menerima sebarang bimbingan dan arahan daripada jahiliah yang melanda di sekeliling mereka; agar manhaj ini kekal bersih dan murni, sehinggalah Allah mengizinkan kepimpinannya ke atas umat manusia sekali lagi.”* <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"Sayid Qutb, *Fī Zhilāl al-Qur&#39;ān*, jld. 4, hlm. 21.\">[1]</span>",
             "Hal ini bererti tertegaknya pemisahan (*mufāṣalah*) dari segi perasaan dan pemikiran di dalam hati sanubari seorang Muslim. Di dalamnya terpisah penentuan Islam yang jelas bagi tiga pengertian penting yang membentuk setiap manhaj, iaitu: makna tanah air (*al-waṭan*), makna pemerintah (*al-ḥākim*), dan makna perlembagaan (*al-dustūr*), daripada tafsiran-tafsiran jahiliah yang mutlak serta perbezaan ijtihad akal fikiran manusia yang lahir selepasnya.",
             "Sesungguhnya umat Islam telah ditentukan rukun pembentukannya oleh Allah Taala, dan Dia menjadikan:",
@@ -2940,21 +2940,21 @@ window.ALRAQAIQ_DATA = {
             "﴿فَٱدْعُوا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ وَلَوْ كَرِهَ ٱلْكَـٰفِرُونَ﴾",
             "*“Oleh itu, sembahlah Allah dengan mengikhlaskan ibadah kepada-Nya, sekalipun orang-orang kafir tidak menyukainya.”*",
             "> *“Dan orang-orang kafir tidak akan sesekali reda kepada orang-orang beriman yang memurnikan agama mereka untuk Allah semata-mata serta menyembah-Nya tanpa menyekutukan-Nya dengan sesuatu yang lain. Langsung tiada harapan bahawa mereka akan meredai perkara ini walau bagaimana sekalipun orang beriman berlembut dengan mereka, berdamai dengan mereka, ataupun mencari keredaan mereka melalui pelbagai pendekatan.*  \n> *Oleh itu, biarlah orang-orang beriman meneruskan matlamat dan haluan mereka; menyembah Tuhan mereka Yang Maha Esa, mengikhlaskan akidah mereka untuk-Nya, dan membersihkan hati mereka bagi-Nya. Janganlah mereka mempedulikan sama ada orang-orang kafir itu reda ataupun murka, kerana mereka sememangnya tidak akan pernah reda selama-lamanya!”* <span class=\"fn-ref\" data-fn-id=\"3\" role=\"button\" tabindex=\"0\" title=\"Sayid Qutb, *Fī Zhilāl al-Qur&#39;ān*, jld. 24, hlm. 60.\">[3]</span>",
-            "Selagi mana kesimpulan ini adalah suatu ketetapan yang pasti — bahawa orang-orang kafir tidak akan pernah reda kepada orang-orang beriman — maka hendaklah para da'i menempuh mukadimah yang serasi dengannya, iaitu mukadimah yang membalas penolakan kufur dan kedegilannya terhadap iman.",
+            "Selagi mana kesimpulan ini adalah suatu ketetapan yang pasti — bahawa orang-orang kafir tidak akan pernah reda kepada orang-orang beriman — maka hendaklah para da‘i menempuh mukadimah yang serasi dengannya, iaitu mukadimah yang membalas penolakan kufur dan kedegilannya terhadap iman.",
             "Dan tindak balas ini tidak lain hanyalah penzahiran perbezaan prinsip (*al-tamayyuz*) dan pemisahan (*al-infiṣāl*) daripadanya."
           ],
           "footnotes": [
             {
               "id": 1,
-              "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 4, hlm. 21."
+              "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 4, hlm. 21."
             },
             {
               "id": 2,
-              "text": "Sayid Qutb, *Ma'ālim fī al-Ṭarīq*, hlm. 146."
+              "text": "Sayyid Quṭb, *Ma'ālim fī al-Ṭarīq*, hlm. 146."
             },
             {
               "id": 3,
-              "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 24, hlm. 60."
+              "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 24, hlm. 60."
             }
           ],
           "summary": "### *(Pemisahan Prinsip dan Rukun Tasawur Islam)*\n\n* Jiwa yang bangkit dengan keazaman tinggi (*al-himam al-'āliyah*) menyempurnakan kebangkitannya dengan pemisahan prinsip (*tamayyuz*).\n    * Empat rukun tasawur Sayid Qutb: Kewarganegaraan = akidah, Tanah air = Dar al-Islam, Pemerintah = Allah, Perlembagaan = al-Quran; bersih daripada syirik bangsa, kaum, dan tanah air.\n    * Surah Ghafir: 14 menegaskan tiada titik pertemuan antara iman dan kufur, menuntut da'i berpegang teguh tanpa mengharapkan keredaan orang kafir.\n    * 🔑 **Kunci Amal:** Pertahankan ketulenan tasawur Islam tanpa mencampur-adukkan hakikat iman dengan fahaman sesat moden."
@@ -2995,11 +2995,11 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 5,
-              "text": "Sayid Qutb, *Ma'ālim fī al-Ṭarīq*, hlm. 9."
+              "text": "Sayyid Quṭb, *Ma'ālim fī al-Ṭarīq*, hlm. 9."
             },
             {
               "id": 6,
-              "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 9, hlm. 280."
+              "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 9, hlm. 280."
             }
           ],
           "summary": "### *(Barisan Pelopor dan Hakikat Pembebasan Syahadah)*\n\n* Barisan pelopor (*ṭalī'ah islāmiah*) yang mengamalkan pemisahan prinsip di satu pihak dan pergaulan dakwah di pihak yang lain.\n    * Hakikat syahadah adalah tindakan melepaskan diri (*al-inkhilā'*) daripada nilai, kepimpinan, dan perlembagaan jahiliah menuju kesetiaan mutlak kepada jemaah Islam.\n    * Madinah menjadi mercu tanda bercahaya dan pelindung bagi jiwa yang mencari kebenaran.\n    * 🔑 **Kunci Amal:** Hayati kalimah Tauhid sebagai pembebasan mutlak daripada perhambaan kepada sesama manusia menuju perhambaan hanya kepada Allah."
@@ -3010,7 +3010,7 @@ window.ALRAQAIQ_DATA = {
           "paragraphs": [
             "Kemudian apabila masyarakat Islam semakin meluas, beroleh kemenangan, dan seluruh Semenanjung tunduk patuh kepada agama Allah: keperluan untuk memisahkan diri daripada sisa-sisa jahiliah tetap berterusan, iaitu sisa-sisa yang terjelma dalam bentuk kemunafikan dan dorongan mengikut hawa nafsu.",
             "Ia adalah pemisahan kedua yang turut menjadi suatu kewajipan. Sebagaimana pemisahan pertama dahulu telah berjaya mewujudkan kemuliaan iman dalam jiwa orang-orang yang berpegang teguh dengannya serta menjadikan Madinah sebagai mercu tanda tempat berteduhnya orang yang mencari kebenaran; maka pemisahan kedua ini amat perlu bagi memelihara ketulenan sistem negara Islam yang menjaga ciri-ciri pemerintahan, kefahaman, tarbiah, dan pembukaannya.",
-            "Daripada sinilah Umar bin al-Khattab RA menyeru kepada pemisahan kedua ini melalui ungkapan yang padat lagi memukau, seraya berkata:",
+            "Daripada sinilah Umar bin al-Khaṭṭāb RA menyeru kepada pemisahan kedua ini melalui ungkapan yang padat lagi memukau, seraya berkata:",
             "> *“Sesungguhnya Allah memiliki hamba-hamba yang mematikan kebatilan dengan meninggalkannya (*hajrihi*), dan menghidupkan kebenaran dengan menyebutnya!”* <span class=\"fn-ref\" data-fn-id=\"7\" role=\"button\" tabindex=\"0\" title=\"Abu Yusuf, *Kitāb al-Kharāj*, hlm. 13.\">[7]</span>",
             "Beliau telah menggunakan perkataan *al-hajr* (meninggalkan/memulaukan) bagi menunjukkan makna pemisahan (*al-mufāṣalah*) yang kita maksudkan.",
             "Hal ini bererti bahawa unsur kemunafikan dan dorongan mengikut hawa nafsu, setiap kali ia bertambah di dalam masyarakat, maka semakin bertambahlah keperluan kepada jenis pemisahan kedua ini secara berkadar terus. Tujuannya adalah agar kebatilan itu kekal sebagai kebatilan yang ditunjuk dengan jari tuduhan; dan agar peredaran zaman tidak mengubahnya menjadi suatu kebenaran palsu dalam minda orang-orang yang tidak celik, lalu kepalsuannya diterima dan manusia melupakan kebengkokannya, serta agar jiwa-jiwa tidak menganggapnya biasa apabila masa telah berlalu panjang."
@@ -3025,10 +3025,10 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": "c13_s4",
-          "title": "Da'i sebagai Model Teladan yang Merdeka",
+          "title": "Da‘i sebagai Model Teladan yang Merdeka",
           "paragraphs": [
-            "Oleh yang demikian, dakwah Islam pada hari ini — dalam menghadapi pertambahan kemunafikan, kefasikan, dan pengikut hawa nafsu di dalam masyarakat masa kini — tidak dapat tidak mesti menegakkan pemisahan ini dan penzahiran perbezaan prinsip ini secara jelas dan terang-terangan. Ini penting agar gambaran Islam itu kekal cemerlang dan nyata pada gilirannya; dapat dilihat oleh sesiapa yang ingin memerhatikannya dalam kalangan mereka yang disuntik semangatnya oleh kata-kata para da'i untuk meneroka dimensi gambaran ini, mencarinya, dan menatap teladan praktikalnya.",
-            "Hakikatnya, sekalipun para da'i pada kurun ini ketiadaan gambaran pemerintahan Islam yang layak dijadikan contoh bagi pelaksanaan Islam, namun contoh teladan ini boleh terjelma pada beberapa orang individu dalam kalangan para pendakwah. Di dalam diri merekalah terserlah makna-makna Islam yang hakiki; mereka meraih sebahagian daripada kewibawaannya, dan mencapai puncak ketinggian dalam keimanan, *tajarrud* (keikhlasan total), serta pelaksanaan Sunnah Nabawiyah yang mulia.",
+            "Oleh yang demikian, dakwah Islam pada hari ini — dalam menghadapi pertambahan kemunafikan, kefasikan, dan pengikut hawa nafsu di dalam masyarakat masa kini — tidak dapat tidak mesti menegakkan pemisahan ini dan penzahiran perbezaan prinsip ini secara jelas dan terang-terangan. Ini penting agar gambaran Islam itu kekal cemerlang dan nyata pada gilirannya; dapat dilihat oleh sesiapa yang ingin memerhatikannya dalam kalangan mereka yang disuntik semangatnya oleh kata-kata para da‘i untuk meneroka dimensi gambaran ini, mencarinya, dan menatap teladan praktikalnya.",
+            "Hakikatnya, sekalipun para da‘i pada kurun ini ketiadaan gambaran pemerintahan Islam yang layak dijadikan contoh bagi pelaksanaan Islam, namun contoh teladan ini boleh terjelma pada beberapa orang individu dalam kalangan para pendakwah. Di dalam diri merekalah terserlah makna-makna Islam yang hakiki; mereka meraih sebahagian daripada kewibawaannya, dan mencapai puncak ketinggian dalam keimanan, *tajarrud* (keikhlasan total), serta pelaksanaan Sunnah Nabawiyah yang mulia.",
             "Dan inilah makna *qudwah* (teladan) dalam bentuknya yang murni.",
             "Sesungguhnya kewujudan teladan Islam (*al-qudwah al-islāmiah*) bererti wujudnya suatu peribadi yang apabila seseorang memandangnya, dia menyedari bahawa individu itu bebas merdeka dalam pemikirannya, akidahnya, diamnya, dan gerak-gerinya daripada apa yang ada di sekelilingnya dan daripada orang-orang di sekitarnya. Dia terpisah daripada mereka; pandangan mata dapat mengenal pasti perbezaannya sebelum berurusan dengannya, melalui ketenangan, kehebatan, dan ketegasan yang terpancar pada wajahnya, yang Allah kehendaki untuk dimiliki secara khusus oleh seorang Muslim dan bukan selainnya. Dengan itu, dia menggantikan ketiadaan gambaran pemerintahan Islam tersebut, menjadi bukti nyata bahawa Islam berupaya melahirkan model-model kemanusiaan yang luhur seumpama ini; atau lebih tepat lagi: menjadi bukti bahawa model-model sedemikian tidak mungkin dihasilkan melainkan oleh Islam semata-mata."
           ],
@@ -3039,23 +3039,23 @@ window.ALRAQAIQ_DATA = {
           "id": "c13_s5",
           "title": "Izzah Seorang Mukmin Berdepan Penguasa Dunia",
           "paragraphs": [
-            "Abu al-Qasim al-Junaid rahimahullah mengungkapkan pemisahan teladan Islam ini dengan ungkapan: *“Kemerdekaan daripada segala sesuatu selain Allah”* (*al-ḥurriyah 'ammā siwā Allāh*); iaitu tiada antara dirinya dengan apa jua selain Allah sebarang ikatan, belenggu, keturunan, kecenderungan, mahupun keinginan nafsu. Bahkan ia adalah kemerdekaan dengan pengertian yang difahami oleh setiap insan yang berjiwa merdeka, seraya beliau berkata:",
+            "Abu al-Qasim al-Junayd raḥimahullāh mengungkapkan pemisahan teladan Islam ini dengan ungkapan: *“Kemerdekaan daripada segala sesuatu selain Allah”* (*al-ḥurriyah 'ammā siwā Allāh*); iaitu tiada antara dirinya dengan apa jua selain Allah sebarang ikatan, belenggu, keturunan, kecenderungan, mahupun keinginan nafsu. Bahkan ia adalah kemerdekaan dengan pengertian yang difahami oleh setiap insan yang berjiwa merdeka, seraya beliau berkata:",
             "> *“Seseorang hamba itu tidak akan menjadi hamba yang sebenar (kepada Allah) sehinggalah dia merdeka daripada segala sesuatu selain Allah Taala!”* <span class=\"fn-ref\" data-fn-id=\"8\" role=\"button\" tabindex=\"0\" title=\"Ibnu Taimiyah, *Majmū&#39; Fatāwā*, jld. 10, hlm. 598.\">[8]</span>",
             "Beliau mengungkapkan pemisahan ini sekali lagi sebagai *“penghambaan orang-orang yang merdeka”* (*'ubūdiyah al-aḥrār*) atau *“kemerdekaan para hamba”* (*ḥurriyah al-'abīd*). Lalu beliau merumuskan sebaris ayat yang amat indah dan bernilai tinggi yang menyamai sepuluh jilid kitab, seraya berkata:",
             "> *“Sesungguhnya engkau tidak akan sampai kepada kemerdekaan yang hakiki selagi mana pada dirimu masih berbaki hakikat penghambaan kepada selain-Nya!”*",
-            "Oleh kerana seluruh intipati Islam adalah penghambaan diri kepada Allah Taala semata-mata, maka seorang hamba yang sempurna penghambaannya — yang dinamakan oleh al-Junaid — dialah satu-satunya insan yang benar-benar merdeka di alam wujud ini, berbeza dengan orang-orang selainnya yang menjadi tawanan syahwat dan tawanan ijtihad akal fikiran manusia yang serba cetek.",
-            "Ungkapan yang indah ini diwarisi oleh al-Junaid daripada sebaik-baik tokoh ahli zuhud dan ahli ibadah: al-Fudhail bin 'Iyadh rahimahullah. Al-Fudhail telah menonjolkan — sebagai timbal balik kepada kemerdekaan daripada selain Allah — kewajipan seorang Muslim dalam memurnikan kepatuhan ketuhanan (*al-rabbāniyah*) hanya untuk Allah semata-mata, serta mencampakkan segala ketuanan makhluk yang cuba dipaksakan ke atasnya dengan bayaran kebendaan, mahupun melalui kekerasan dan paksaan. Al-Fudhail berkata:",
+            "Oleh kerana seluruh intipati Islam adalah penghambaan diri kepada Allah Taala semata-mata, maka seorang hamba yang sempurna penghambaannya — yang dinamakan oleh al-Junayd — dialah satu-satunya insan yang benar-benar merdeka di alam wujud ini, berbeza dengan orang-orang selainnya yang menjadi tawanan syahwat dan tawanan ijtihad akal fikiran manusia yang serba cetek.",
+            "Ungkapan yang indah ini diwarisi oleh al-Junayd daripada sebaik-baik tokoh ahli zuhud dan ahli ibadah: al-Fuḍayl bin 'Iyadh raḥimahullāh. Al-Fudhail telah menonjolkan — sebagai timbal balik kepada kemerdekaan daripada selain Allah — kewajipan seorang Muslim dalam memurnikan kepatuhan ketuhanan (*al-rabbāniyah*) hanya untuk Allah semata-mata, serta mencampakkan segala ketuanan makhluk yang cuba dipaksakan ke atasnya dengan bayaran kebendaan, mahupun melalui kekerasan dan paksaan. Al-Fudhail berkata:",
             "> *“Demi Allah! Belum benar-benar jujur penghambaan diri seseorang kepada Allah sekiranya masih ada bagi salah seorang daripada makhluk ini hak ketuanan ke atas dirinya!”* <span class=\"fn-ref\" data-fn-id=\"9\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*, jld. 10, hlm. 599.\">[9]</span>",
             "Maka seorang Muslim memurnikan ibadah hanya untuk Allah semata-mata. Dan pemurnian ibadah ini menuntutnya untuk mengisytiharkan secara tegas dan jelas pembebasan dirinya (*barā'ah*) daripada apa yang disembah oleh orang lain dan daripada apa yang mereka ciptakan sebagai syariat untuk diri mereka sendiri. Dia melaungkan perkara itu dengan memisahkan prinsip; sebagaimana Nabi Allah Hud AS memisahkan prinsip daripada kaumnya melalui firman-Nya:",
             "﴿إِنِّىٓ أُشْهِدُ ٱللَّهَ وَٱشْهَدُوٓا۟ أَنِّى بَرِىٓءٌۭ مِّمَّا تُشْرِكُونَ ۝ مِن دُونِهِۦ ۖ فَكِيدُونِى جَمِيعًۭا ثُمَّ لَا تُنظِرُونِ ۝ إِنِّى تَوَكَّلْتُ عَلَى ٱللَّهِ رَبِّى وَرَبِّكُم ۚ مَّا مِن دَآبَّةٍ إِلَّا هُوَ ءَاخِذٌۢ بِنَاصِيَتِهَآ ۚ إِنَّ رَبِّى عَلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ ۝ فَإِن تَوَلَّوْا۟ فَقَدْ أَبْلَغْتُكُم مَّآ أُرْسِلْتُ بِهِۦٓ إِلَيْكُمْ ۚ وَيَسْتَخْلِفُ رَبِّى قَوْمًا غَيْرَكُمْ وَلَا تَضُرُّونَهُۥ شَيْـًٔا ۚ إِنَّ رَبِّى عَلَىٰ كُلِّ شَىْءٍ حَفِيظٌۭ﴾ <span class=\"fn-ref\" data-fn-id=\"10\" role=\"button\" tabindex=\"0\" title=\"Surah Hūd, ayat 54–57.\">[10]</span>",
             "*“Sesungguhnya aku menjadikan Allah sebagai saksiku, dan saksikanlah oleh kamu bahawa sesungguhnya aku berlepas diri daripada apa yang kamu sekutukan, selain daripada Allah. Oleh itu, jalankanlah rancangan jahat kamu semua terhadapku, dan janganlah kamu tangguh-tangguhkannya lagi. Sesungguhnya aku bertawakal kepada Allah, Tuhanku dan Tuhan kamu! Tiada satu pun makhluk yang bernyawa di bumi ini melainkan Dialah yang memegang ubun-ubunnya. Sesungguhnya Tuhanku berada di atas jalan yang lurus. Jika kamu berpaling, maka sesungguhnya aku telah menyampaikan kepada kamu apa yang diutuskan dengannya kepadaku, dan Tuhanku akan menggantikan kamu dengan kaum yang lain, sedang kamu tidak dapat mendatangkan kemudaratan kepada-Nya sedikit pun. Sesungguhnya Tuhanku Maha Memelihara segala sesuatu.”*",
-            "Sayid Qutb rahimahullah menghuraikan:",
+            "Sayyid Quṭb raḥimahullāh menghuraikan:",
             "> *“Ia adalah kebangkitan melepaskan diri daripada kaumnya — sedangkan baginda dahulunya sebahagian daripada mereka dan saudara mereka —; kebangkitan rasa takut untuk terus kekal bersama mereka tatkala mereka menempuh jalan selain jalan Allah; dan kebangkitan pemisahan prinsip (*al-mufāṣalah*) antara dua kelompok yang tidak mungkin bertemu di atas sebarang pertalian, setelah terputusnya pertalian akidah antara kedua-duanya.*  \n> *Baginda mempersaksikan Allah Tuhannya atas pelepasan dirinya daripada kaumnya yang sesat dan pemisahannya daripada mereka; dan baginda turut mempersaksikan mereka sendiri secara bersemuka atas pelepasan dirinya ini, agar tidak berbaki sedikit pun kesamaran dalam diri mereka mengenai kebenciannya dan ketakutannya untuk tergolong bersama mereka.*  \n> *Semua itu dilakukannya bersama kemuliaan dan keluhuran iman, serta bersama keyakinan dan ketenangan iman yang padu!*  \n> *Sesungguhnya seseorang pasti berasa kagum terhadap seorang lelaki yang berdiri sendirian berhadapan dengan kaum yang kasar, bengis, dan jahil; yang kejahilan mereka mencapai tahap mempercayai bahawa sembahan-sembahan palsu ini boleh merasuk seseorang lalu meracau, dan mereka melihat seruan kepada Allah Yang Maha Esa sebagai igauan akibat rasukan! Seseorang pasti kagum melihat seorang lelaki menghadapi kaum yang begitu yakin dengan tuhan-tuhan palsu mereka, lalu dia membongkar kebodohan akidah mereka, membedil mereka dengannya, mencela mereka, kemudian membangkitkan kemarahan mereka melalui cabaran terbuka tanpa meminta sebarang tempoh untuk bersiap sedia dan tanpa membiarkan mereka bertenang agar reda kemarahan mereka.*  \n> *Seseorang sememangnya kagum terhadap seorang lelaki tunggal yang merempuh kaum yang bengis ini; namun kehairanan itu akan hilang tatkala seseorang merenungi faktor dan sebab-sebabnya.*  \n> *Sesungguhnya ia adalah keimanan, keyakinan, dan ketenangan jiwa! Keimanan kepada Allah, keyakinan terhadap janji-Nya, dan ketenangan terhadap pertolongan-Nya. Keimanan yang menyerap ke dalam sanubari, sehinggakan janji kemenangan Allah menjadi hakikat yang dapat dirasai di dalam hati ini tanpa ada keraguan sedikit pun walau sekelip mata; kerana janji itu memenuhi kedua-dua belah tangannya dan memenuhi hatinya yang berada di dadanya. Ia bukanlah sekadar janji untuk masa hadapan di alam ghaib, bahkan ia adalah hakikat semasa yang disaksikan oleh mata dan dihayati oleh hati:*",
             "«ان ربي على صراط مستقيم»",
             "*Ia adalah lambang kekuatan, istiqamah, dan keazaman.*  \n*Dan melalui kalimah-kalimah yang tegas dan tuntas ini, kita memahami rahsia keluhuran (*al-isti'lā'*) tersebut dan rahsia cabaran tersebut. Ia melakarkan gambaran hakikat yang ditemui oleh Nabi Allah Hud AS di dalam dirinya daripada Tuhannya; baginda mendapati hakikat ini begitu jelas, bahawa Tuhannya dan Tuhan seluruh makhluk Maha Perkasa lagi Maha Menguasai: 'Tiada satu pun makhluk bernyawa melainkan Dialah yang memegang ubun-ubunnya'. Dan orang-orang yang bengis serta gagah daripada kaumnya itu tidak lain hanyalah sebahagian daripada binatang melata yang dipegang ubun-ubunnya oleh Tuhannya dan ditundukkan dengan kekuasaan-Nya secara mutlak. Maka apakah yang perlu ditakutkan daripada binatang melata ini, dan mengapakah perlu dipedulikan mereka, sedangkan mereka tidak mampu menguasainya — sekiranya mereka diberi kuasa — melainkan dengan izin Tuhannya semata-mata? Dan mengapakah baginda perlu kekal bersama mereka sedangkan jalan hidupnya telah berbeza daripada jalan mereka?*  \n*Sesungguhnya hakikat ini yang ditemui oleh seorang pendukung dakwah di dalam dirinya tidak meninggalkan sebarang ruang keraguan di hatinya terhadap kesudahan urusannya, dan tiada ruang untuk teragak-agak daripada meneruskan perjalanannya.*  \n*Ia adalah hakikat ketuhanan (*al-ulūhiyah*) sebagaimana ia terpancar di dalam hati saf mukminin yang terpilih selama-lamanya!”* <span class=\"fn-ref\" data-fn-id=\"11\" role=\"button\" tabindex=\"0\" title=\"Sayid Qutb, *Fī Zhilāl al-Qur&#39;ān*, jld. 12, hlm. 97–98.\">[11]</span>",
-            "Imam Hasan al-Banna rahimahullah turut memahami teori pemisahan prinsip ini, lalu beliau menyeru kepada kewajipan mendidik generasi muda mengikut makna-maknanya, dan menerangkan bahawa masa depan Islam bergantung kepada:",
+            "Imam Ḥasan al-Bannā raḥimahullāh turut memahami teori pemisahan prinsip ini, lalu beliau menyeru kepada kewajipan mendidik generasi muda mengikut makna-maknanya, dan menerangkan bahawa masa depan Islam bergantung kepada:",
             "> *“Generasi baharu ini; maka perelokkanlah seruan dakwah kepadanya, bersungguh-sungguhlah dalam membentuk keperibadiannya, ajarkanlah kepadanya kemerdekaan jiwa dan hati, kemerdekaan pemikiran dan akal, serta kemerdekaan jihad dan amal. Penuhilah rohnya yang bersemangat dengan keagungan Islam dan keindahan al-Quran, serta gemblenglah dia di bawah panji Muhammad dan benderanya; nescaya tidak lama lagi kamu akan melihat daripadanya seorang pemerintah Muslim yang bermujahadah melawan nafsunya dan membahagiakan orang lain!”* <span class=\"fn-ref\" data-fn-id=\"12\" role=\"button\" tabindex=\"0\" title=\"Hasan al-Banna, *Taḥta Rāyah al-Qur&#39;ān* dlm. *Majmū&#39;ah Rasā&#39;il al-Imām*, hlm. 319, 321.\">[12]</span>",
-            "Beliau telah mengungkapkan pemisahan prinsip ini dengan istilah *kemerdekaan/kebebasan* (*al-istiqlāl*), sebagaimana Umar bin al-Khattab RA mengungkapkannya dengan istilah *pemulauan* (*al-hajr*)."
+            "Beliau telah mengungkapkan pemisahan prinsip ini dengan istilah *kemerdekaan/kebebasan* (*al-istiqlāl*), sebagaimana Umar bin al-Khaṭṭāb RA mengungkapkannya dengan istilah *pemulauan* (*al-hajr*)."
           ],
           "footnotes": [
             {
@@ -3072,11 +3072,11 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 11,
-              "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 12, hlm. 97–98."
+              "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 12, hlm. 97–98."
             },
             {
               "id": 12,
-              "text": "Hasan al-Banna, *Taḥta Rāyah al-Qur'ān* dlm. *Majmū'ah Rasā'il al-Imām*, hlm. 319, 321."
+              "text": "Ḥasan al-Bannā, *Taḥta Rāyah al-Qur'ān* dlm. *Majmū'ah Rasā'il al-Imām*, hlm. 319, 321."
             }
           ],
           "summary": "### *(Izzah Seorang Mukmin Berdepan Penguasa Dunia)*\n\n* Menyorot keberanian para ulama salaf (seperti Sa'id bin al-Musayab dan Sa'id bin Jubair) yang berdiri teguh tanpa gentar di hadapan al-Hajjaj bin Yusuf dan raja-raja Bani Umaiyah.\n    * Kematian di jalan Allah adalah kemuncak kemerdekaan jiwa.\n    * 🔑 **Kunci Amal:** Menzahirkan izzah keimanan dengan penuh keberanian di hadapan penguasa yang zalim tanpa gentar kehilangan nyawa atau kedudukan."
@@ -3086,14 +3086,14 @@ window.ALRAQAIQ_DATA = {
           "title": "Kemanisan Ketaatan Hakiki",
           "paragraphs": [
             "Maka kemerdekaan jiwa dan hati adalah pemisahan perasaan (*al-mufāṣalah al-syu'ūriyah*) di dalam hati sanubari, kemuliaan, dan keluhuran jiwa.  \nManakala kemerdekaan pemikiran adalah tidak mencampuradukkan syariat dengan tasawur-tasawur ciptaan bumi yang bidaah, yang telah menyesatkan pelbagai parti dan golongan.  \nDan kemerdekaan amal adalah penzahiran keunikan diri di dalam saf dakwah, serta meninggalkan perikatan-perikatan yang merugikan.",
-            "Sebagaimana tugas ini adalah amanah para da'i dalam mendidik generasi muda, ia juga merupakan kewajipan mereka untuk sentiasa berwaspada terhadap diri mereka sendiri, dan beristiqamah di atas pemisahan ini.",
+            "Sebagaimana tugas ini adalah amanah para da‘i dalam mendidik generasi muda, ia juga merupakan kewajipan mereka untuk sentiasa berwaspada terhadap diri mereka sendiri, dan beristiqamah di atas pemisahan ini.",
             "Atau sebagaimana pesan al-Imam:",
             "> *“Janganlah kamu menganggap kerdil diri kamu sendiri lalu kamu menyamakan diri kamu dengan orang lain; atau kamu menempuh dalam dakwah kamu jalan selain jalan orang-orang beriman; atau kamu menyamaratakan antara dakwah kamu yang mengambil cahayanya daripada cahaya Allah dan manhajnya daripada Sunnah Rasul-Nya, dengan dakwah-dakwah lain yang diciptakan oleh desakan suasana serta bakal lenyap ditelan zaman dan peristiwa!”* <span class=\"fn-ref\" data-fn-id=\"13\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*  ---\">[13]</span>",
-            "Antara penyempurna dan keperluan utama bagi perkara ini ialah memelihara keaslian permulaan (*ṣafā' al-ibtidā'*) dan ketulenannya. Sebagaimana seorang da'i wajib memelihara himmah bagi orang-orang yang diserunya serta membawa mereka berjalan bersama himmah yang tinggi; maka dia juga wajib memelihara keaslian permulaan dakwah mereka. Ini kerana hari-hari pertama melangkah di jalan dakwah akan menentukan tahap ketulenan sebagaimana ia menentukan darjat himmah.",
+            "Antara penyempurna dan keperluan utama bagi perkara ini ialah memelihara keaslian permulaan (*ṣafā' al-ibtidā'*) dan ketulenannya. Sebagaimana seorang da‘i wajib memelihara himmah bagi orang-orang yang diserunya serta membawa mereka berjalan bersama himmah yang tinggi; maka dia juga wajib memelihara keaslian permulaan dakwah mereka. Ini kerana hari-hari pertama melangkah di jalan dakwah akan menentukan tahap ketulenan sebagaimana ia menentukan darjat himmah.",
             "Sesungguhnya sesiapa yang membuka matanya di atas kefahaman-kefahaman Islam yang jernih — yang bersumberkan daripada al-Quran dan al-Sunnah semata-mata, tanpa dicemari oleh dongengan-dongengan asing yang bukan daripada Islam — maka dia akan bermula, membesar, dewasa, menua, dan mati di atas kefahaman yang suci ini. Manakala sesiapa yang disuapkan dengan campuran yang mengandungi pelbagai kekotoran fikiran, nescaya amat sukar baginya untuk melakukan pembersihan selepas itu.",
             "Sesungguhnya Abu al-Qasim Ibrahim bin Muhammad al-Nasr-Abadi (meninggal dunia pada tahun 367 Hijrah) menyedari hakikat ini dengan kesedaran yang amat mendalam, lalu beliau berkata:",
             "> *“Tiada seorang pun yang tersesat di jalan ini melainkan disebabkan kerosakan pada permulaan langkahnya; kerana sesungguhnya kerosakan pada permulaan pasti akan memberi kesan kepada kesudahannya!”*",
-            "Maka perelokkanlah permulaan langkahmu dan sempurnakannya dengan sebaik-baiknya, wahai da'i Islam!"
+            "Maka perelokkanlah permulaan langkahmu dan sempurnakannya dengan sebaik-baiknya, wahai da‘i Islam!"
           ],
           "footnotes": [
             {
@@ -3107,15 +3107,15 @@ window.ALRAQAIQ_DATA = {
       "footnotes": [
         {
           "id": 1,
-          "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 4, hlm. 21."
+          "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 4, hlm. 21."
         },
         {
           "id": 2,
-          "text": "Sayid Qutb, *Ma'ālim fī al-Ṭarīq*, hlm. 146."
+          "text": "Sayyid Quṭb, *Ma'ālim fī al-Ṭarīq*, hlm. 146."
         },
         {
           "id": 3,
-          "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 24, hlm. 60."
+          "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 24, hlm. 60."
         },
         {
           "id": 4,
@@ -3123,11 +3123,11 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 5,
-          "text": "Sayid Qutb, *Ma'ālim fī al-Ṭarīq*, hlm. 9."
+          "text": "Sayyid Quṭb, *Ma'ālim fī al-Ṭarīq*, hlm. 9."
         },
         {
           "id": 6,
-          "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 9, hlm. 280."
+          "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 9, hlm. 280."
         },
         {
           "id": 7,
@@ -3147,18 +3147,18 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 11,
-          "text": "Sayid Qutb, *Fī Zhilāl al-Qur'ān*, jld. 12, hlm. 97–98."
+          "text": "Sayyid Quṭb, *Fī Zhilāl al-Qur'ān*, jld. 12, hlm. 97–98."
         },
         {
           "id": 12,
-          "text": "Hasan al-Banna, *Taḥta Rāyah al-Qur'ān* dlm. *Majmū'ah Rasā'il al-Imām*, hlm. 319, 321."
+          "text": "Ḥasan al-Bannā, *Taḥta Rāyah al-Qur'ān* dlm. *Majmū'ah Rasā'il al-Imām*, hlm. 319, 321."
         },
         {
           "id": 13,
           "text": "*Ibid.*  ---"
         }
       ],
-      "summary": "BAB 11: HAMBA YANG MERDEKA\n### *(Al-'Abd al-Hurr - العَبْدُ الحُرُّ)*\n\n* **Ringkasan Am Bab 11:**\n  Paradoks agung dalam Islam: seseorang insan hanya akan mencapai kemerdekaan hakiki apabila dia menzahirkan penghambaan mutlak (*'ubudiyah*) kepada Allah Taala semata-mata. Hamba yang merdeka adalah insan yang jiwanya bebas daripada belenggu jahiliah dan hawa nafsu menerusi pemisahan prinsip (*al-mufāṣalah*), serta memiliki kemuliaan iman (*'izzah*) di hadapan penguasa dunia.\n\n* **Intisari Subtajuk:**\n  * **• Pemisahan Prinsip dan Rukun Tasawur Islam:**\n    * Jiwa yang bangkit dengan keazaman tinggi (*al-himam al-'āliyah*) menyempurnakan kebangkitannya dengan pemisahan prinsip (*tamayyuz*).\n    * Empat rukun tasawur Sayid Qutb: Kewarganegaraan = akidah, Tanah air = Dar al-Islam, Pemerintah = Allah, Perlembagaan = al-Quran; bersih daripada syirik bangsa, kaum, dan tanah air.\n    * Surah Ghafir: 14 menegaskan tiada titik pertemuan antara iman dan kufur, menuntut da'i berpegang teguh tanpa mengharapkan keredaan orang kafir.\n    * 🔑 **Kunci Amal:** Pertahankan ketulenan tasawur Islam tanpa mencampur-adukkan hakikat iman dengan fahaman sesat moden.\n  * **• Pemisahan Nabawi dan Tarbiah Keluhuran Iman:**\n    * Pemisahan era Mekah dan Madinah adalah hakikat keimanan dan nikmat ketuhanan.\n    * Menghayati hadis Sahih Muslim ketika solat Isyak lewat malam: *\"Bergembiralah kamu! Sesungguhnya antara nikmat Allah ke atas kamu ialah tiada seorang pun dalam kalangan manusia yang menunaikan solat pada saat ini melainkan kamu!\"*\n    * Mentarbiah jiwa da'i dengan makna keluhuran (*al-isti'lā'*) mencabar kebatilan di sekelilingnya walau dalam jumlah minoriti.\n    * 🔑 **Kunci Amal:** Teladani pemisahan tegas Nabi SAW terhadap jahiliah Makkah demi memelihara keluhuran akidah para sahabat.\n  * **• Barisan Pelopor dan Hakikat Pembebasan Syahadah:**\n    * Barisan pelopor (*ṭalī'ah islāmiah*) yang mengamalkan pemisahan prinsip di satu pihak dan pergaulan dakwah di pihak yang lain.\n    * Hakikat syahadah adalah tindakan melepaskan diri (*al-inkhilā'*) daripada nilai, kepimpinan, dan perlembagaan jahiliah menuju kesetiaan mutlak kepada jemaah Islam.\n    * Madinah menjadi mercu tanda bercahaya dan pelindung bagi jiwa yang mencari kebenaran.\n    * 🔑 **Kunci Amal:** Hayati kalimah Tauhid sebagai pembebasan mutlak daripada perhambaan kepada sesama manusia menuju perhambaan hanya kepada Allah.\n  * **• Pemisahan Kedua: Mematikan Kebatilan dengan Memulaukannya:**\n    * Keperluan pemisahan kedua terhadap sisa kemunafikan dan dorongan hawa nafsu selepas tertegaknya kemenangan Islam.\n    * Wasiat Umar bin al-Khattab RA: *\"Sesungguhnya Allah memiliki hamba-hamba yang mematikan kebatilan dengan meninggalkannya (hajrihi), dan menghidupkan kebenaran dengan menyebutnya!\"*\n    * Membentengi masyarakat agar peredaran zaman tidak mengubah kebatilan menjadi kebenaran palsu.\n    * 🔑 **Kunci Amal:** Matikan kebatilan dengan memulaukannya dan jangan sesekali memberi ruang atau sokongan kepada agenda kerosakan.\n  * **• Da'i sebagai Model Teladan yang Merdeka:**\n    * Di tengah ketiadaan model pemerintahan Islam hari ini, keagungan Islam terjelma pada peribadi-peribadi pendakwah yang memiliki keikhlasan total (*tajarrud*) dan mengikut Sunnah.\n    * Hakikat teladan Islam (*al-qudwah al-islāmiah*): peribadi yang merdeka dalam fikiran, akidah, dan amal; memancarkan ketenangan dan wibawa sebagai bukti keunggulan tarbiah Islam.\n    * 🔑 **Kunci Amal:** Jadilah model teladan da'i yang merdeka jiwanya, berani menyatakan kebenaran dan tidak tunduk kepada ugutan taghut.\n  * **• Izzah Seorang Mukmin Berdepan Penguasa Dunia:**\n    * Menyorot keberanian para ulama salaf (seperti Sa'id bin al-Musayab dan Sa'id bin Jubair) yang berdiri teguh tanpa gentar di hadapan al-Hajjaj bin Yusuf dan raja-raja Bani Umaiyah.\n    * Kematian di jalan Allah adalah kemuncak kemerdekaan jiwa.\n    * 🔑 **Kunci Amal:** Menzahirkan izzah keimanan dengan penuh keberanian di hadapan penguasa yang zalim tanpa gentar kehilangan nyawa atau kedudukan.\n  * **• Kemanisan Ketaatan Hakiki:**\n    * Ketaatan kepada syariat bukanlah bebanan yang menyeksa, sebaliknya ia adalah sumber kelazatan rohani yang tidak dapat ditandingi oleh mana-mana kenikmatan duniawi.\n\n    * 🔑 **Kunci Amal:** Rasai kemanisan iman yang hakiki tatkala seluruh hidup, mati, solat, dan ibadahmu diserahkan bulat-bulat kepada Allah SWT.\n---"
+      "summary": "BAB 11: HAMBA YANG MERDEKA\n### *(Al-'Abd al-Hurr - العَبْدُ الحُرُّ)*\n\n* **Ringkasan Am Bab 11:**\n  Paradoks agung dalam Islam: seseorang insan hanya akan mencapai kemerdekaan hakiki apabila dia menzahirkan penghambaan mutlak (*'ubudiyah*) kepada Allah Taala semata-mata. Hamba yang merdeka adalah insan yang jiwanya bebas daripada belenggu jahiliah dan hawa nafsu menerusi pemisahan prinsip (*al-mufāṣalah*), serta memiliki kemuliaan iman (*'izzah*) di hadapan penguasa dunia.\n\n* **Intisari Subtajuk:**\n  * **• Pemisahan Prinsip dan Rukun Tasawur Islam:**\n    * Jiwa yang bangkit dengan keazaman tinggi (*al-himam al-'āliyah*) menyempurnakan kebangkitannya dengan pemisahan prinsip (*tamayyuz*).\n    * Empat rukun tasawur Sayyid Quṭb: Kewarganegaraan = akidah, Tanah air = Dar al-Islam, Pemerintah = Allah, Perlembagaan = al-Quran; bersih daripada syirik bangsa, kaum, dan tanah air.\n    * Surah Ghafir: 14 menegaskan tiada titik pertemuan antara iman dan kufur, menuntut da‘i berpegang teguh tanpa mengharapkan keredaan orang kafir.\n    * 🔑 **Kunci Amal:** Pertahankan ketulenan tasawur Islam tanpa mencampur-adukkan hakikat iman dengan fahaman sesat moden.\n  * **• Pemisahan Nabawi dan Tarbiah Keluhuran Iman:**\n    * Pemisahan era Mekah dan Madinah adalah hakikat keimanan dan nikmat ketuhanan.\n    * Menghayati hadis Sahih Muslim ketika solat Isyak lewat malam: *\"Bergembiralah kamu! Sesungguhnya antara nikmat Allah ke atas kamu ialah tiada seorang pun dalam kalangan manusia yang menunaikan solat pada saat ini melainkan kamu!\"*\n    * Mentarbiah jiwa da‘i dengan makna keluhuran (*al-isti'lā'*) mencabar kebatilan di sekelilingnya walau dalam jumlah minoriti.\n    * 🔑 **Kunci Amal:** Teladani pemisahan tegas Nabi SAW terhadap jahiliah Makkah demi memelihara keluhuran akidah para sahabat.\n  * **• Barisan Pelopor dan Hakikat Pembebasan Syahadah:**\n    * Barisan pelopor (*ṭalī'ah islāmiah*) yang mengamalkan pemisahan prinsip di satu pihak dan pergaulan dakwah di pihak yang lain.\n    * Hakikat syahadah adalah tindakan melepaskan diri (*al-inkhilā'*) daripada nilai, kepimpinan, dan perlembagaan jahiliah menuju kesetiaan mutlak kepada jemaah Islam.\n    * Madinah menjadi mercu tanda bercahaya dan pelindung bagi jiwa yang mencari kebenaran.\n    * 🔑 **Kunci Amal:** Hayati kalimah Tauhid sebagai pembebasan mutlak daripada perhambaan kepada sesama manusia menuju perhambaan hanya kepada Allah.\n  * **• Pemisahan Kedua: Mematikan Kebatilan dengan Memulaukannya:**\n    * Keperluan pemisahan kedua terhadap sisa kemunafikan dan dorongan hawa nafsu selepas tertegaknya kemenangan Islam.\n    * Wasiat Umar bin al-Khaṭṭāb RA: *\"Sesungguhnya Allah memiliki hamba-hamba yang mematikan kebatilan dengan meninggalkannya (hajrihi), dan menghidupkan kebenaran dengan menyebutnya!\"*\n    * Membentengi masyarakat agar peredaran zaman tidak mengubah kebatilan menjadi kebenaran palsu.\n    * 🔑 **Kunci Amal:** Matikan kebatilan dengan memulaukannya dan jangan sesekali memberi ruang atau sokongan kepada agenda kerosakan.\n  * **• Da‘i sebagai Model Teladan yang Merdeka:**\n    * Di tengah ketiadaan model pemerintahan Islam hari ini, keagungan Islam terjelma pada peribadi-peribadi pendakwah yang memiliki keikhlasan total (*tajarrud*) dan mengikut Sunnah.\n    * Hakikat teladan Islam (*al-qudwah al-islāmiah*): peribadi yang merdeka dalam fikiran, akidah, dan amal; memancarkan ketenangan dan wibawa sebagai bukti keunggulan tarbiah Islam.\n    * 🔑 **Kunci Amal:** Jadilah model teladan da‘i yang merdeka jiwanya, berani menyatakan kebenaran dan tidak tunduk kepada ugutan taghut.\n  * **• Izzah Seorang Mukmin Berdepan Penguasa Dunia:**\n    * Menyorot keberanian para ulama salaf (seperti Sa‘īd bin al-Musayab dan Sa‘īd bin Jubair) yang berdiri teguh tanpa gentar di hadapan al-Hajjaj bin Yusuf dan raja-raja Bani Umaiyah.\n    * Kematian di jalan Allah adalah kemuncak kemerdekaan jiwa.\n    * 🔑 **Kunci Amal:** Menzahirkan izzah keimanan dengan penuh keberanian di hadapan penguasa yang zalim tanpa gentar kehilangan nyawa atau kedudukan.\n  * **• Kemanisan Ketaatan Hakiki:**\n    * Ketaatan kepada syariat bukanlah bebanan yang menyeksa, sebaliknya ia adalah sumber kelazatan rohani yang tidak dapat ditandingi oleh mana-mana kenikmatan duniawi.\n\n    * 🔑 **Kunci Amal:** Rasai kemanisan iman yang hakiki tatkala seluruh hidup, mati, solat, dan ibadahmu diserahkan bulat-bulat kepada Allah SWT.\n---"
     },
     {
       "id": 14,
@@ -3176,17 +3176,17 @@ window.ALRAQAIQ_DATA = {
             "( قِصَصٌ مِنْ لَهْوِ الدُّعَاةِ )",
             "Tidak wajarlah bagi warga gerakan Islam dan mereka yang berada di sekeliling mereka daripada angkatan pemula untuk tercicir daripada melangkah menuju kegembiraan akhirat, dan tidak wajarlah mereka lebih mementingkan diri mereka sendiri berbanding keperluan-keperluan dakwah. Hal ini kerana tidak menimpa mereka dahaga, tidak juga kepenatan, dan tidak pula debu di jalan Allah; serta tidaklah mereka melontarkan sepatah kata yang menimbulkan kemarahan parti-parti dan pakatan duniawi, dan tidak pula mereka menimpakan suatu kemudaratan ke atas golongan mulhid (ateis penentang agama), melainkan kesemuanya dituliskan untuk mereka sebagai satu amal soleh. Sesungguhnya Allah tidak mensia-siakan pahala orang-orang yang berbuat kebaikan.",
             "Dan tidaklah mereka menafkahkan walau sekadar kepenatan yang kecil mahupun kesukaran yang besar, dan tidaklah mereka merentas mana-mana kawasan kejiranan, sekolah, universiti mahupun kilang melainkan dituliskan untuk mereka, agar Allah membalas mereka dengan sebaik-baik balasan atas apa yang telah mereka kerjakan.",
-            "Maka bagaimanakah seorang da'i dapat mengecapi kenikmatan dalam kerehatan, sedangkan sejak hari pertama lagi mereka telah diajarkan untuk melantunkan bait:",
+            "Maka bagaimanakah seorang da‘i dapat mengecapi kenikmatan dalam kerehatan, sedangkan sejak hari pertama lagi mereka telah diajarkan untuk melantunkan bait:",
             "**فِي ضَمِيرِي دَائِمًا صَوْتُ النَّبِي ... آمِرًا : جَاهِدْ ، وَكَابِدْ ، وَاتْعَبِ**  \n*Di dalam sanubariku sentiasa bergema suara Nabi ... memerintahkan: berjuanglah, hadapilah kepayahan, dan berpenat-lelah!*  \n**صَائِحًا : غَالِبْ ، وَطَالِبْ ، وَادْأَبِ ... صَارِخًا : كُنْ أَبَدًا حُرًّا أَبِي**  \n*Melaungkan: tundukkanlah musuh, tuntutlah hak, dan berterusanlah! Menyerukan: jadilah selamanya insan yang bebas lagi bermaruah teguh!*",
             "Bagaimanakah pula dia boleh cenderung kepada kelesuan dan bermalas-malas, sedangkan sahabat-sahabat seperjuangannya sentiasa melaungkan:",
             "**نَبْنِي ، وَلَا نَتَّكِلُ ... نَفْنَى ، وَلَا نَنْخَذِلُ**  \n*Kita membina, dan kita tidak berserah pasrah ... kita rela binasa, dan kita tidak sekali-kali tewas kecewa.*  \n**لَنَا يَدٌ ، وَالعَمَلُ ... لَنَا غَدٌ ، وَالأَمَلُ ؟**  \n*Bagi kita ada tangan dan amal usaha ... bagi kita ada hari esok dan harapan impian?*",
-            "Sesungguhnya kebebasan seorang da'i serta harapan yang diyakininya: kedua-duanya mendorongnya secara kuat menuju pengorbanan yang melimpah ruah.",
-            "Kebebasan... dan harapan. Kebebasan yang mematahkan belenggu syahwat, dan harapan terhadap ganjaran pahala serta keyakinan terhadap pertolongan kemenangan. Dua kalimah yang ringan pada lidah, tetapi amat berat pada neraca pertembungan akidah. Kedua-duanya sentiasa, sepanjang lipatan sejarah tauhid yang panjang, menuntut kepenatan daripada generasi-generasi da'i terdahulu: daripada kalangan para nabi, orang-orang yang benar (al-siddiqin), para khalifah yang mendapat petunjuk, para tabi'in, serta mereka yang menyusuli mereka dengan penuh kebaikan merentasi kurun-kurun zaman. Maka mereka semua bergembira dengan keletihan dan kepenatan, mereka enggan menerima melainkan kemuliaan dalam kehidupan; dan kita pula — insya-Allah — adalah orang-orang yang meneladani mereka.",
+            "Sesungguhnya kebebasan seorang da‘i serta harapan yang diyakininya: kedua-duanya mendorongnya secara kuat menuju pengorbanan yang melimpah ruah.",
+            "Kebebasan... dan harapan. Kebebasan yang mematahkan belenggu syahwat, dan harapan terhadap ganjaran pahala serta keyakinan terhadap pertolongan kemenangan. Dua kalimah yang ringan pada lidah, tetapi amat berat pada neraca pertembungan akidah. Kedua-duanya sentiasa, sepanjang lipatan sejarah tauhid yang panjang, menuntut kepenatan daripada generasi-generasi da‘i terdahulu: daripada kalangan para nabi, orang-orang yang benar (al-siddiqin), para khalifah yang mendapat petunjuk, para tābi‘īn, serta mereka yang menyusuli mereka dengan penuh kebaikan merentasi kurun-kurun zaman. Maka mereka semua bergembira dengan keletihan dan kepenatan, mereka enggan menerima melainkan kemuliaan dalam kehidupan; dan kita pula — insya-Allah — adalah orang-orang yang meneladani mereka.",
             "Keletihan mereka adakalanya diterjemahkan dalam bentuk pergerakan harian yang berterusan dalam memberi peringatan amaran dan khabar gembira, menghimpunkan manusia dan memberi pencerahan, atau berjaga malam menjaga kemaslahatan kaum muslimin.",
             "Dan adakalanya diterjemahkan dalam bentuk ketekunan menuntut ilmu serta merentas padang pasir yang luas demi meraih satu hadis atau beberapa patah kata kefahaman fiqh.",
             "Dan dizahirkan pada ketika yang lain dalam bentuk pertempuran perang, dan sentiasa bersiap siaga untuk berjihad dan menemui mati syahid yang mulia.",
             "Dan pada saat yang lain pula, dalam menyibukkan fikiran dengan perancangan. Sekiranya mereka mengambil masa untuk berehat dan berbaring menelentang di atas belakang mereka, sesungguhnya fikiran mereka tetap giat memburu lintasan idea dan gagasan baharu.",
-            "Segala itu telah diceritakan oleh lipatan sejarah, agar menjadi pengajaran kepada para da'i masa kini."
+            "Segala itu telah diceritakan oleh lipatan sejarah, agar menjadi pengajaran kepada para da‘i masa kini."
           ],
           "footnotes": [],
           "summary": "### *(Kemuliaan dalam Kehidupan...)*\n\n* Da'i hidup dengan kebebasan yang mematahkan belenggu syahwat dan harapan yang membakar keyakinan kemenangan.\n    * 🔑 **Kunci Amal:** Terbanglah tinggi laksana burung helang dengan sayap ilmu dan jihad, jangan biarkan dirimu terperangkap mematuk bangkai duniawi."
@@ -3210,12 +3210,12 @@ window.ALRAQAIQ_DATA = {
           "id": "c14_s2",
           "title": "Berdakwah Ketika Langkah-Langkah Hijrah",
           "paragraphs": [
-            "> *“Dan realitinya, seorang da'i itu apabila benar-benar jujur dalam dakwahnya, dia akan sentiasa disibukkan dengannya. Dia tidak berfikir melainkan tentangnya, tidak bergerak melainkan kerananya, dan tidak bakhil mengorbankan apa sahaja daripada usaha dan masanya demi dakwah tersebut; tiada sebarang kesibukan yang dapat melalaikannya daripada dakwah walau dalam saat-saat yang paling genting dan suasana yang paling sempit. Begitulah keadaan Rasul kita, Muhammad SAW; ketika baginda berhijrah ke Madinah bersama-sama Abu Bakar al-Siddiq RA, baginda bertemu di tengah perjalanannya dengan Buraidah bin al-Husaib al-Aslami dalam satu rombongan kaumnya di antara Makkah dan Madinah. Maka baginda menyeru mereka kepada Islam, lalu mereka pun memeluk Islam. Hal ini membuktikan bahawa baginda SAW tidak pernah lalai daripada berdakwah ke jalan Allah, sehinggakan ketika baginda sedang dalam perjalanan berhijrah ke Madinah sementara pihak musuh pula sedang giat memburu baginda.”* <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"Abdul Karim Zaidan, *Usul al-Da&#39;wah*, hlm. 284.\">[1]</span>"
+            "> *“Dan realitinya, seorang da‘i itu apabila benar-benar jujur dalam dakwahnya, dia akan sentiasa disibukkan dengannya. Dia tidak berfikir melainkan tentangnya, tidak bergerak melainkan kerananya, dan tidak bakhil mengorbankan apa sahaja daripada usaha dan masanya demi dakwah tersebut; tiada sebarang kesibukan yang dapat melalaikannya daripada dakwah walau dalam saat-saat yang paling genting dan suasana yang paling sempit. Begitulah keadaan Rasul kita, Muhammad SAW; ketika baginda berhijrah ke Madinah bersama-sama Abu Bakar al-Siddiq RA, baginda bertemu di tengah perjalanannya dengan Buraidah bin al-Husaib al-Aslami dalam satu rombongan kaumnya di antara Makkah dan Madinah. Maka baginda menyeru mereka kepada Islam, lalu mereka pun memeluk Islam. Hal ini membuktikan bahawa baginda SAW tidak pernah lalai daripada berdakwah ke jalan Allah, sehinggakan ketika baginda sedang dalam perjalanan berhijrah ke Madinah sementara pihak musuh pula sedang giat memburu baginda.”* <span class=\"fn-ref\" data-fn-id=\"1\" role=\"button\" tabindex=\"0\" title=\"Abdul Karim Zaidan, *Usul al-Da&#39;wah*, hlm. 284.\">[1]</span>"
           ],
           "footnotes": [
             {
               "id": 1,
-              "text": "Abdul Karim Zaidan, *Usul al-Da'wah*, hlm. 284."
+              "text": "Abdul Karim Zaidan, *Usul al-Da‘wah*, hlm. 284."
             }
           ],
           "summary": "### *(Berdakwah Ketika Langkah-Langkah Hijrah)*\n\n* Nabi SAW tidak pernah lalai daripada berdakwah walau ketika diburu musuh dalam perjalanan hijrah (mengislamkan Buraidah al-Aslami).\n    * 🔑 **Kunci Amal:** Jadikan setiap langkah perjalanan dan musafir hidup sebagai peluang emas untuk mengajak manusia kepada kebaikan."
@@ -3264,7 +3264,7 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 4,
-              "text": "Ibnu Sa'ad, *al-Tabaqat al-Kubra*, jld. 2, hlm. 368."
+              "text": "Ibnu Sa‘d, *al-Tabaqat al-Kubra*, jld. 2, hlm. 368."
             }
           ],
           "summary": "### *(Debu...!)*\n\n* Abdullah bin Abbas RA tidur di hadapan pintu rumah sahabat demi menuntut hadis sehingga diselubungi debu angin panas.\n    * 🔑 **Kunci Amal:** Bergembiralah dengan debu-debu yang melekat di pakaian dan wajahmu di jalan Allah kerana ia menjadi perisai daripada api neraka."
@@ -3273,17 +3273,17 @@ window.ALRAQAIQ_DATA = {
           "id": "c14_s6",
           "title": "Kegemaran Mengangkat Beban yang Berat",
           "paragraphs": [
-            "Da'i yang bijaksana sentiasa berlumba-lumba mendahului para sahabatnya untuk memikul segala urusan yang berat; agar pada hari perhimpunan kelak dia menjadi pemilik neraca timbangan yang sarat memberat, sebagaimana kabilah al-Nakha' berlumba-lumba dalam perang al-Qadisiyah.",
+            "Da‘i yang bijaksana sentiasa berlumba-lumba mendahului para sahabatnya untuk memikul segala urusan yang berat; agar pada hari perhimpunan kelak dia menjadi pemilik neraca timbangan yang sarat memberat, sebagaimana kabilah al-Nakha' berlumba-lumba dalam perang al-Qadisiyah.",
             "Salah seorang sahabat daripada kalangan mereka menceritakan:",
             "> *“Kami datang ke medan al-Qadisiyah, lalu ramailah orang daripada kalangan kami yang gugur terkorban, manakala daripada kalangan manusia yang lain hanya sedikit.”*",
             "Maka Umar RA ditanya tentang perkara itu, lalu beliau menjawab:",
             "> *“Sesungguhnya kabilah al-Nakha' memikul sendiri bebanan urusan yang besar itu.”* <span class=\"fn-ref\" data-fn-id=\"5\" role=\"button\" tabindex=\"0\" title=\"Ibnu Hajar al-&#39;Asqalani, *al-Isabah fī Tamyiz al-Sahabah*, jld. 1, hlm. 28.\">[5]</span>",
-            "Tiada seorang pun daripada mereka yang hadir di al-Qadisiyah melainkan telah berjuang habis-habisan; akan tetapi para da'i yang ikhlas kepada Allah mempunyai kecenderungan dan kegemaran untuk berlumba-lumba mengangkat bebanan yang paling berat."
+            "Tiada seorang pun daripada mereka yang hadir di al-Qadisiyah melainkan telah berjuang habis-habisan; akan tetapi para da‘i yang ikhlas kepada Allah mempunyai kecenderungan dan kegemaran untuk berlumba-lumba mengangkat bebanan yang paling berat."
           ],
           "footnotes": [
             {
               "id": 5,
-              "text": "Ibnu Hajar al-'Asqalani, *al-Isabah fī Tamyiz al-Sahabah*, jld. 1, hlm. 28."
+              "text": "Ibnu Hajar al-‘Asqalānī, *al-Isabah fī Tamyiz al-Sahabah*, jld. 1, hlm. 28."
             }
           ],
           "summary": "### *(Kegemaran Mengangkat Beban yang Berat)*\n\n* Kabilah al-Nakha' dalam perang al-Qadisiyah berlumba-lumba memikul beban pertempuran paling sukar.\n    * 🔑 **Kunci Amal:** Bersedialah memikul tugasan dakwah yang paling berat dan sukar sebagaimana kegemaran para pahlawan kabilah an-Nakha'."
@@ -3292,8 +3292,8 @@ window.ALRAQAIQ_DATA = {
           "id": "c14_s7",
           "title": "Kubu Tarbiah al-Asadiah",
           "paragraphs": [
-            "Kemuncak darjat ini dicapai oleh seorang tokoh tabi'in yang mulia, ahli ibadah, fuqaha, dan muhaddis yang agung, Abu Wa'il Syaqiq bin Salamah al-Asadi, hasil daripada didikan empat orang Khulafa' al-Rasyidin, Ibnu Mas'ud, Sa'ad bin Abi Waqqas dan selain mereka; sesungguhnya beliau meninggalkan perniagaan dan kemewahan rumah kediaman, lalu membina untuk dirinya di Kufah sebuah kubu kecil yang hanya memuatkan dirinya, kudanya, dan senjatanya sahaja; dan beliau menghabiskan seluruh umurnya dalam keadaan sentiasa bersiap siaga untuk berjihad, sehinggakan beliau tidak lagi mengenali neraca urusan pasar yang digunakan oleh manusia dalam perniagaan mereka. <span class=\"fn-ref\" data-fn-id=\"6\" role=\"button\" tabindex=\"0\" title=\"Ibnu Hibban, *Kitab al-Siqat*, hlm. 108.\">[6]</span>",
-            "Beliau menzahirkan hakikat pengorbanan mutlak (tajarrud) yang sebenar, maka beliau membuahkan hasil didikan tajarrud yang diwarisi; beliau mengajarkan kepada para da'i cara membentuk generasi rijal melalui penggunaan sarana visual yang berbentuk nyata.",
+            "Kemuncak darjat ini dicapai oleh seorang tokoh tābi‘īn yang mulia, ahli ibadah, fuqahā’, dan muhaddis yang agung, Abu Wa'il Syaqiq bin Salamah al-Asadi, hasil daripada didikan empat orang Khulafa' al-Rasyidin, Ibnu Mas‘ūd, Sa‘d bin Abi Waqqas dan selain mereka; sesungguhnya beliau meninggalkan perniagaan dan kemewahan rumah kediaman, lalu membina untuk dirinya di Kufah sebuah kubu kecil yang hanya memuatkan dirinya, kudanya, dan senjatanya sahaja; dan beliau menghabiskan seluruh umurnya dalam keadaan sentiasa bersiap siaga untuk berjihad, sehinggakan beliau tidak lagi mengenali neraca urusan pasar yang digunakan oleh manusia dalam perniagaan mereka. <span class=\"fn-ref\" data-fn-id=\"6\" role=\"button\" tabindex=\"0\" title=\"Ibnu Hibban, *Kitab al-Siqat*, hlm. 108.\">[6]</span>",
+            "Beliau menzahirkan hakikat pengorbanan mutlak (tajarrud) yang sebenar, maka beliau membuahkan hasil didikan tajarrud yang diwarisi; beliau mengajarkan kepada para da‘i cara membentuk generasi rijal melalui penggunaan sarana visual yang berbentuk nyata.",
             "Abu Wa'il telah melahirkan tokoh-tokoh seumpama Sulaiman al-A'masy, Mansur bin al-Mu'tamir, Husain bin Abdul Rahman, Amru bin Murrah, dan selain mereka daripada tokoh-tokoh ulama hadis terbilang.",
             "Sesungguhnya orang yang tidak memahami hakikat tarbiah akan menyangka bahawa pembinaan kubu ini adalah satu bentuk pemaksaan diri yang melampau (takalluf) dan riak, sedangkan hakikatnya bukanlah begitu."
           ],
@@ -3312,8 +3312,8 @@ window.ALRAQAIQ_DATA = {
             "Syaqiq al-Asadi meninggal dunia pada penghujung abad yang terbaik yang pertama, lalu khalifah yang rasyid yang kelima, Umar bin Abdul Aziz bersegera mengemukakan teladan yang unggul.",
             "Isteri beliau, Fatimah binti Abdul Malik menceritakan perihal diri beliau sambil berkata:",
             "> *“Beliau telah mengorbankan seluruh dirinya untuk kaum muslimin dan menumpukan fikirannya untuk urusan mereka; apabila tiba waktu petang dan masih ada keperluan harian mereka yang belum selesai, beliau akan menyambung siangnya itu dengan malamnya.”* <span class=\"fn-ref\" data-fn-id=\"7\" role=\"button\" tabindex=\"0\" title=\"Ibnu Abdil Hakam, *Sirah Umar bin Abdil Aziz*, hlm. 146.\">[7]</span>",
-            "Umar mengemukakan teladan seumpama itu kepada da'i Islam yang berhasrat untuk bersikap jujur dalam dakwahnya dan menunaikan amanahnya.",
-            "Kejujuran seorang da'i adalah dengan memperbaharui jejak langkah Umar: dia mengorbankan dirinya untuk kepentingan kaum muslimin, sehingga engkau tidak melihatnya melakukan sebarang pergerakan duniawi melainkan sekadar kadar darurat yang diperlukan untuk menyara nafkah keluarganya; dan dia mengosongkan fikirannya daripada segala sesuatu, tiada di dalamnya melainkan renungan mendalam tentang maslahat-maslahat dakwah.",
+            "Umar mengemukakan teladan seumpama itu kepada da‘i Islam yang berhasrat untuk bersikap jujur dalam dakwahnya dan menunaikan amanahnya.",
+            "Kejujuran seorang da‘i adalah dengan memperbaharui jejak langkah Umar: dia mengorbankan dirinya untuk kepentingan kaum muslimin, sehingga engkau tidak melihatnya melakukan sebarang pergerakan duniawi melainkan sekadar kadar darurat yang diperlukan untuk menyara nafkah keluarganya; dan dia mengosongkan fikirannya daripada segala sesuatu, tiada di dalamnya melainkan renungan mendalam tentang maslahat-maslahat dakwah.",
             "Rakan-rakan lama Umar mengadu kepadanya — iaitu daripada kalangan sahabat karibnya sebelum beliau memegang jawatan khilafah, pada zaman beliau mempunyai waktu terluang; mereka berharap dapat meluangkan masa duduk bersamanya mengimbas kenangan lalu, lalu mereka berkata:",
             "> *“Kalaulah engkau dapat meluangkan sedikit masa untuk kami.”*",
             "Maka beliau menjawab:",
@@ -3327,7 +3327,7 @@ window.ALRAQAIQ_DATA = {
             },
             {
               "id": 8,
-              "text": "Ibnu Sa'ad, *al-Tabaqat al-Kubra*, jld. 5, hlm. 397."
+              "text": "Ibnu Sa‘d, *al-Tabaqat al-Kubra*, jld. 5, hlm. 397."
             }
           ],
           "summary": "### *(Lenyaplah Waktu Terluang...!)*\n\n* Umar bin Abdul Aziz menolak pelawaan rakan lamanya untuk berehat dengan lafaz: *\"Di manakah lagi adanya waktu terluang? Lenyaplah waktu terluang, maka tiada lagi masa lapang melainkan di sisi Allah!\"*\n    * 🔑 **Kunci Amal:** Ingati jeritan Umar bin Abdul Aziz: 'Lenyaplah waktu terluang!' Tiada lagi masa berehat melainkan di syurga Allah."
@@ -3338,7 +3338,7 @@ window.ALRAQAIQ_DATA = {
           "paragraphs": [
             "Anak murid Ahmad bin Hanbal serta pengikut mazhabnya selepas beliau meneruskan langkah ini; mereka meletakkan sarana visual dalam aplikasi tarbiah, kerana mereka — sebagaimana disifatkan oleh seorang faqih dan pakar nahu, Ibnu Aqil:",
             "> *“Sikap kesungguhan mengatasi diri mereka, dan sedikit sekali senda gurau di sisi mereka.”* <span class=\"fn-ref\" data-fn-id=\"9\" role=\"button\" tabindex=\"0\" title=\"Ibnu Rajab al-Hanbali, *Zail Tabaqat al-Hanabilah*, jld. 1, hlm. 152.\">[9]</span>",
-            "Antara murid-murid beliau ialah: al-Hafiz, al-Imam, al-Faqih, al-Zahid, al-Muhaddis Ishaq bin Mansur yang dikenali sebagai al-Kausaj, guru kepada Imam al-Bukhari, Muslim dan selain kedua-duanya. Beliau menetap di Naisabur di Khurasan, lalu beliau bermusafir ke Baghdad dan mencatat banyak masalah fiqh daripada Ahmad bin Hanbal, kemudian beliau kembali ke Naisabur.",
+            "Antara murid-murid beliau ialah: al-Hafiz, al-Imam, al-Faqih, al-Zahid, al-Muhaddis Ishaq bin Mansur yang dikenali sebagai al-Kausaj, guru kepada Imam al-Bukhārī, Muslim dan selain kedua-duanya. Beliau menetap di Naisabur di Khurasan, lalu beliau bermusafir ke Baghdad dan mencatat banyak masalah fiqh daripada Ahmad bin Hanbal, kemudian beliau kembali ke Naisabur.",
             "Sampai berita kepadanya bahawa Imam Ahmad bin Hanbal telah menarik balik sebahagian daripada pandangan masalah tersebut; maka beliau terus menggalas uncang catatannya di atas bahunya dan bermusafir dengan berjalan kaki menuju ke Baghdad menemui Imam Ahmad, lalu beliau membentangkan tulisan tangan Imam Ahmad bagi setiap masalah yang beliau fatwakan, lantas Imam Ahmad memperakuinya dan berasa amat kagum dengannya. <span class=\"fn-ref\" data-fn-id=\"10\" role=\"button\" tabindex=\"0\" title=\"Al-Zahabi, *Tazkirat al-Huffaz*, jld. 2, hlm. 524.\">[10]</span>",
             "Manakala salah seorang daripada kita hari ini duduk bersenang-senang di atas sofanya yang empuk, sedangkan di sisinya terletak kitab Musnad Ahmad yang telah dicetak, ditahqiq, dijilid rapi dan bertinta emas, namun dia terlalu malas untuk menatapnya!"
           ],
@@ -3358,12 +3358,12 @@ window.ALRAQAIQ_DATA = {
           "id": "c14_s10",
           "title": "Ulama Mazhab Hanbali Memelihara Keterampilan dan Wibawa",
           "paragraphs": [
-            "Ibnu Aqil — pakar nahu dan faqih Hanbali — melakarkan potret seorang da'i yang lintasan fikiran dan kedalaman renungannya — bahkan mimpi-mimpinya tatkala tidur — tidak lain melainkan demi dakwah; dan beliau menjelaskan hal itu melalui kata-katanya:",
+            "Ibnu Aqil — pakar nahu dan faqih Hanbali — melakarkan potret seorang da‘i yang lintasan fikiran dan kedalaman renungannya — bahkan mimpi-mimpinya tatkala tidur — tidak lain melainkan demi dakwah; dan beliau menjelaskan hal itu melalui kata-katanya:",
             "> *“Sesungguhnya tidak halal bagiku untuk mensia-siakan walau sesaat daripada usiaku; sehinggakan apabila lidahku terhenti daripada muzakarah dan perbahasan ilmiah, dan mataku terhenti daripada menelaah, aku menyibukkan fikiranku dalam keadaan aku sedang berbaring berehat.”* <span class=\"fn-ref\" data-fn-id=\"11\" role=\"button\" tabindex=\"0\" title=\"Ibnu Rajab al-Hanbali, *Zail Tabaqat al-Hanabilah*, jld. 1, hlm. 146; jld. 2, hlm. 361.\">[11]</span>",
             "Maka lihatlah, berapa banyak jam daripada siangmu dan malammu yang terbuang secara sia-sia?!",
             "Langkah beliau disusuli oleh seorang syeikh yang zahid dan faqih, Muhammad bin Ahmad al-Dabbahi. Orang ramai menceritakan tentangnya:",
             "> *“Beliau sentiasa melazimi ibadah, amal yang berterusan, dan kesungguhan yang tidak pernah luntur; beliau menenggelamkan seluruh masanya dalam kebaikan... sangat teguh dalam urusan agama, sentiasa menasihati saudara-saudaranya; dan apabila seseorang melihatnya, nescaya dia dapat mengenali tanda kesungguhan terpancar pada wajahnya.”* <span class=\"fn-ref\" data-fn-id=\"12\" role=\"button\" tabindex=\"0\" title=\"*Ibid.*\">[12]</span>",
-            "Begitulah sewajarnya, tanda raut wajah para da'i sentiasa memancarkan kesungguhan yang ketara, yang tidak dapat disalahertikan oleh sesiapa yang memandang; tiada bahagian bagi mereka dalam senda gurau, gelak tawa yang melampau, mahupun pengangguran."
+            "Begitulah sewajarnya, tanda raut wajah para da‘i sentiasa memancarkan kesungguhan yang ketara, yang tidak dapat disalahertikan oleh sesiapa yang memandang; tiada bahagian bagi mereka dalam senda gurau, gelak tawa yang melampau, mahupun pengangguran."
           ],
           "footnotes": [
             {
@@ -3381,8 +3381,8 @@ window.ALRAQAIQ_DATA = {
           "id": "c14_s11",
           "title": "Sahabat-Sahabat Imam al-Banna Memperbaharui Jejak Ini",
           "paragraphs": [
-            "Generasi abad ini daripada kalangan para da'i di Mesir telah memperbaharui potret-potret gemilang silam itu, demi membuktikan bahawa Islam yang telah melahirkan generasi terdahulu masih tetap hidup bertenaga.",
-            "Imam Hasan al-Banna menyifatkan para sahabatnya sambil berkata:",
+            "Generasi abad ini daripada kalangan para da‘i di Mesir telah memperbaharui potret-potret gemilang silam itu, demi membuktikan bahawa Islam yang telah melahirkan generasi terdahulu masih tetap hidup bertenaga.",
+            "Imam Ḥasan al-Bannā menyifatkan para sahabatnya sambil berkata:",
             "> *“Mata mereka telah berjaga malam tatkala manusia sedang nyenyak tidur; jiwa mereka disibukkan dengan urusan ummah tatkala orang-orang yang bersenang-lenang lena dalam keasyikan. Salah seorang daripada mereka menekuni mejanya dari waktu asar sehingga larut tengah malam, bekerja bersungguh-sungguh dan berfikir dengan tekun. Dan dia berterusan sedemikian rupa sepanjang bulannya; sehinggakan apabila berakhirnya bulan, dia menjadikan pendapatannya sebagai sumber sumbangan untuk jemaahnya, dan perbelanjaannya sebagai nafkah untuk dakwahnya, serta hartanya sebagai khadam kepada matlamat perjuangannya. Dan keadaan dirinya seakan-akan berkata kepada kaumnya yang lalai daripada pengorbanannya:*",
             "﴿لَآ أَسْـَٔلُكُمْ عَلَيْهِ أَجْرًا ۖ إِنْ أَجْرِىَ إِلَّا عَلَى ٱللَّهِ﴾",
             "*‘Aku tidak meminta upah daripada kamu atas dakwah ini; upahku hanyalah daripada Allah semata-mata.’* <span class=\"fn-ref\" data-fn-id=\"13\" role=\"button\" tabindex=\"0\" title=\"Hasan al-Banna, *Ila Ayi Syai&#39;in Nad&#39;u al-Nas*, Majmu&#39;ah Rasa&#39;il, hlm. 129.   ---\">[13]</span>”"
@@ -3390,7 +3390,7 @@ window.ALRAQAIQ_DATA = {
           "footnotes": [
             {
               "id": 13,
-              "text": "Hasan al-Banna, *Ila Ayi Syai'in Nad'u al-Nas*, Majmu'ah Rasa'il, hlm. 129.   ---"
+              "text": "Ḥasan al-Bannā, *Ila Ayi Syai'in Nad'u al-Nas*, Majmū‘ah Rasā’il, hlm. 129.   ---"
             }
           ],
           "summary": "### *(Sahabat-Sahabat Imam al-Banna Memperbaharui Jejak Ini)*\n\n* Berjaga malam, bekerja dari asar hingga tengah malam, dan mendermakan gaji bulanan untuk tanzim dakwah.\n    * 🔑 **Kunci Amal:** Perbaharui keazaman dan setia melangkah di atas jejak para perintis dakwah tanpa goyah atau berpaling tadah."
@@ -3401,15 +3401,15 @@ window.ALRAQAIQ_DATA = {
           "paragraphs": [
             "Sama seperti di Mesir, daripada angkatan pejuang generasi awal di Iraq ialah: Abu Safwan al-Dabbagh, pengarang risalah *(Ma'a al-Nasyi'ah)* — sebuah risalah kecil yang ringkas lagi amat menarik.",
             "Seorang perawi yang dipercayai daripada kalangan sahabat seangkatannya menceritakan kepadaku, katanya:",
-            "> *“Beliau menghidap penyakit kanser, dan penderitaan sakitnya bertambah tenat pada tahun 1952 M; beliau terlantar di hospital selama beberapa hari. Seakan-akan beliau merasakan saat-saat akhir kehidupannya telah tiba, lalu beliau meminta untuk bertemu dengan pimpinan dakwah ketika itu. Maka pimpinan itu pun datang menziarahinya bersama beberapa orang da'i — antaranya ialah perawi kisah ini. Lalu beliau memaklumkan kepada mereka tentang kematiannya yang kian hampir, bersaksi bahawa tiada tuhan melainkan Allah, dan membaca sepotong ayat daripada al-Quran. Kemudian beliau bersalaman dengan pimpinan dakwah, mengisytiharkan pembaharuan baiahnya serta keteguhannya di atas jalan dakwah ini, lalu memesankan kepada mereka salam kepada seluruh da'i yang ada ketika itu serta mereka yang bakal menyertai dakwah ini kelak. Kemudian beliau mengulangi kalimah syahadah sekali lagi, lalu beliau menghembuskan nafasnya yang terakhir sejurus selepas memperbaharui baiahnya.”*",
-            "Rahimahullah.",
+            "> *“Beliau menghidap penyakit kanser, dan penderitaan sakitnya bertambah tenat pada tahun 1952 M; beliau terlantar di hospital selama beberapa hari. Seakan-akan beliau merasakan saat-saat akhir kehidupannya telah tiba, lalu beliau meminta untuk bertemu dengan pimpinan dakwah ketika itu. Maka pimpinan itu pun datang menziarahinya bersama beberapa orang da‘i — antaranya ialah perawi kisah ini. Lalu beliau memaklumkan kepada mereka tentang kematiannya yang kian hampir, bersaksi bahawa tiada tuhan melainkan Allah, dan membaca sepotong ayat daripada al-Quran. Kemudian beliau bersalaman dengan pimpinan dakwah, mengisytiharkan pembaharuan baiahnya serta keteguhannya di atas jalan dakwah ini, lalu memesankan kepada mereka salam kepada seluruh da‘i yang ada ketika itu serta mereka yang bakal menyertai dakwah ini kelak. Kemudian beliau mengulangi kalimah syahadah sekali lagi, lalu beliau menghembuskan nafasnya yang terakhir sejurus selepas memperbaharui baiahnya.”*",
+            "Raḥimahullāh.",
             "Maka renungkanlah!",
             "Kemuliaan seumpama ini tidak dikurniakan melainkan kepada sesiapa yang hala tuju jiwanya sentiasa jujur sepanjang kehidupannya.",
             "Dan renungkanlah ketinggian cita-citanya: seakan-akan dia berada di balai pelepasan lapangan terbang atau di atas platform stesen kereta api sebagai seorang saudaramu yang telah mendahuluimu meninggalkan alam kehidupan ini — sedangkan barangkali ketika itu engkau belum pun dilahirkan lagi — menyampaikan ucapan selamat kepadamu dan mengirimkan salam untukmu, sambil menuntut daripadamu agar tetap teguh di atas jalan dakwah ini; jalan yang telah dirasainya tatkala sihat dan cergasnya, serta telah diujinya pada saat-saat akhir hembusan nafasnya, lalu beliau mendapati betapa manisnya melangkah menuju kepada Tuhan yang melimpahkan nikmat ke atas hamba-hamba-Nya.",
             "Sesungguhnya pada peristiwa itu terdapat pengajaran yang memadai bagi orang yang berakal budi, melebihi susunan kalam yang dihias indah mahupun retorik bahasa yang dibuat-buat.",
             "Benarlah bahawa keazaman jiwa (himmah) itu mempunyai darjat tingkatan; dan tidak akan memuncak ketinggian sesuatu keazaman pada saat pengakhirannya dan tatkala kematiannya melainkan sekiranya keazaman itu telah memuncak teguh sejak permulaannya.",
-            "Peristiwa dan kisah-kisah yang dilalui oleh seorang da'i ini wajar diambil daripadanya pengajaran dan iktibar; dan seorang yang berjiwa besar akan berdoa: *Ya Allah, himpunkanlah kami bersama mereka di negeri kemuliaan-Mu!*",
-            "Dan demikianlah Kami kisahkan kisah-kisah ini kepada para da'i Islam, moga-moga mereka dapat meneladaninya."
+            "Peristiwa dan kisah-kisah yang dilalui oleh seorang da‘i ini wajar diambil daripadanya pengajaran dan iktibar; dan seorang yang berjiwa besar akan berdoa: *Ya Allah, himpunkanlah kami bersama mereka di negeri kemuliaan-Mu!*",
+            "Dan demikianlah Kami kisahkan kisah-kisah ini kepada para da‘i Islam, moga-moga mereka dapat meneladaninya."
           ],
           "footnotes": [],
           "summary": "### *(Kemuliaan Tatkala Saat Kematian...!)*\n\n* Kisah Abu Safwan al-Dabbagh di Iraq (1952 M) yang memperbaharui baiah di atas katil hospital sejurus sebelum menghembuskan nafas terakhir.\n\n    * 🔑 **Kunci Amal:** Kejarlah husnul khatimah dengan menghembuskan nafas terakhir dalam keadaan teguh berbaiah dan beramal di jalan Allah.\n---"
@@ -3418,7 +3418,7 @@ window.ALRAQAIQ_DATA = {
       "footnotes": [
         {
           "id": 1,
-          "text": "Abdul Karim Zaidan, *Usul al-Da'wah*, hlm. 284."
+          "text": "Abdul Karim Zaidan, *Usul al-Da‘wah*, hlm. 284."
         },
         {
           "id": 2,
@@ -3430,11 +3430,11 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 4,
-          "text": "Ibnu Sa'ad, *al-Tabaqat al-Kubra*, jld. 2, hlm. 368."
+          "text": "Ibnu Sa‘d, *al-Tabaqat al-Kubra*, jld. 2, hlm. 368."
         },
         {
           "id": 5,
-          "text": "Ibnu Hajar al-'Asqalani, *al-Isabah fī Tamyiz al-Sahabah*, jld. 1, hlm. 28."
+          "text": "Ibnu Hajar al-‘Asqalānī, *al-Isabah fī Tamyiz al-Sahabah*, jld. 1, hlm. 28."
         },
         {
           "id": 6,
@@ -3446,7 +3446,7 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 8,
-          "text": "Ibnu Sa'ad, *al-Tabaqat al-Kubra*, jld. 5, hlm. 397."
+          "text": "Ibnu Sa‘d, *al-Tabaqat al-Kubra*, jld. 5, hlm. 397."
         },
         {
           "id": 9,
@@ -3466,18 +3466,18 @@ window.ALRAQAIQ_DATA = {
         },
         {
           "id": 13,
-          "text": "Hasan al-Banna, *Ila Ayi Syai'in Nad'u al-Nas*, Majmu'ah Rasa'il, hlm. 129.   ---"
+          "text": "Ḥasan al-Bannā, *Ila Ayi Syai'in Nad'u al-Nas*, Majmū‘ah Rasā’il, hlm. 129.   ---"
         }
       ],
-      "summary": "BAB 12: KISAH-KISAH \"HIBURAN\" PARA DA'I\n### *(Qiṣaṣ min Lahw al-Du'āt - قِصَصٌ مِنْ لَهْوِ الدُّعَاةِ)*\n\n* **Ringkasan Am Bab 12:**\n  Bab kemuncak yang penuh dengan sentuhan estetika dan paradoks sastera dakwah: Syeikh al-Rasyid menggunakan istilah *\"lahw\"* (hiburan/keseronokan) secara ironi. \"Hiburan\" bagi seorang da'i bukanlah bersenang-lenang atau membuang masa, tetapi \"hiburan\" mereka adalah berpenat-lelah menuntut ilmu, berhijrah, berjihad, meringkuk di penjara, dan syahid di jalan Allah!\n\n* **Intisari Subtajuk:**\n  * **• Kemuliaan dalam Kehidupan...:**\n    * Da'i hidup dengan kebebasan yang mematahkan belenggu syahwat dan harapan yang membakar keyakinan kemenangan.\n    * 🔑 **Kunci Amal:** Terbanglah tinggi laksana burung helang dengan sayap ilmu dan jihad, jangan biarkan dirimu terperangkap mematuk bangkai duniawi.\n  * **• Berdakwah Siang dan Malam:**\n    * Meneladani Nabi Nuh AS yang berdakwah tanpa henti malam dan siang, rahsia mahupun terang-terangan.\n    * 🔑 **Kunci Amal:** Teladani para rasul yang tidak pernah jemu menyampaikan risalah Islam pada setiap saat, baik siang mahupun malam.\n  * **• Berdakwah Ketika Langkah-Langkah Hijrah:**\n    * Nabi SAW tidak pernah lalai daripada berdakwah walau ketika diburu musuh dalam perjalanan hijrah (mengislamkan Buraidah al-Aslami).\n    * 🔑 **Kunci Amal:** Jadikan setiap langkah perjalanan dan musafir hidup sebagai peluang emas untuk mengajak manusia kepada kebaikan.\n  * **• Berdakwah di dalam Penjara:**\n    * Nabi Yusuf AS segera merebut peluang mentauhidkan dua penghuni penjara sebelum mentafsirkan mimpi mereka.\n    * 🔑 **Kunci Amal:** Tukarkan bilik tahanan atau kepungan mehnah menjadi madrasah dakwah yang memancarkan cahaya hidayah.\n  * **• Petunjuk Menghalang Rasa Mengantuk:**\n    * Abu Bakar al-Siddiq RA tidak pernah lena sehingga bermimpi kerana memikul beban riddah dan kedaulatan negara Islam.\n    * 🔑 **Kunci Amal:** Lawan rasa mengantuk dan lesu dengan kesedaran bahawa amanah dakwah menuntut kewaspadaan mata dan hati.\n  * **• Debu... !:**\n    * Abdullah bin Abbas RA tidur di hadapan pintu rumah sahabat demi menuntut hadis sehingga diselubungi debu angin panas.\n    * 🔑 **Kunci Amal:** Bergembiralah dengan debu-debu yang melekat di pakaian dan wajahmu di jalan Allah kerana ia menjadi perisai daripada api neraka.\n  * **• Kegemaran Mengangkat Beban yang Berat:**\n    * Kabilah al-Nakha' dalam perang al-Qadisiyah berlumba-lumba memikul beban pertempuran paling sukar.\n    * 🔑 **Kunci Amal:** Bersedialah memikul tugasan dakwah yang paling berat dan sukar sebagaimana kegemaran para pahlawan kabilah an-Nakha'.\n  * **• Kubu Tarbiah al-Asadiah:**\n    * Abu Wa'il Syaqiq membina kubu sempit di Kufah hanya untuk dirinya, kudanya dan senjatanya demi bersiap sedia untuk jihad.\n    * 🔑 **Kunci Amal:** Bina benteng tarbiah peribadi yang kukuh agar dirimu sentiasa bersiap siaga tatkala seruan jihad dilaungkan.\n  * **• Lenyaplah Waktu Terluang... !:**\n    * Umar bin Abdul Aziz menolak pelawaan rakan lamanya untuk berehat dengan lafaz: *\"Di manakah lagi adanya waktu terluang? Lenyaplah waktu terluang, maka tiada lagi masa lapang melainkan di sisi Allah!\"*\n    * 🔑 **Kunci Amal:** Ingati jeritan Umar bin Abdul Aziz: 'Lenyaplah waktu terluang!' Tiada lagi masa berehat melainkan di syurga Allah.\n  * **• Al-Kausaj Menjelajah Mencari Ilmu dengan Berjalan Kaki:**\n    * Al-Kausaj berjalan kaki dari Khurasan ke Baghdad demi mengesahkan masalah fiqh di hadapan Imam Ahmad.\n    * 🔑 **Kunci Amal:** Tabah menuntut ilmu dakwah dan bersedia berkorban tenaga serta wang ringgit demi mendalami kefahaman syariat.\n  * **• Ulama Mazhab Hanbali Memelihara Keterampilan dan Wibawa:**\n    * Ibnu Aqil tidak mensia-siakan walau sesaat, berfikir tentang dakwah tatkala berbaring; Muhammad bin Ahmad al-Dabbahi yang memancarkan tanda kesungguhan pada raut wajahnya.\n    * 🔑 **Kunci Amal:** Pelihara keterampilan, kerapian penampilan, dan wibawa da'i agar dakwah Islam dihormati dan dipandang tinggi.\n  * **• Sahabat-Sahabat Imam al-Banna Memperbaharui Jejak Ini:**\n    * Berjaga malam, bekerja dari asar hingga tengah malam, dan mendermakan gaji bulanan untuk tanzim dakwah.\n    * 🔑 **Kunci Amal:** Perbaharui keazaman dan setia melangkah di atas jejak para perintis dakwah tanpa goyah atau berpaling tadah.\n  * **• Kemuliaan Tatkala Saat Kematian... !:**\n    * Kisah Abu Safwan al-Dabbagh di Iraq (1952 M) yang memperbaharui baiah di atas katil hospital sejurus sebelum menghembuskan nafas terakhir.\n\n    * 🔑 **Kunci Amal:** Kejarlah husnul khatimah dengan menghembuskan nafas terakhir dalam keadaan teguh berbaiah dan beramal di jalan Allah.\n---"
+      "summary": "BAB 12: KISAH-KISAH \"HIBURAN\" PARA DA'I\n### *(Qiṣaṣ min Lahw al-Du'āt - قِصَصٌ مِنْ لَهْوِ الدُّعَاةِ)*\n\n* **Ringkasan Am Bab 12:**\n  Bab kemuncak yang penuh dengan sentuhan estetika dan paradoks sastera dakwah: Syeikh al-Rāsyid menggunakan istilah *\"lahw\"* (hiburan/keseronokan) secara ironi. \"Hiburan\" bagi seorang da‘i bukanlah bersenang-lenang atau membuang masa, tetapi \"hiburan\" mereka adalah berpenat-lelah menuntut ilmu, berhijrah, berjihad, meringkuk di penjara, dan syahid di jalan Allah!\n\n* **Intisari Subtajuk:**\n  * **• Kemuliaan dalam Kehidupan...:**\n    * Da‘i hidup dengan kebebasan yang mematahkan belenggu syahwat dan harapan yang membakar keyakinan kemenangan.\n    * 🔑 **Kunci Amal:** Terbanglah tinggi laksana burung helang dengan sayap ilmu dan jihad, jangan biarkan dirimu terperangkap mematuk bangkai duniawi.\n  * **• Berdakwah Siang dan Malam:**\n    * Meneladani Nabi Nuh AS yang berdakwah tanpa henti malam dan siang, rahsia mahupun terang-terangan.\n    * 🔑 **Kunci Amal:** Teladani para rasul yang tidak pernah jemu menyampaikan risalah Islam pada setiap saat, baik siang mahupun malam.\n  * **• Berdakwah Ketika Langkah-Langkah Hijrah:**\n    * Nabi SAW tidak pernah lalai daripada berdakwah walau ketika diburu musuh dalam perjalanan hijrah (mengislamkan Buraidah al-Aslami).\n    * 🔑 **Kunci Amal:** Jadikan setiap langkah perjalanan dan musafir hidup sebagai peluang emas untuk mengajak manusia kepada kebaikan.\n  * **• Berdakwah di dalam Penjara:**\n    * Nabi Yusuf AS segera merebut peluang mentauhidkan dua penghuni penjara sebelum mentafsirkan mimpi mereka.\n    * 🔑 **Kunci Amal:** Tukarkan bilik tahanan atau kepungan mehnah menjadi madrasah dakwah yang memancarkan cahaya hidayah.\n  * **• Petunjuk Menghalang Rasa Mengantuk:**\n    * Abu Bakar al-Siddiq RA tidak pernah lena sehingga bermimpi kerana memikul beban riddah dan kedaulatan negara Islam.\n    * 🔑 **Kunci Amal:** Lawan rasa mengantuk dan lesu dengan kesedaran bahawa amanah dakwah menuntut kewaspadaan mata dan hati.\n  * **• Debu... !:**\n    * Abdullah bin Abbas RA tidur di hadapan pintu rumah sahabat demi menuntut hadis sehingga diselubungi debu angin panas.\n    * 🔑 **Kunci Amal:** Bergembiralah dengan debu-debu yang melekat di pakaian dan wajahmu di jalan Allah kerana ia menjadi perisai daripada api neraka.\n  * **• Kegemaran Mengangkat Beban yang Berat:**\n    * Kabilah al-Nakha' dalam perang al-Qadisiyah berlumba-lumba memikul beban pertempuran paling sukar.\n    * 🔑 **Kunci Amal:** Bersedialah memikul tugasan dakwah yang paling berat dan sukar sebagaimana kegemaran para pahlawan kabilah an-Nakha'.\n  * **• Kubu Tarbiah al-Asadiah:**\n    * Abu Wa'il Syaqiq membina kubu sempit di Kufah hanya untuk dirinya, kudanya dan senjatanya demi bersiap sedia untuk jihad.\n    * 🔑 **Kunci Amal:** Bina benteng tarbiah peribadi yang kukuh agar dirimu sentiasa bersiap siaga tatkala seruan jihad dilaungkan.\n  * **• Lenyaplah Waktu Terluang... !:**\n    * Umar bin Abdul Aziz menolak pelawaan rakan lamanya untuk berehat dengan lafaz: *\"Di manakah lagi adanya waktu terluang? Lenyaplah waktu terluang, maka tiada lagi masa lapang melainkan di sisi Allah!\"*\n    * 🔑 **Kunci Amal:** Ingati jeritan Umar bin Abdul Aziz: 'Lenyaplah waktu terluang!' Tiada lagi masa berehat melainkan di syurga Allah.\n  * **• Al-Kausaj Menjelajah Mencari Ilmu dengan Berjalan Kaki:**\n    * Al-Kausaj berjalan kaki dari Khurasan ke Baghdad demi mengesahkan masalah fiqh di hadapan Imam Ahmad.\n    * 🔑 **Kunci Amal:** Tabah menuntut ilmu dakwah dan bersedia berkorban tenaga serta wang ringgit demi mendalami kefahaman syariat.\n  * **• Ulama Mazhab Hanbali Memelihara Keterampilan dan Wibawa:**\n    * Ibnu Aqil tidak mensia-siakan walau sesaat, berfikir tentang dakwah tatkala berbaring; Muhammad bin Ahmad al-Dabbahi yang memancarkan tanda kesungguhan pada raut wajahnya.\n    * 🔑 **Kunci Amal:** Pelihara keterampilan, kerapian penampilan, dan wibawa da‘i agar dakwah Islam dihormati dan dipandang tinggi.\n  * **• Sahabat-Sahabat Imam al-Banna Memperbaharui Jejak Ini:**\n    * Berjaga malam, bekerja dari asar hingga tengah malam, dan mendermakan gaji bulanan untuk tanzim dakwah.\n    * 🔑 **Kunci Amal:** Perbaharui keazaman dan setia melangkah di atas jejak para perintis dakwah tanpa goyah atau berpaling tadah.\n  * **• Kemuliaan Tatkala Saat Kematian... !:**\n    * Kisah Abu Safwan al-Dabbagh di Iraq (1952 M) yang memperbaharui bay‘ah di atas katil hospital sejurus sebelum menghembuskan nafas terakhir.\n\n    * 🔑 **Kunci Amal:** Kejarlah husnul khatimah dengan menghembuskan nafas terakhir dalam keadaan teguh berbaiah dan beramal di jalan Allah.\n---"
     }
   ],
   "quotes": [
     {
       "id": 1,
       "number": 1,
-      "speaker": "Syeikh Abu al-Hasan al-Nadwi rahimahullah",
-      "tokoh": "Syeikh Abu al-Hasan al-Nadwi rahimahullah",
+      "speaker": "Syeikh Abu al-Ḥasan al-Nadwī raḥimahullāh",
+      "tokoh": "Syeikh Abu al-Ḥasan al-Nadwī raḥimahullāh",
       "category": "haraki",
       "arabic": "لَابُدَّ مِنْ تَخْرِيجِ رِجَالٍ يَحْمِلُونَ عِبْءَ الدَّعْوَةِ، وَيَقُودُونَ سَفِينَتَهَا، وَيُرَبُّونَ جِيلاً آخَرَ، وَيَسُدُّونَ كُلَّ فَرَاغٍ... وَكُلُّ دَعْوَةٍ لَا تُعْنَى بِالتَّرْبِيَةِ فَهِيَ مَحْكُومٌ عَلَيْهَا بِالإِفْلَاسِ الكَادِرِيِّ.",
       "translation": "“Mestilah melahirkan tokoh-tokoh yang memikul bebanan dakwah dan mengemudi bahteranya, mentarbiah generasi seterusnya, serta mengisi setiap kekosongan. Mana-mana gerakan, dakwah, mahupun institusi—sekukuh mana pun keadaannya atau sekaya mana pun ia dengan tokoh-tokoh—tetap terdedah kepada bahaya. Tokoh-tokohnya tidak mustahil akan lenyap seorang demi seorang, lalu pada suatu hari nanti ia akan mengalami kebankrapan kader.”",
@@ -3494,8 +3494,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 2,
       "number": 2,
-      "speaker": "Samnun al-Muhibb rahimahullah",
-      "tokoh": "Samnun al-Muhibb rahimahullah",
+      "speaker": "Samnun al-Muhibb raḥimahullāh",
+      "tokoh": "Samnun al-Muhibb raḥimahullāh",
       "category": "salaf",
       "arabic": "مَنْ كَانَتْ لَهُ فِرَاسَةٌ فِي نَفْسِهِ فَعَرَفَهَا: كَانَتْ فِرَاسَتُهُ فِي غَيْرِهِ صَحِيحَةً.",
       "translation": "“Sesungguhnya sesiapa yang memiliki firasat meneliti dirinya lalu mengenali hakikat dirinya, nescaya firasatnya terhadap orang lain menjadi benar dan tepat.”",
@@ -3512,14 +3512,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 3,
       "number": 3,
-      "speaker": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
-      "tokoh": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
+      "speaker": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
+      "tokoh": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
       "category": "haraki",
       "arabic": "عَشَرَةُ أَرْكَانٍ لِتَرْبِيَةِ رِجَالِ الدَّعْوَةِ: الِاعْتِنَاءُ بِالصَّلَاةِ، وَأَدَبُ الأُخُوَّةِ، وَالأُنْسُ بِالتَّعَبِ، وَالشَّوْقُ إِلَى الجِهَادِ، وَالطَّاعَةُ، وَخِفَّةُ الحِمْلِ، وَتَرَقُّبُ المَوْتِ، وَحُبُّ اللَّهِ، وَالمُفَاصَلَةُ، وَالصَّبْرُ عَلَى المِحْنَةِ.",
       "translation": "“Sepuluh rukun asas dalam mentarbiah rijal dakwah: mengambil berat terhadap solat, menghayati adab persaudaraan, merasa manis dengan kepenatan berkorban, rindu kepada jihad dan syahid, disiplin ketaatan, meringankan beban keduniaan, sentiasa mengintai kematian, mencintai Allah dengan khauf, pemisahan mutlak daripada nifak, dan sabar menempuh mehnah.”",
-      "dimensi": "Kesepaduan neraca tarbiah menyelamatkan da'i daripada ketempangan ekstremisme: mengelakkan gerakan daripada sekadar menjadi madrasah tasawuf yang pasif, wacana intelektual yang kering, atau parti politik yang opportunis.",
-      "dimensi_haraki": "Kesepaduan neraca tarbiah menyelamatkan da'i daripada ketempangan ekstremisme: mengelakkan gerakan daripada sekadar menjadi madrasah tasawuf yang pasif, wacana intelektual yang kering, atau parti politik yang opportunis.",
-      "quote": "«عَشَرَةُ أَرْكَانٍ لِتَرْبِيَةِ رِجَالِ الدَّعْوَةِ: الِاعْتِنَاءُ بِالصَّلَاةِ، وَأَدَبُ الأُخُوَّةِ، وَالأُنْسُ بِالتَّعَبِ، وَالشَّوْقُ إِلَى الجِهَادِ، وَالطَّاعَةُ، وَخِفَّةُ الحِمْلِ، وَتَرَقُّبُ المَوْتِ، وَحُبُّ اللَّهِ، وَالمُفَاصَلَةُ، وَالصَّبْرُ عَلَى المِحْنَةِ.»\n\n“Sepuluh rukun asas dalam mentarbiah rijal dakwah: mengambil berat terhadap solat, menghayati adab persaudaraan, merasa manis dengan kepenatan berkorban, rindu kepada jihad dan syahid, disiplin ketaatan, meringankan beban keduniaan, sentiasa mengintai kematian, mencintai Allah dengan khauf, pemisahan mutlak daripada nifak, dan sabar menempuh mehnah.”\n\n⚔️ Fiqh Tarbawi Haraki: Kesepaduan neraca tarbiah menyelamatkan da'i daripada ketempangan ekstremisme: mengelakkan gerakan daripada sekadar menjadi madrasah tasawuf yang pasif, wacana intelektual yang kering, atau parti politik yang opportunis.",
+      "dimensi": "Kesepaduan neraca tarbiah menyelamatkan da‘i daripada ketempangan ekstremisme: mengelakkan gerakan daripada sekadar menjadi madrasah tasawuf yang pasif, wacana intelektual yang kering, atau parti politik yang opportunis.",
+      "dimensi_haraki": "Kesepaduan neraca tarbiah menyelamatkan da‘i daripada ketempangan ekstremisme: mengelakkan gerakan daripada sekadar menjadi madrasah tasawuf yang pasif, wacana intelektual yang kering, atau parti politik yang opportunis.",
+      "quote": "«عَشَرَةُ أَرْكَانٍ لِتَرْبِيَةِ رِجَالِ الدَّعْوَةِ: الِاعْتِنَاءُ بِالصَّلَاةِ، وَأَدَبُ الأُخُوَّةِ، وَالأُنْسُ بِالتَّعَبِ، وَالشَّوْقُ إِلَى الجِهَادِ، وَالطَّاعَةُ، وَخِفَّةُ الحِمْلِ، وَتَرَقُّبُ المَوْتِ، وَحُبُّ اللَّهِ، وَالمُفَاصَلَةُ، وَالصَّبْرُ عَلَى المِحْنَةِ.»\n\n“Sepuluh rukun asas dalam mentarbiah rijal dakwah: mengambil berat terhadap solat, menghayati adab persaudaraan, merasa manis dengan kepenatan berkorban, rindu kepada jihad dan syahid, disiplin ketaatan, meringankan beban keduniaan, sentiasa mengintai kematian, mencintai Allah dengan khauf, pemisahan mutlak daripada nifak, dan sabar menempuh mehnah.”\n\n⚔️ Fiqh Tarbawi Haraki: Kesepaduan neraca tarbiah menyelamatkan da‘i daripada ketempangan ekstremisme: mengelakkan gerakan daripada sekadar menjadi madrasah tasawuf yang pasif, wacana intelektual yang kering, atau parti politik yang opportunis.",
       "chapterIndex": 2,
       "chapter_id": 2,
       "chapterNumber": "MUKADIMAH",
@@ -3535,9 +3535,9 @@ window.ALRAQAIQ_DATA = {
       "category": "syair",
       "arabic": "سَاكِنَةٌ ، فِي صَمْتِهَا ، أَبْيَنُ مِمَّنْ يَنْطِقُ ... وَإِنْ وَنَتْ وَقْفَتُهَا : أَعْجَلَهَا المُنْطَلَقُ\nلَكِنَّهَا مُؤْمِنَةٌ ، هَيْهَاتَ ، لَا تَسْتَحْمِقُ ... بَيْنَ الضَّلَالِ وَالهُدَى : يَبْدُو لَهَا المُفْتَرَقُ",
       "translation": "“Ia tenang, dalam diamnya ia lebih fasih berbicara daripada mereka yang berkata-kata ... Dan sekiranya ia terhenti seketika, pecutan tekadnya segera memacunya ke hadapan. Namun ia jiwa yang beriman, mustahil diperbodohkan ... Antara kesesatan dan petunjuk, amat jelas baginya simpang pemisah.”",
-      "dimensi": "Ketenangan jiwa mukminah bukanlah kelemahan, sebaliknya kekuatan hening yang melahirkan tindakan pantas dan berprinsip. Bashirah iman memandu da'i membezakan hakikat kebenaran daripada propaganda batil.",
-      "dimensi_haraki": "Ketenangan jiwa mukminah bukanlah kelemahan, sebaliknya kekuatan hening yang melahirkan tindakan pantas dan berprinsip. Bashirah iman memandu da'i membezakan hakikat kebenaran daripada propaganda batil.",
-      "quote": "«سَاكِنَةٌ ، فِي صَمْتِهَا ، أَبْيَنُ مِمَّنْ يَنْطِقُ ... وَإِنْ وَنَتْ وَقْفَتُهَا : أَعْجَلَهَا المُنْطَلَقُ\nلَكِنَّهَا مُؤْمِنَةٌ ، هَيْهَاتَ ، لَا تَسْتَحْمِقُ ... بَيْنَ الضَّلَالِ وَالهُدَى : يَبْدُو لَهَا المُفْتَرَقُ»\n\n“Ia tenang, dalam diamnya ia lebih fasih berbicara daripada mereka yang berkata-kata ... Dan sekiranya ia terhenti seketika, pecutan tekadnya segera memacunya ke hadapan. Namun ia jiwa yang beriman, mustahil diperbodohkan ... Antara kesesatan dan petunjuk, amat jelas baginya simpang pemisah.”\n\n⚔️ Fiqh Tarbawi Haraki: Ketenangan jiwa mukminah bukanlah kelemahan, sebaliknya kekuatan hening yang melahirkan tindakan pantas dan berprinsip. Bashirah iman memandu da'i membezakan hakikat kebenaran daripada propaganda batil.",
+      "dimensi": "Ketenangan jiwa mukminah bukanlah kelemahan, sebaliknya kekuatan hening yang melahirkan tindakan pantas dan berprinsip. Bashirah iman memandu da‘i membezakan hakikat kebenaran daripada propaganda batil.",
+      "dimensi_haraki": "Ketenangan jiwa mukminah bukanlah kelemahan, sebaliknya kekuatan hening yang melahirkan tindakan pantas dan berprinsip. Bashirah iman memandu da‘i membezakan hakikat kebenaran daripada propaganda batil.",
+      "quote": "«سَاكِنَةٌ ، فِي صَمْتِهَا ، أَبْيَنُ مِمَّنْ يَنْطِقُ ... وَإِنْ وَنَتْ وَقْفَتُهَا : أَعْجَلَهَا المُنْطَلَقُ\nلَكِنَّهَا مُؤْمِنَةٌ ، هَيْهَاتَ ، لَا تَسْتَحْمِقُ ... بَيْنَ الضَّلَالِ وَالهُدَى : يَبْدُو لَهَا المُفْتَرَقُ»\n\n“Ia tenang, dalam diamnya ia lebih fasih berbicara daripada mereka yang berkata-kata ... Dan sekiranya ia terhenti seketika, pecutan tekadnya segera memacunya ke hadapan. Namun ia jiwa yang beriman, mustahil diperbodohkan ... Antara kesesatan dan petunjuk, amat jelas baginya simpang pemisah.”\n\n⚔️ Fiqh Tarbawi Haraki: Ketenangan jiwa mukminah bukanlah kelemahan, sebaliknya kekuatan hening yang melahirkan tindakan pantas dan berprinsip. Bashirah iman memandu da‘i membezakan hakikat kebenaran daripada propaganda batil.",
       "chapterIndex": 2,
       "chapter_id": 2,
       "chapterNumber": "MUKADIMAH",
@@ -3566,14 +3566,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 6,
       "number": 6,
-      "speaker": "Abu Sulaiman Muhammad al-Sijistani al-Mantiqi rahimahullah",
-      "tokoh": "Abu Sulaiman Muhammad al-Sijistani al-Mantiqi rahimahullah",
+      "speaker": "Abu Sulaiman Muhammad al-Sijistani al-Mantiqi raḥimahullāh",
+      "tokoh": "Abu Sulaiman Muhammad al-Sijistani al-Mantiqi raḥimahullāh",
       "category": "salaf",
       "arabic": "سَأَلْنَا الأَرْضَ فَأَخْبَرَتْنَا أَنَّهَا تُوَارِي الأَجْسَادَ وَالجِيَفَ، لَا الإِيمَانَ وَالعِلْمَ، وَلَا الشَّرَفَ وَالتَّوْحِيدَ، وَلَا الصَّلَاحَ وَالعَدْلَ.",
       "translation": "“Sesungguhnya kami telah bertanya kepada bumi dan bumi telah memberitahu kami: bahawa bumi hanya membalut jasad, bangkai, dan tubuh kasar; bukannya membalut keimanan dan ilmu, bukan kemuliaan maruah dan tauhid, dan bukan pula kesolehan serta keadilan.”",
-      "dimensi": "Hujah balasan akal dan rohani terhadap nihilisme: jasad mungkin hancur dimakan tanah, namun rekod perjuangan, akidah tauhid, dan legasi dakwah para syuhada dan da'i kekal hidup bersinar di sisi Rabbul Jalil.",
-      "dimensi_haraki": "Hujah balasan akal dan rohani terhadap nihilisme: jasad mungkin hancur dimakan tanah, namun rekod perjuangan, akidah tauhid, dan legasi dakwah para syuhada dan da'i kekal hidup bersinar di sisi Rabbul Jalil.",
-      "quote": "«سَأَلْنَا الأَرْضَ فَأَخْبَرَتْنَا أَنَّهَا تُوَارِي الأَجْسَادَ وَالجِيَفَ، لَا الإِيمَانَ وَالعِلْمَ، وَلَا الشَّرَفَ وَالتَّوْحِيدَ، وَلَا الصَّلَاحَ وَالعَدْلَ.»\n\n“Sesungguhnya kami telah bertanya kepada bumi dan bumi telah memberitahu kami: bahawa bumi hanya membalut jasad, bangkai, dan tubuh kasar; bukannya membalut keimanan dan ilmu, bukan kemuliaan maruah dan tauhid, dan bukan pula kesolehan serta keadilan.”\n\n⚔️ Fiqh Tarbawi Haraki: Hujah balasan akal dan rohani terhadap nihilisme: jasad mungkin hancur dimakan tanah, namun rekod perjuangan, akidah tauhid, dan legasi dakwah para syuhada dan da'i kekal hidup bersinar di sisi Rabbul Jalil.",
+      "dimensi": "Hujah balasan akal dan rohani terhadap nihilisme: jasad mungkin hancur dimakan tanah, namun rekod perjuangan, akidah tauhid, dan legasi dakwah para syuhadā’ dan da‘i kekal hidup bersinar di sisi Rabbul Jalil.",
+      "dimensi_haraki": "Hujah balasan akal dan rohani terhadap nihilisme: jasad mungkin hancur dimakan tanah, namun rekod perjuangan, akidah tauhid, dan legasi dakwah para syuhadā’ dan da‘i kekal hidup bersinar di sisi Rabbul Jalil.",
+      "quote": "«سَأَلْنَا الأَرْضَ فَأَخْبَرَتْنَا أَنَّهَا تُوَارِي الأَجْسَادَ وَالجِيَفَ، لَا الإِيمَانَ وَالعِلْمَ، وَلَا الشَّرَفَ وَالتَّوْحِيدَ، وَلَا الصَّلَاحَ وَالعَدْلَ.»\n\n“Sesungguhnya kami telah bertanya kepada bumi dan bumi telah memberitahu kami: bahawa bumi hanya membalut jasad, bangkai, dan tubuh kasar; bukannya membalut keimanan dan ilmu, bukan kemuliaan maruah dan tauhid, dan bukan pula kesolehan serta keadilan.”\n\n⚔️ Fiqh Tarbawi Haraki: Hujah balasan akal dan rohani terhadap nihilisme: jasad mungkin hancur dimakan tanah, namun rekod perjuangan, akidah tauhid, dan legasi dakwah para syuhadā’ dan da‘i kekal hidup bersinar di sisi Rabbul Jalil.",
       "chapterIndex": 2,
       "chapter_id": 2,
       "chapterNumber": "MUKADIMAH",
@@ -3584,8 +3584,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 7,
       "number": 7,
-      "speaker": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
-      "tokoh": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
+      "speaker": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
+      "tokoh": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
       "category": "haraki",
       "arabic": "إِنَّ الحِكْمَةَ الإِسْلَامِيَّةَ تَحْتَوِي عَلَى الحَقِيقَةِ الأَبَدِيَّةِ؛ لَا تَمُرُّ بِأَطْوَارِ النُّشُوءِ الَّتِي تَعْقُبُ الجَهَالَةَ، بَلْ هِيَ صَالِحَةٌ لِلْبَدْءِ كَصَلَاحِهَا لِلْخَتْمِ.",
       "translation": "“Sesungguhnya hikmah Islam itu mengandungi kebenaran yang abadi; ia tidak melalui fasa evolusi yang muncul selepas zaman kejahilan, bahkan ia terbukti relevan sejak permulaan kehidupan manusia persis relevannya pada fasa penamat dunia.”",
@@ -3602,14 +3602,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 8,
       "number": 8,
-      "speaker": "Samnun al-Muhibb rahimahullah",
-      "tokoh": "Samnun al-Muhibb rahimahullah",
+      "speaker": "Samnun al-Muhibb raḥimahullāh",
+      "tokoh": "Samnun al-Muhibb raḥimahullāh",
       "category": "salaf",
       "arabic": "مَنْ رَأَى عَيْبَ نَفْسِهِ عَمِيَ عَنْ عَيْبِ غَيْرِهِ، وَمَنِ اشْتَغَلَ بِمَا لَا يَعْنِيهِ فَاتَهُ مَا يَعْنِيهِ.",
       "translation": "“Barang siapa yang melihat keaiban dirinya sendiri, nescaya butalah matanya daripada melihat keaiban orang lain; dan barang siapa yang sibuk dengan perkara yang tidak berfaedah baginya, nescaya luputlah daripadanya apa yang benar-benar berfaedah baginya.”",
-      "dimensi": "Karakter asasi murabbi dan da'i rabbani ialah menumpukan tenaga membaiki kecacatan sendiri berbanding ghairah menyebarkan aib saudara seakidah, mengelakkan perpecahan saf daripada penyakit lidah dan syak wasangka.",
-      "dimensi_haraki": "Karakter asasi murabbi dan da'i rabbani ialah menumpukan tenaga membaiki kecacatan sendiri berbanding ghairah menyebarkan aib saudara seakidah, mengelakkan perpecahan saf daripada penyakit lidah dan syak wasangka.",
-      "quote": "«مَنْ رَأَى عَيْبَ نَفْسِهِ عَمِيَ عَنْ عَيْبِ غَيْرِهِ، وَمَنِ اشْتَغَلَ بِمَا لَا يَعْنِيهِ فَاتَهُ مَا يَعْنِيهِ.»\n\n“Barang siapa yang melihat keaiban dirinya sendiri, nescaya butalah matanya daripada melihat keaiban orang lain; dan barang siapa yang sibuk dengan perkara yang tidak berfaedah baginya, nescaya luputlah daripadanya apa yang benar-benar berfaedah baginya.”\n\n⚔️ Fiqh Tarbawi Haraki: Karakter asasi murabbi dan da'i rabbani ialah menumpukan tenaga membaiki kecacatan sendiri berbanding ghairah menyebarkan aib saudara seakidah, mengelakkan perpecahan saf daripada penyakit lidah dan syak wasangka.",
+      "dimensi": "Karakter asasi murabbi dan da‘i rabbani ialah menumpukan tenaga membaiki kecacatan sendiri berbanding ghairah menyebarkan aib saudara seakidah, mengelakkan perpecahan saf daripada penyakit lidah dan syak wasangka.",
+      "dimensi_haraki": "Karakter asasi murabbi dan da‘i rabbani ialah menumpukan tenaga membaiki kecacatan sendiri berbanding ghairah menyebarkan aib saudara seakidah, mengelakkan perpecahan saf daripada penyakit lidah dan syak wasangka.",
+      "quote": "«مَنْ رَأَى عَيْبَ نَفْسِهِ عَمِيَ عَنْ عَيْبِ غَيْرِهِ، وَمَنِ اشْتَغَلَ بِمَا لَا يَعْنِيهِ فَاتَهُ مَا يَعْنِيهِ.»\n\n“Barang siapa yang melihat keaiban dirinya sendiri, nescaya butalah matanya daripada melihat keaiban orang lain; dan barang siapa yang sibuk dengan perkara yang tidak berfaedah baginya, nescaya luputlah daripadanya apa yang benar-benar berfaedah baginya.”\n\n⚔️ Fiqh Tarbawi Haraki: Karakter asasi murabbi dan da‘i rabbani ialah menumpukan tenaga membaiki kecacatan sendiri berbanding ghairah menyebarkan aib saudara seakidah, mengelakkan perpecahan saf daripada penyakit lidah dan syak wasangka.",
       "chapterIndex": 2,
       "chapter_id": 2,
       "chapterNumber": "MUKADIMAH",
@@ -3620,8 +3620,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 9,
       "number": 9,
-      "speaker": "Saidina al-Hasan bin Ali bin Abi Thalib RA",
-      "tokoh": "Saidina al-Hasan bin Ali bin Abi Thalib RA",
+      "speaker": "Saidina al-Ḥasan bin Ali bin Abi Thalib RA",
+      "tokoh": "Saidina al-Ḥasan bin Ali bin Abi Thalib RA",
       "category": "salaf",
       "arabic": "مَنِ ادَّامَ الِاخْتِلَافَ إِلَى المَسْجِدِ أَصَابَ إِحْدَى ثَمَانٍ: آيَةً مُحْكَمَةً، وَأَخاً مُسْتَفَاداً، وَعِلْماً مُسْتَطْرَفاً، وَرَحْمَةً مُنْتَظَرَةً، وَكَلِمَةً تَدُلُّهُ عَلَى هُدًى أَوْ تَرُدُّهُ عَنْ رَدًى، وَتَرْكَ الذَّنْبِ حَيَاءً أَوْ خَشْيَةً.",
       "translation": "“Sesiapa yang sentiasa berulang-alik ke masjid, dia akan memperoleh salah satu daripada lapan kebaikan: ayat al-Quran yang kukuh hukumnya, sahabat yang memberi manfaat, ilmu pengetahuan baharu, rahmat yang dinanti-nantikan, kalimah yang membimbingnya ke arah petunjuk atau mencegahnya daripada kebinasaan, serta meninggalkan dosa sama ada kerana dorongan rasa malu ataupun kerana rasa takut kepada Allah SWT.”",
@@ -3638,8 +3638,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 10,
       "number": 10,
-      "speaker": "Mustafa Sadiq al-Rafi'i rahimahullah",
-      "tokoh": "Mustafa Sadiq al-Rafi'i rahimahullah",
+      "speaker": "Mustafa Sadiq al-Rāfi‘ī raḥimahullāh",
+      "tokoh": "Mustafa Sadiq al-Rāfi‘ī raḥimahullāh",
       "category": "salaf",
       "arabic": "المَسْجِدُ هُوَ تَصْحِيحٌ لِلْعَالَمِ المُضْطَرِبِ مِنْ حَوْلِهِ؛ تَقِفُ الدُّنْيَا بِكُلِّ قِيَمِهَا المَادِّيَّةِ عِنْدَ جُدْرَانِهِ لَا تَتَجَاوَزُهَا إِلَى دَاخِلِهِ.",
       "translation": "“Masjid merupakan pembetulan bagi dunia yang sentiasa bergelora dan bercelaru di sekelilingnya; duniawi dengan segala nilai kebendaannya terhenti di luar dindingnya tanpa dibenarkan menceroboh masuk ke dalamnya.”",
@@ -3674,14 +3674,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 12,
       "number": 12,
-      "speaker": "Abdullah bin al-Mubarak rahimahullah",
-      "tokoh": "Abdullah bin al-Mubarak rahimahullah",
+      "speaker": "Abdullah bin al-Mubārak raḥimahullāh",
+      "tokoh": "Abdullah bin al-Mubārak raḥimahullāh",
       "category": "salaf",
       "arabic": "اغْتَنِمْ رَكْعَتَيْنِ زُلْفَى إِلَى اللهِ ... إِذَا كُنْتَ فَارِغاً مُسْتَرِيحَا\nوَإِذَا هَمَمْتَ بِالنُّطْقِ بِالبَاطِلِ ... فَاجْعَلْ مَكَانَهُ تَسْبِيحَا",
       "translation": "“Rebutlah peluang dua rakaat untuk mendekatkan diri kepada Allah ... tatkala engkau sedang lapang dan berehat. Dan apabila engkau terdorong untuk menuturkan perkara yang batil ... maka gantikanlah tempatnya dengan tasbih.”",
-      "dimensi": "Pengurusan waktu lapang da'i: mengisi sela rehat dengan nafilah dan zikir memelihara lidah daripada tergelincir ke lembah umpatan, perbalahan tanzim, dan perbualan sia-sia.",
-      "dimensi_haraki": "Pengurusan waktu lapang da'i: mengisi sela rehat dengan nafilah dan zikir memelihara lidah daripada tergelincir ke lembah umpatan, perbalahan tanzim, dan perbualan sia-sia.",
-      "quote": "«اغْتَنِمْ رَكْعَتَيْنِ زُلْفَى إِلَى اللهِ ... إِذَا كُنْتَ فَارِغاً مُسْتَرِيحَا\nوَإِذَا هَمَمْتَ بِالنُّطْقِ بِالبَاطِلِ ... فَاجْعَلْ مَكَانَهُ تَسْبِيحَا»\n\n“Rebutlah peluang dua rakaat untuk mendekatkan diri kepada Allah ... tatkala engkau sedang lapang dan berehat. Dan apabila engkau terdorong untuk menuturkan perkara yang batil ... maka gantikanlah tempatnya dengan tasbih.”\n\n⚔️ Fiqh Tarbawi Haraki: Pengurusan waktu lapang da'i: mengisi sela rehat dengan nafilah dan zikir memelihara lidah daripada tergelincir ke lembah umpatan, perbalahan tanzim, dan perbualan sia-sia.",
+      "dimensi": "Pengurusan waktu lapang da‘i: mengisi sela rehat dengan nafilah dan zikir memelihara lidah daripada tergelincir ke lembah umpatan, perbalahan tanzim, dan perbualan sia-sia.",
+      "dimensi_haraki": "Pengurusan waktu lapang da‘i: mengisi sela rehat dengan nafilah dan zikir memelihara lidah daripada tergelincir ke lembah umpatan, perbalahan tanzim, dan perbualan sia-sia.",
+      "quote": "«اغْتَنِمْ رَكْعَتَيْنِ زُلْفَى إِلَى اللهِ ... إِذَا كُنْتَ فَارِغاً مُسْتَرِيحَا\nوَإِذَا هَمَمْتَ بِالنُّطْقِ بِالبَاطِلِ ... فَاجْعَلْ مَكَانَهُ تَسْبِيحَا»\n\n“Rebutlah peluang dua rakaat untuk mendekatkan diri kepada Allah ... tatkala engkau sedang lapang dan berehat. Dan apabila engkau terdorong untuk menuturkan perkara yang batil ... maka gantikanlah tempatnya dengan tasbih.”\n\n⚔️ Fiqh Tarbawi Haraki: Pengurusan waktu lapang da‘i: mengisi sela rehat dengan nafilah dan zikir memelihara lidah daripada tergelincir ke lembah umpatan, perbalahan tanzim, dan perbualan sia-sia.",
       "chapterIndex": 3,
       "chapter_id": 3,
       "chapterNumber": "BAB 1",
@@ -3692,8 +3692,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 13,
       "number": 13,
-      "speaker": "Imam Sa'id bin al-Musayab rahimahullah",
-      "tokoh": "Imam Sa'id bin al-Musayab rahimahullah",
+      "speaker": "Imam Sa‘īd bin al-Musayab raḥimahullāh",
+      "tokoh": "Imam Sa‘īd bin al-Musayab raḥimahullāh",
       "category": "salaf",
       "arabic": "مَا أَذَّنَ المُؤَذِّنُ مُنْذُ ثَلَاثِينَ سَنَةً إِلَّا وَأَنَا فِي المَسْجِدِ، وَمَا نَظَرْتُ فِي قَفَا رَجُلٍ فِي الصَّلَاةِ مُنْذُ أَرْبَعِينَ سَنَةً.",
       "translation": "“Tidaklah azan dilaungkan oleh muazin sejak tiga puluh tahun lamanya melainkan aku telah pun berada di dalam masjid; dan aku tidak pernah melihat belakang kepala jemaah lain dalam solat sejak empat puluh tahun (kerana sentiasa di saf pertama).”",
@@ -3728,8 +3728,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 15,
       "number": 15,
-      "speaker": "Ibrahim bin Maimun al-Marwazi rahimahullah",
-      "tokoh": "Ibrahim bin Maimun al-Marwazi rahimahullah",
+      "speaker": "Ibrahim bin Maimun al-Marwazi raḥimahullāh",
+      "tokoh": "Ibrahim bin Maimun al-Marwazi raḥimahullāh",
       "category": "salaf",
       "arabic": "كَانَ إِذَا رَفَعَ المِطْرَقَةَ لِيَضْرِبَ بِهَا عَلَى السَّنْدَانِ فَسَمِعَ الأَذَانَ: لَمْ يَرُدَّهَا، بَلْ أَلْقَاهَا وَقَامَ إِلَى الصَّلَاةِ.",
       "translation": "“Apabila beliau telah mengangkat tukul besinya untuk mengetuk landasan lalu mendengar seruan azan: beliau tidak sekali-kali menghentakkannya ke bawah, bahkan terus melepaskannya dan segera berdiri menuju ke solat.”",
@@ -3746,14 +3746,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 16,
       "number": 16,
-      "speaker": "Sulaiman bin Hamzah al-Maqdisi rahimahullah",
-      "tokoh": "Sulaiman bin Hamzah al-Maqdisi rahimahullah",
+      "speaker": "Sulaiman bin Hamzah al-Maqdisi raḥimahullāh",
+      "tokoh": "Sulaiman bin Hamzah al-Maqdisi raḥimahullāh",
       "category": "salaf",
       "arabic": "مَا صَلَّيْتُ فَرِيضَةً مُنْفَرِداً إِلَّا مَرَّتَيْنِ، وَكَأَنِّي لَمْ أُصَلِّهِمَا قَطُّ.",
       "translation": "“Aku tidak pernah menunaikan solat fardu secara bersendirian melainkan sebanyak dua kali sahaja seumur hidupku, dan seolah-olah aku tidak pernah menunaikannya sama sekali (kerana rasa dukacita yang amat mendalam).”",
-      "dimensi": "Jiwa jama'i yang mendarah daging: solat berjemaah adalah mikrokosmos kepada kesatuan saf harakah; meninggalkannya secara bersendirian adalah satu kerugian besar bagi peribadi pejuang.",
-      "dimensi_haraki": "Jiwa jama'i yang mendarah daging: solat berjemaah adalah mikrokosmos kepada kesatuan saf harakah; meninggalkannya secara bersendirian adalah satu kerugian besar bagi peribadi pejuang.",
-      "quote": "«مَا صَلَّيْتُ فَرِيضَةً مُنْفَرِداً إِلَّا مَرَّتَيْنِ، وَكَأَنِّي لَمْ أُصَلِّهِمَا قَطُّ.»\n\n“Aku tidak pernah menunaikan solat fardu secara bersendirian melainkan sebanyak dua kali sahaja seumur hidupku, dan seolah-olah aku tidak pernah menunaikannya sama sekali (kerana rasa dukacita yang amat mendalam).”\n\n⚔️ Fiqh Tarbawi Haraki: Jiwa jama'i yang mendarah daging: solat berjemaah adalah mikrokosmos kepada kesatuan saf harakah; meninggalkannya secara bersendirian adalah satu kerugian besar bagi peribadi pejuang.",
+      "dimensi": "Jiwa jamā‘ī yang mendarah daging: solat berjemaah adalah mikrokosmos kepada kesatuan saf harakah; meninggalkannya secara bersendirian adalah satu kerugian besar bagi peribadi pejuang.",
+      "dimensi_haraki": "Jiwa jamā‘ī yang mendarah daging: solat berjemaah adalah mikrokosmos kepada kesatuan saf harakah; meninggalkannya secara bersendirian adalah satu kerugian besar bagi peribadi pejuang.",
+      "quote": "«مَا صَلَّيْتُ فَرِيضَةً مُنْفَرِداً إِلَّا مَرَّتَيْنِ، وَكَأَنِّي لَمْ أُصَلِّهِمَا قَطُّ.»\n\n“Aku tidak pernah menunaikan solat fardu secara bersendirian melainkan sebanyak dua kali sahaja seumur hidupku, dan seolah-olah aku tidak pernah menunaikannya sama sekali (kerana rasa dukacita yang amat mendalam).”\n\n⚔️ Fiqh Tarbawi Haraki: Jiwa jamā‘ī yang mendarah daging: solat berjemaah adalah mikrokosmos kepada kesatuan saf harakah; meninggalkannya secara bersendirian adalah satu kerugian besar bagi peribadi pejuang.",
       "chapterIndex": 3,
       "chapter_id": 3,
       "chapterNumber": "BAB 1",
@@ -3764,8 +3764,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 17,
       "number": 17,
-      "speaker": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
-      "tokoh": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
+      "speaker": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
+      "tokoh": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
       "category": "haraki",
       "arabic": "لَا يُشَدُّ مُلْكُ حَرَكَةٍ دَعَوِيَّةٍ تَدَّعِي حَمْلَ رَايَةِ الإِسْلَامِ حَتَّى يُسَبِّحَ أَبْنَاؤُهَا بِالعَشِيِّ وَالإِشْرَاقِ كَمَا سَبَّحَ دَاوُودُ عَلَيْهِ السَّلَامُ.",
       "translation": "“Mana-mana gerakan dakwah yang mendakwa dirinya membawa panji Islam tidak akan dapat mengukuhkan kekuasaannya pada hari ini dan tidak akan beroleh kemenangan selagi mana para anggotanya tidak bertasbih memuji Allah pada waktu petang dan pagi sepertimana Nabi Daud AS bertasbih.”",
@@ -3782,14 +3782,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 18,
       "number": 18,
-      "speaker": "Penyair Walid al-A'zami rahimahullah",
-      "tokoh": "Penyair Walid al-A'zami rahimahullah",
+      "speaker": "Penyair Walid al-A‘ẓamī raḥimahullāh",
+      "tokoh": "Penyair Walid al-A‘ẓamī raḥimahullāh",
       "category": "syair",
       "arabic": "جَنَّةُ المُؤْمِنِ فِي مِحْرَابِهِ.",
       "translation": "“Syurga orang yang beriman terletak di mihrabnya.”",
-      "dimensi": "Pelepasan emosi dan rawatan stres haraki: tatkala tekanan dakwah menghimpit dari segenap penjuru, mihrab munajat adalah syurga ketenangan tempat da'i mencurah air mata dan menimba kekuatan ghaib.",
-      "dimensi_haraki": "Pelepasan emosi dan rawatan stres haraki: tatkala tekanan dakwah menghimpit dari segenap penjuru, mihrab munajat adalah syurga ketenangan tempat da'i mencurah air mata dan menimba kekuatan ghaib.",
-      "quote": "«جَنَّةُ المُؤْمِنِ فِي مِحْرَابِهِ.»\n\n“Syurga orang yang beriman terletak di mihrabnya.”\n\n⚔️ Fiqh Tarbawi Haraki: Pelepasan emosi dan rawatan stres haraki: tatkala tekanan dakwah menghimpit dari segenap penjuru, mihrab munajat adalah syurga ketenangan tempat da'i mencurah air mata dan menimba kekuatan ghaib.",
+      "dimensi": "Pelepasan emosi dan rawatan stres haraki: tatkala tekanan dakwah menghimpit dari segenap penjuru, mihrab munajat adalah syurga ketenangan tempat da‘i mencurah air mata dan menimba kekuatan ghaib.",
+      "dimensi_haraki": "Pelepasan emosi dan rawatan stres haraki: tatkala tekanan dakwah menghimpit dari segenap penjuru, mihrab munajat adalah syurga ketenangan tempat da‘i mencurah air mata dan menimba kekuatan ghaib.",
+      "quote": "«جَنَّةُ المُؤْمِنِ فِي مِحْرَابِهِ.»\n\n“Syurga orang yang beriman terletak di mihrabnya.”\n\n⚔️ Fiqh Tarbawi Haraki: Pelepasan emosi dan rawatan stres haraki: tatkala tekanan dakwah menghimpit dari segenap penjuru, mihrab munajat adalah syurga ketenangan tempat da‘i mencurah air mata dan menimba kekuatan ghaib.",
       "chapterIndex": 4,
       "chapter_id": 4,
       "chapterNumber": "BAB 2",
@@ -3800,8 +3800,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 19,
       "number": 19,
-      "speaker": "Mustafa Sadiq al-Rafi'i rahimahullah",
-      "tokoh": "Mustafa Sadiq al-Rafi'i rahimahullah",
+      "speaker": "Mustafa Sadiq al-Rāfi‘ī raḥimahullāh",
+      "tokoh": "Mustafa Sadiq al-Rāfi‘ī raḥimahullāh",
       "category": "salaf",
       "arabic": "مَا أَعْلَى حِكْمَةَ اللهِ فِي فَرْضِ هَذِهِ الصَّلَوَاتِ تَوْزِيعاً عَلَى سَاعَاتِ اليَوْمِ؛ لِيَكُونَ الرُّوحُ دَائِماً عَلَى اتِّصَالٍ بِاللَّهِ، فَيَغْدُو العُمْرُ كُلُّهُ عَمَلَ سَاعَاتٍ مَعْدُودَاتٍ.",
       "translation": "“Alangkah tingginya hikmah Allah mewajibkan ke atas kita solat-solat ini di antara selang waktu dan jam-jam harian; agar roh sentiasa bersambung dengan Allah, lalu seluruh umur manusia walau sepanjang mana pun seolah-olah amalan selama beberapa jam sahaja.”",
@@ -3818,8 +3818,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 20,
       "number": 20,
-      "speaker": "Allamah Dr. Muhammad Iqbal rahimahullah",
-      "tokoh": "Allamah Dr. Muhammad Iqbal rahimahullah",
+      "speaker": "Allamah Dr. Muḥammad Iqbāl raḥimahullāh",
+      "tokoh": "Allamah Dr. Muḥammad Iqbāl raḥimahullāh",
       "category": "salaf",
       "arabic": "هَذِهِ السَّجْدَةُ الَّتِي تَسْتَثْقِلُهَا ... تُحَرِّرُكَ مِنْ أَلْفِ سَجْدَةٍ لِغَيْرِ اللَّهِ.",
       "translation": "“Satu sujud ini yang engkau rasakan berat melaksanakannya ... sebenarnya membebaskan dirimu daripada seribu sujud tunduk kepada selain Allah.”",
@@ -3836,8 +3836,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 21,
       "number": 21,
-      "speaker": "Penyair Salih Hayawi rahimahullah",
-      "tokoh": "Penyair Salih Hayawi rahimahullah",
+      "speaker": "Penyair Salih Hayawi raḥimahullāh",
+      "tokoh": "Penyair Salih Hayawi raḥimahullāh",
       "category": "syair",
       "arabic": "أَيَبْكِي الحَمَامُ عَلَى رَفْرَفٍ ... وَتَغْفُو عُيُونُكَ لَا تَدْمَعُ ؟!\nوَتَسْبِقُكَ الطَّيْرُ أَوْقَاتَهَا ... وَتَأْوِي إِلَى اللَّهِ أَوْ تَسْجُدُ ؟!",
       "translation": "“Adakah burung merpati merintih di atas dahan rimbun ... sedangkan matamu terlena tanpa menitiskan air mata?! Dan adakah burung-burung mendahuluimu pada waktu-waktunya ... lantas ia berlindung kepada Allah atau bersujud?!”",
@@ -3854,8 +3854,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 22,
       "number": 22,
-      "speaker": "Imam al-Hasan al-Basri rahimahullah",
-      "tokoh": "Imam al-Hasan al-Basri rahimahullah",
+      "speaker": "Imam al-Ḥasan al-Baṣrī raḥimahullāh",
+      "tokoh": "Imam al-Ḥasan al-Baṣrī raḥimahullāh",
       "category": "salaf",
       "arabic": "مَا نَعْلَمُ عَمَلاً أَشَدَّ مِنْ مُكَابَدَةِ هَذَا اللَّيْلِ، وَنَفَقَةِ هَذَا المَالِ.",
       "translation": "“Kami tidak mengetahui suatu amal pun yang lebih sukar dan berat melainkan mujahadah mengharungi malam ini (qiamullail) serta menafkahkan harta ini.”",
@@ -3872,8 +3872,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 23,
       "number": 23,
-      "speaker": "Syeikh Abu Ishaq al-Syirazi rahimahullah",
-      "tokoh": "Syeikh Abu Ishaq al-Syirazi rahimahullah",
+      "speaker": "Syeikh Abu Ishaq al-Syirazi raḥimahullāh",
+      "tokoh": "Syeikh Abu Ishaq al-Syirazi raḥimahullāh",
       "category": "salaf",
       "arabic": "إِنَّمَا نَقْطَعُ هَذَا اللَّيْلَ بِالرُّكُوعِ وَالسُّجُودِ وَالبُكَاءِ بَيْنَ يَدَيْ رَبِّنَا، فَنَسْتَقْبِلُ الصَّبَاحَ بِقُوَّةٍ لَا تَنْفَدُ.",
       "translation": "“Hanyasanya kami memotong malam ini dengan rukuk, sujud, dan tangisan di hadapan Tuhan kami; maka kami menyongsong waktu pagi dengan bekalan kekuatan yang tidak pernah susut.”",
@@ -3890,8 +3890,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 24,
       "number": 24,
-      "speaker": "Imam Ibnu al-Qayyim rahimahullah",
-      "tokoh": "Imam Ibnu al-Qayyim rahimahullah",
+      "speaker": "Imam Ibnu al-Qayyim raḥimahullāh",
+      "tokoh": "Imam Ibnu al-Qayyim raḥimahullāh",
       "category": "salaf",
       "arabic": "فِي اللَّيْلِ رُهْبَانٌ ، وَعِنْدَ جِهَادِهِمْ ... لِعَدُوِّهِمْ مِنْ أَشْجَعِ الأَبْطَالِ\nبِوُجُوهِهِمْ أَثَرُ السُّجُودِ لِرَبِّهِمْ ... وَبِهَا أَشِعَّةُ نُورِهِ المُتَلَالِي",
       "translation": "“Pada waktu malam mereka ibarat rahib yang khusyuk, dan ketika berjihad menentang musuh mereka tergolong dalam kalangan perwira yang paling berani. Pada wajah mereka terserlah bekas sujud kepada Tuhan mereka, padanya terpancar sinar cahaya-Nya yang bergemerlapan.”",
@@ -3908,8 +3908,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 25,
       "number": 25,
-      "speaker": "Dr. Abdul Wahhab 'Azzam rahimahullah",
-      "tokoh": "Dr. Abdul Wahhab 'Azzam rahimahullah",
+      "speaker": "Dr. Abdul Wahhab 'Azzam raḥimahullāh",
+      "tokoh": "Dr. Abdul Wahhab 'Azzam raḥimahullāh",
       "category": "salaf",
       "arabic": "قُلْتُ لِلَّيْلِ : كَمْ بِصَدْرِكَ سِرٌّ ... أَنْبِئْنِي مَا أَرْوَعُ الأَسْرَارِ ؟\nقَالَ : مَا ضَاءَ فِي ظَلَامِي سِرٌّ ... كَدُمُوعِ المُنِيبِ فِي الأَسْحَارِ",
       "translation": "“Kukatakan kepada malam: Betapa banyak rahsia di dadamu, beritahulah daku apakah rahsia yang paling mempesonakan? Malam menjawab: Tiada rahsia yang menerangi kegelapanku persis dengan air mata orang yang bertaubat pada waktu sahur.”",
@@ -3967,9 +3967,9 @@ window.ALRAQAIQ_DATA = {
       "category": "syair",
       "arabic": "تَعَوَّدَهَا فِيمَا مَضَى مِنْ شَبَابِهِ ... كَذَلِكَ يَدْعُو كُلَّ أَمْرٍ أَوَائِلُهْ",
       "translation": "“Tabiat yang dibiasakannya sejak masa mudanya yang telah berlalu, begitulah setiap urusan itu ditentukan oleh permulaannya.”",
-      "dimensi": "Kritikalnya fasa pembentukan awal (al-ta'sīs): kebiasaan berkorban, disiplin menepati masa, dan keikhlasan yang disemai pada fasa usrah terawal akan mencorak keperibadian da'i sepanjang hayat.",
-      "dimensi_haraki": "Kritikalnya fasa pembentukan awal (al-ta'sīs): kebiasaan berkorban, disiplin menepati masa, dan keikhlasan yang disemai pada fasa usrah terawal akan mencorak keperibadian da'i sepanjang hayat.",
-      "quote": "«تَعَوَّدَهَا فِيمَا مَضَى مِنْ شَبَابِهِ ... كَذَلِكَ يَدْعُو كُلَّ أَمْرٍ أَوَائِلُهْ»\n\n“Tabiat yang dibiasakannya sejak masa mudanya yang telah berlalu, begitulah setiap urusan itu ditentukan oleh permulaannya.”\n\n⚔️ Fiqh Tarbawi Haraki: Kritikalnya fasa pembentukan awal (al-ta'sīs): kebiasaan berkorban, disiplin menepati masa, dan keikhlasan yang disemai pada fasa usrah terawal akan mencorak keperibadian da'i sepanjang hayat.",
+      "dimensi": "Kritikalnya fasa pembentukan awal (al-ta'sīs): kebiasaan berkorban, disiplin menepati masa, dan keikhlasan yang disemai pada fasa usrah terawal akan mencorak keperibadian da‘i sepanjang hayat.",
+      "dimensi_haraki": "Kritikalnya fasa pembentukan awal (al-ta'sīs): kebiasaan berkorban, disiplin menepati masa, dan keikhlasan yang disemai pada fasa usrah terawal akan mencorak keperibadian da‘i sepanjang hayat.",
+      "quote": "«تَعَوَّدَهَا فِيمَا مَضَى مِنْ شَبَابِهِ ... كَذَلِكَ يَدْعُو كُلَّ أَمْرٍ أَوَائِلُهْ»\n\n“Tabiat yang dibiasakannya sejak masa mudanya yang telah berlalu, begitulah setiap urusan itu ditentukan oleh permulaannya.”\n\n⚔️ Fiqh Tarbawi Haraki: Kritikalnya fasa pembentukan awal (al-ta'sīs): kebiasaan berkorban, disiplin menepati masa, dan keikhlasan yang disemai pada fasa usrah terawal akan mencorak keperibadian da‘i sepanjang hayat.",
       "chapterIndex": 5,
       "chapter_id": 5,
       "chapterNumber": "BAB 3",
@@ -3980,14 +3980,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 29,
       "number": 29,
-      "speaker": "Syeikh Abdul Qadir al-Jailani rahimahullah",
-      "tokoh": "Syeikh Abdul Qadir al-Jailani rahimahullah",
+      "speaker": "Syeikh Abdul Qadir al-Jīlānī raḥimahullāh",
+      "tokoh": "Syeikh Abdul Qadir al-Jīlānī raḥimahullāh",
       "category": "salaf",
       "arabic": "أَخْلِصْ تَتَخَلَّصْ.",
       "translation": "“Ikhlaslah engkau nescaya engkau akan selamat terbebas (daripada belenggu nafsu dan syaitan).”",
-      "dimensi": "Tajarrud mutlak: ikhlas membebaskan da'i daripada terperangkap dalam sangkar pujian manusia mahupun dendam kesumat ketika dikritik oleh rakan dan pimpinan tanzim.",
-      "dimensi_haraki": "Tajarrud mutlak: ikhlas membebaskan da'i daripada terperangkap dalam sangkar pujian manusia mahupun dendam kesumat ketika dikritik oleh rakan dan pimpinan tanzim.",
-      "quote": "«أَخْلِصْ تَتَخَلَّصْ.»\n\n“Ikhlaslah engkau nescaya engkau akan selamat terbebas (daripada belenggu nafsu dan syaitan).”\n\n⚔️ Fiqh Tarbawi Haraki: Tajarrud mutlak: ikhlas membebaskan da'i daripada terperangkap dalam sangkar pujian manusia mahupun dendam kesumat ketika dikritik oleh rakan dan pimpinan tanzim.",
+      "dimensi": "Tajarrud mutlak: ikhlas membebaskan da‘i daripada terperangkap dalam sangkar pujian manusia mahupun dendam kesumat ketika dikritik oleh rakan dan pimpinan tanzim.",
+      "dimensi_haraki": "Tajarrud mutlak: ikhlas membebaskan da‘i daripada terperangkap dalam sangkar pujian manusia mahupun dendam kesumat ketika dikritik oleh rakan dan pimpinan tanzim.",
+      "quote": "«أَخْلِصْ تَتَخَلَّصْ.»\n\n“Ikhlaslah engkau nescaya engkau akan selamat terbebas (daripada belenggu nafsu dan syaitan).”\n\n⚔️ Fiqh Tarbawi Haraki: Tajarrud mutlak: ikhlas membebaskan da‘i daripada terperangkap dalam sangkar pujian manusia mahupun dendam kesumat ketika dikritik oleh rakan dan pimpinan tanzim.",
       "chapterIndex": 5,
       "chapter_id": 5,
       "chapterNumber": "BAB 3",
@@ -3998,8 +3998,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 30,
       "number": 30,
-      "speaker": "Khalifah Umar bin Abdul Aziz rahimahullah",
-      "tokoh": "Khalifah Umar bin Abdul Aziz rahimahullah",
+      "speaker": "Khalifah Umar bin Abdul Aziz raḥimahullāh",
+      "tokoh": "Khalifah Umar bin Abdul Aziz raḥimahullāh",
       "category": "salaf",
       "arabic": "إِنَّمَا كَانَ ذَلِكَ أَمْراً بَدَأَهُ اللَّهُ بِنِيَّةٍ صَالِحَةٍ، فَأَعَانَ عَلَيْهِ وَأَتَمَّهُ.",
       "translation": "“Hanyasanya kejayaan tajdid ini merupakan suatu urusan yang dimulakan oleh Allah dengan niat yang soleh, lalu Dia memberikan pertolongan ke atasnya dan menyempurnakannya.”",
@@ -4034,8 +4034,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 32,
       "number": 32,
-      "speaker": "Imam Ibnu al-Qayyim rahimahullah",
-      "tokoh": "Imam Ibnu al-Qayyim rahimahullah",
+      "speaker": "Imam Ibnu al-Qayyim raḥimahullāh",
+      "tokoh": "Imam Ibnu al-Qayyim raḥimahullāh",
       "category": "salaf",
       "arabic": "مَثَلُ القَلْبِ مَثَلُ الطَّائِرِ؛ كُلَّمَا عَلَا بَعُدَ عَنِ الآفَاتِ، وَكُلَّمَا هَبَطَ احْتَوَشَتْهُ الآفَاتُ.",
       "translation": "“Perumpamaan hati itu sama seperti seekor burung. Setiap kali ia terbang tinggi, ia semakin jauh daripada bahaya kebinasaan; dan setiap kali ia terbang rendah, ia akan dikerumuni oleh pelbagai malapetaka.”",
@@ -4052,14 +4052,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 33,
       "number": 33,
-      "speaker": "Muhammad bin Ahmad Ibnu Rizqawaih rahimahullah",
-      "tokoh": "Muhammad bin Ahmad Ibnu Rizqawaih rahimahullah",
+      "speaker": "Muhammad bin Ahmad Ibnu Rizqawaih raḥimahullāh",
+      "tokoh": "Muhammad bin Ahmad Ibnu Rizqawaih raḥimahullāh",
       "category": "salaf",
       "arabic": "وَاللَّهِ مَا أُحِبُّ البَقَاءَ فِي الدُّنْيَا لِتِجَارَةٍ وَلَا لِكَسْبٍ، وَإِنَّمَا أُحِبُّ البَقَاءَ لِذِكْرِ اللَّهِ تَعَالَى وَإِسْمَاعِ الحَدِيثِ لَكُمْ.",
       "translation": "“Demi Allah! Aku tidak mencintai kehidupan di dunia ini kerana ingin mengaut keuntungan ataupun berniaga. Sebaliknya, aku mencintainya semata-mata kerana ingin berzikir mengingati Allah, dan kerana aku dapat membacakan hadis kepada kamu semua.”",
-      "dimensi": "Objektif umur da'i: hidup di dunia hanya bernilai apabila didedikasikan untuk menyampaikan risalah wahyu dan mentarbiah generasi pewaris kebenaran.",
-      "dimensi_haraki": "Objektif umur da'i: hidup di dunia hanya bernilai apabila didedikasikan untuk menyampaikan risalah wahyu dan mentarbiah generasi pewaris kebenaran.",
-      "quote": "«وَاللَّهِ مَا أُحِبُّ البَقَاءَ فِي الدُّنْيَا لِتِجَارَةٍ وَلَا لِكَسْبٍ، وَإِنَّمَا أُحِبُّ البَقَاءَ لِذِكْرِ اللَّهِ تَعَالَى وَإِسْمَاعِ الحَدِيثِ لَكُمْ.»\n\n“Demi Allah! Aku tidak mencintai kehidupan di dunia ini kerana ingin mengaut keuntungan ataupun berniaga. Sebaliknya, aku mencintainya semata-mata kerana ingin berzikir mengingati Allah, dan kerana aku dapat membacakan hadis kepada kamu semua.”\n\n⚔️ Fiqh Tarbawi Haraki: Objektif umur da'i: hidup di dunia hanya bernilai apabila didedikasikan untuk menyampaikan risalah wahyu dan mentarbiah generasi pewaris kebenaran.",
+      "dimensi": "Objektif umur da‘i: hidup di dunia hanya bernilai apabila didedikasikan untuk menyampaikan risalah wahyu dan mentarbiah generasi pewaris kebenaran.",
+      "dimensi_haraki": "Objektif umur da‘i: hidup di dunia hanya bernilai apabila didedikasikan untuk menyampaikan risalah wahyu dan mentarbiah generasi pewaris kebenaran.",
+      "quote": "«وَاللَّهِ مَا أُحِبُّ البَقَاءَ فِي الدُّنْيَا لِتِجَارَةٍ وَلَا لِكَسْبٍ، وَإِنَّمَا أُحِبُّ البَقَاءَ لِذِكْرِ اللَّهِ تَعَالَى وَإِسْمَاعِ الحَدِيثِ لَكُمْ.»\n\n“Demi Allah! Aku tidak mencintai kehidupan di dunia ini kerana ingin mengaut keuntungan ataupun berniaga. Sebaliknya, aku mencintainya semata-mata kerana ingin berzikir mengingati Allah, dan kerana aku dapat membacakan hadis kepada kamu semua.”\n\n⚔️ Fiqh Tarbawi Haraki: Objektif umur da‘i: hidup di dunia hanya bernilai apabila didedikasikan untuk menyampaikan risalah wahyu dan mentarbiah generasi pewaris kebenaran.",
       "chapterIndex": 5,
       "chapter_id": 5,
       "chapterNumber": "BAB 3",
@@ -4070,14 +4070,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 34,
       "number": 34,
-      "speaker": "Imam Hasan al-Banna rahimahullah",
-      "tokoh": "Imam Hasan al-Banna rahimahullah",
+      "speaker": "Imam Ḥasan al-Bannā raḥimahullāh",
+      "tokoh": "Imam Ḥasan al-Bannā raḥimahullāh",
       "category": "haraki",
       "arabic": "الدَّاعِيَةُ الصَّادِقُ يَسْتَهِينُ بِالمَالِ كُلِّهِ، وَبِالدَّمِ كُلِّهِ، وَبِالنَّفْسِ كُلِّهَا فِي سَبِيلِ عَقِيدَتِهِ الَّتِي يَعِيشُ لَهَا وَيَمُوتُ عَلَيْهَا.",
       "translation": "“Pendakwah yang benar akan mengorbankan seluruh hartanya, seluruh darahnya, dan seluruh jiwanya, pada jalan akidahnya yang diyakininya dan dia hidup serta mati kerananya.”",
-      "dimensi": "Prinsip Baiah al-'Aqabah: langkah pertama penyertaan ke dalam saf dakwah mestilah 'langkah mengharungi kesukaran' (khathwah hawl), bersedia berkorban tanpa menuntut keuntungan kebendaan.",
-      "dimensi_haraki": "Prinsip Baiah al-'Aqabah: langkah pertama penyertaan ke dalam saf dakwah mestilah 'langkah mengharungi kesukaran' (khathwah hawl), bersedia berkorban tanpa menuntut keuntungan kebendaan.",
-      "quote": "«الدَّاعِيَةُ الصَّادِقُ يَسْتَهِينُ بِالمَالِ كُلِّهِ، وَبِالدَّمِ كُلِّهِ، وَبِالنَّفْسِ كُلِّهَا فِي سَبِيلِ عَقِيدَتِهِ الَّتِي يَعِيشُ لَهَا وَيَمُوتُ عَلَيْهَا.»\n\n“Pendakwah yang benar akan mengorbankan seluruh hartanya, seluruh darahnya, dan seluruh jiwanya, pada jalan akidahnya yang diyakininya dan dia hidup serta mati kerananya.”\n\n⚔️ Fiqh Tarbawi Haraki: Prinsip Baiah al-'Aqabah: langkah pertama penyertaan ke dalam saf dakwah mestilah 'langkah mengharungi kesukaran' (khathwah hawl), bersedia berkorban tanpa menuntut keuntungan kebendaan.",
+      "dimensi": "Prinsip Bay‘ah al-'Aqabah: langkah pertama penyertaan ke dalam saf dakwah mestilah 'langkah mengharungi kesukaran' (khathwah hawl), bersedia berkorban tanpa menuntut keuntungan kebendaan.",
+      "dimensi_haraki": "Prinsip Bay‘ah al-'Aqabah: langkah pertama penyertaan ke dalam saf dakwah mestilah 'langkah mengharungi kesukaran' (khathwah hawl), bersedia berkorban tanpa menuntut keuntungan kebendaan.",
+      "quote": "«الدَّاعِيَةُ الصَّادِقُ يَسْتَهِينُ بِالمَالِ كُلِّهِ، وَبِالدَّمِ كُلِّهِ، وَبِالنَّفْسِ كُلِّهَا فِي سَبِيلِ عَقِيدَتِهِ الَّتِي يَعِيشُ لَهَا وَيَمُوتُ عَلَيْهَا.»\n\n“Pendakwah yang benar akan mengorbankan seluruh hartanya, seluruh darahnya, dan seluruh jiwanya, pada jalan akidahnya yang diyakininya dan dia hidup serta mati kerananya.”\n\n⚔️ Fiqh Tarbawi Haraki: Prinsip Bay‘ah al-'Aqabah: langkah pertama penyertaan ke dalam saf dakwah mestilah 'langkah mengharungi kesukaran' (khathwah hawl), bersedia berkorban tanpa menuntut keuntungan kebendaan.",
       "chapterIndex": 5,
       "chapter_id": 5,
       "chapterNumber": "BAB 3",
@@ -4088,8 +4088,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 35,
       "number": 35,
-      "speaker": "Imam Ibnu al-Qayyim rahimahullah",
-      "tokoh": "Imam Ibnu al-Qayyim rahimahullah",
+      "speaker": "Imam Ibnu al-Qayyim raḥimahullāh",
+      "tokoh": "Imam Ibnu al-Qayyim raḥimahullāh",
       "category": "salaf",
       "arabic": "يَقْطَعُ الكَيِّسُ بِهِمَّتِهِ وَحُسْنِ قَصْدِهِ وَصِدْقِ عَزْمِهِ مَعَ العَمَلِ القَلِيلِ: أَضْعَافَ مَا يَقْطَعُهُ الفَارِغُ مِنْ ذَلِكَ مَعَ كَثْرَةِ تَعَبِهِ وَرُكُوبِهِ المَشَاقَّ.",
       "translation": "“Orang yang bijak mampu menempuh perjalanan yang jauh dengan ketinggian cita-cita, keteguhan tekad, dan keikhlasan niat—walaupun dengan amalan yang sedikit—berlipat kali ganda lebih jauh daripada apa yang ditempuh oleh orang yang kosong daripada sifat-sifat tersebut, walaupun dia banyak berpenat lelah.”",
@@ -4106,14 +4106,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 36,
       "number": 36,
-      "speaker": "Dr. Abdul Wahhab 'Azzam rahimahullah",
-      "tokoh": "Dr. Abdul Wahhab 'Azzam rahimahullah",
+      "speaker": "Dr. Abdul Wahhab 'Azzam raḥimahullāh",
+      "tokoh": "Dr. Abdul Wahhab 'Azzam raḥimahullāh",
       "category": "salaf",
       "arabic": "إِنَّ الخَوَاطِرَ لَا تَنْفَدُ، وَاللِّسَانَ لَا يَسْكُتُ، وَالجَوَارِحَ لَا تَهْدَأُ؛ فَإِنْ لَمْ تَشْغَلْهَا بِالعَظَائِمِ شَغَلَتْكَ بِالصَّغَائِرِ، وَإِنْ لَمْ تَسْتَعْمِلْهَا فِي الخَيْرِ اسْتَعْمَلَتْكَ فِي الشَّرِّ.",
       "translation": "“Fikiran tidak mempunyai batas, lidah tidak pernah diam, dan anggota tubuh tidak akan berhenti bergerak. Sekiranya engkau tidak menyibukkannya dengan perkara-perkara yang agung: nescaya ia akan disibukkan oleh perkara-perkara yang remeh. Dan sekiranya engkau tidak menggunakannya pada jalan kebaikan: nescaya ia beroperasi pada jalan kejahatan.”",
-      "dimensi": "Hukum vakum jiwa: sekiranya tanzim tidak memenuhkan jadual harian da'i dengan projek dakwah yang mencabar, tenaga muda mereka akan dibazirkan dalam perbalahan remeh dan hiburan yang melalaikan.",
-      "dimensi_haraki": "Hukum vakum jiwa: sekiranya tanzim tidak memenuhkan jadual harian da'i dengan projek dakwah yang mencabar, tenaga muda mereka akan dibazirkan dalam perbalahan remeh dan hiburan yang melalaikan.",
-      "quote": "«إِنَّ الخَوَاطِرَ لَا تَنْفَدُ، وَاللِّسَانَ لَا يَسْكُتُ، وَالجَوَارِحَ لَا تَهْدَأُ؛ فَإِنْ لَمْ تَشْغَلْهَا بِالعَظَائِمِ شَغَلَتْكَ بِالصَّغَائِرِ، وَإِنْ لَمْ تَسْتَعْمِلْهَا فِي الخَيْرِ اسْتَعْمَلَتْكَ فِي الشَّرِّ.»\n\n“Fikiran tidak mempunyai batas, lidah tidak pernah diam, dan anggota tubuh tidak akan berhenti bergerak. Sekiranya engkau tidak menyibukkannya dengan perkara-perkara yang agung: nescaya ia akan disibukkan oleh perkara-perkara yang remeh. Dan sekiranya engkau tidak menggunakannya pada jalan kebaikan: nescaya ia beroperasi pada jalan kejahatan.”\n\n⚔️ Fiqh Tarbawi Haraki: Hukum vakum jiwa: sekiranya tanzim tidak memenuhkan jadual harian da'i dengan projek dakwah yang mencabar, tenaga muda mereka akan dibazirkan dalam perbalahan remeh dan hiburan yang melalaikan.",
+      "dimensi": "Hukum vakum jiwa: sekiranya tanzim tidak memenuhkan jadual harian da‘i dengan projek dakwah yang mencabar, tenaga muda mereka akan dibazirkan dalam perbalahan remeh dan hiburan yang melalaikan.",
+      "dimensi_haraki": "Hukum vakum jiwa: sekiranya tanzim tidak memenuhkan jadual harian da‘i dengan projek dakwah yang mencabar, tenaga muda mereka akan dibazirkan dalam perbalahan remeh dan hiburan yang melalaikan.",
+      "quote": "«إِنَّ الخَوَاطِرَ لَا تَنْفَدُ، وَاللِّسَانَ لَا يَسْكُتُ، وَالجَوَارِحَ لَا تَهْدَأُ؛ فَإِنْ لَمْ تَشْغَلْهَا بِالعَظَائِمِ شَغَلَتْكَ بِالصَّغَائِرِ، وَإِنْ لَمْ تَسْتَعْمِلْهَا فِي الخَيْرِ اسْتَعْمَلَتْكَ فِي الشَّرِّ.»\n\n“Fikiran tidak mempunyai batas, lidah tidak pernah diam, dan anggota tubuh tidak akan berhenti bergerak. Sekiranya engkau tidak menyibukkannya dengan perkara-perkara yang agung: nescaya ia akan disibukkan oleh perkara-perkara yang remeh. Dan sekiranya engkau tidak menggunakannya pada jalan kebaikan: nescaya ia beroperasi pada jalan kejahatan.”\n\n⚔️ Fiqh Tarbawi Haraki: Hukum vakum jiwa: sekiranya tanzim tidak memenuhkan jadual harian da‘i dengan projek dakwah yang mencabar, tenaga muda mereka akan dibazirkan dalam perbalahan remeh dan hiburan yang melalaikan.",
       "chapterIndex": 6,
       "chapter_id": 6,
       "chapterNumber": "BAB 4",
@@ -4124,8 +4124,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 37,
       "number": 37,
-      "speaker": "Asy-Syahid Sayid Qutb rahimahullah",
-      "tokoh": "Asy-Syahid Sayid Qutb rahimahullah",
+      "speaker": "Al-Syahīd Sayyid Quṭb raḥimahullāh",
+      "tokoh": "Al-Syahīd Sayyid Quṭb raḥimahullāh",
       "category": "haraki",
       "arabic": "لَا تَكْتَمِلُ حَقِيقَةُ الإِيمَانِ فِي قَلْبٍ حَتَّى يَخُوضَ مَعْرَكَةَ النَّاسِ فَيُجَاهِدَ فِيهَا، فَتَتَكَشَّفَ لَهُ آفَاقُ الإِيمَانِ الَّتِي لَا تَتَكَشَّفُ لِلْقَاعِدِينَ المُسْتَرِيحِينَ.",
       "translation": "“Hakikat keimanan tidak akan mencapai kesempurnaan di dalam sesuatu hati sehinggalah ia terjun ke kancah perjuangan mendepani manusia demi menegakkan iman ini. Maka tersingkaplah baginya ufuk-ufuk keimanan yang tidak mungkin tersingkap sekiranya dia hanya duduk berehat dalam keadaan aman dan tenang.”",
@@ -4160,8 +4160,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 39,
       "number": 39,
-      "speaker": "Mustafa Sadiq al-Rafi'i rahimahullah",
-      "tokoh": "Mustafa Sadiq al-Rafi'i rahimahullah",
+      "speaker": "Mustafa Sadiq al-Rāfi‘ī raḥimahullāh",
+      "tokoh": "Mustafa Sadiq al-Rāfi‘ī raḥimahullāh",
       "category": "salaf",
       "arabic": "الحُرُّ الكَرِيمُ لَا يَقِفُ دُونَ الغَايَةِ القُصْوَى فِي كُلِّ عَمَلٍ يُحَاوِلُهُ، وَلَا يَضَنُّ بِبَذْلِ طَاقَتِهِ إِلَى أَقْصَى غَايَاتِهَا.",
       "translation": "“Insan merdeka yang mulia tidak akan mensasarkan cita-citanya melainkan untuk mencapai matlamat yang paling jauh dalam setiap usaha yang dicubanya; dia tidak akan berlengah-lengah untuk mencurahkan tenaganya sehingga ke puncak keupayaannya.”",
@@ -4178,8 +4178,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 40,
       "number": 40,
-      "speaker": "Syeikh Abu al-Hasan al-Nadwi rahimahullah",
-      "tokoh": "Syeikh Abu al-Hasan al-Nadwi rahimahullah",
+      "speaker": "Syeikh Abu al-Ḥasan al-Nadwī raḥimahullāh",
+      "tokoh": "Syeikh Abu al-Ḥasan al-Nadwī raḥimahullāh",
       "category": "haraki",
       "arabic": "احْتِرَاقُ الدَّاعِيَةِ لِدَعْوَتِهِ وَإِيمَانِهِ، وَوَثَاقَةُ يَقِينِهِ بِهَا، وَإِخْلَاصُهُ لَهَا، وَوَقْفُ مَوَاهِبِهِ وَكِفَايَاتِهِ عَلَيْهَا: هُوَ الشَّرْطُ الأَسَاسِيُّ لِلنَّجَاحِ.",
       "translation": "“Keghairahan pendakwah terhadap dakwah dan keimanannya yang membara, keyakinannya yang teguh, keikhlasannya berkorban, serta penyerahan bulat seluruh bakat dan tenaganya untuk dakwah tersebut: merupakan syarat asasi dan ciri utama kejayaan.”",
@@ -4196,14 +4196,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 41,
       "number": 41,
-      "speaker": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
-      "tokoh": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
+      "speaker": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
+      "tokoh": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
       "category": "haraki",
       "arabic": "الدَّاعِيَةُ المُسْلِمُ لَا يَمْلِكُ نَفْسَهُ حَتَّى يُعْطِيَهَا إِجَازَةً؛ بَلْ هُوَ وَقْفٌ لِلَّهِ تَعَالَى كَكِتَابٍ نَافِعٍ حُبِسَ فِي مَسْجِدٍ.",
       "translation": "“Seorang pendakwah Muslim tidak memiliki dirinya sendiri sehingga membolehkannya memberi cuti rehat kepada dirinya; bahkan dia ialah harta wakaf milik Allah Taala persis naskhah kitab bermanfaat yang diwakafkan di dalam masjid.”",
-      "dimensi": "Konsep 'Wakaf Jiwa': aktivis harakah memandang usianya sebagai amanah yang telah dibeli oleh Allah menerusi bai'ah; tiada cuti rehat daripada amar makruf nahi mungkar sehingga ajal tiba.",
-      "dimensi_haraki": "Konsep 'Wakaf Jiwa': aktivis harakah memandang usianya sebagai amanah yang telah dibeli oleh Allah menerusi bai'ah; tiada cuti rehat daripada amar makruf nahi mungkar sehingga ajal tiba.",
-      "quote": "«الدَّاعِيَةُ المُسْلِمُ لَا يَمْلِكُ نَفْسَهُ حَتَّى يُعْطِيَهَا إِجَازَةً؛ بَلْ هُوَ وَقْفٌ لِلَّهِ تَعَالَى كَكِتَابٍ نَافِعٍ حُبِسَ فِي مَسْجِدٍ.»\n\n“Seorang pendakwah Muslim tidak memiliki dirinya sendiri sehingga membolehkannya memberi cuti rehat kepada dirinya; bahkan dia ialah harta wakaf milik Allah Taala persis naskhah kitab bermanfaat yang diwakafkan di dalam masjid.”\n\n⚔️ Fiqh Tarbawi Haraki: Konsep 'Wakaf Jiwa': aktivis harakah memandang usianya sebagai amanah yang telah dibeli oleh Allah menerusi bai'ah; tiada cuti rehat daripada amar makruf nahi mungkar sehingga ajal tiba.",
+      "dimensi": "Konsep 'Wakaf Jiwa': aktivis harakah memandang usianya sebagai amanah yang telah dibeli oleh Allah menerusi bay‘ah; tiada cuti rehat daripada amar makruf nahi mungkar sehingga ajal tiba.",
+      "dimensi_haraki": "Konsep 'Wakaf Jiwa': aktivis harakah memandang usianya sebagai amanah yang telah dibeli oleh Allah menerusi bay‘ah; tiada cuti rehat daripada amar makruf nahi mungkar sehingga ajal tiba.",
+      "quote": "«الدَّاعِيَةُ المُسْلِمُ لَا يَمْلِكُ نَفْسَهُ حَتَّى يُعْطِيَهَا إِجَازَةً؛ بَلْ هُوَ وَقْفٌ لِلَّهِ تَعَالَى كَكِتَابٍ نَافِعٍ حُبِسَ فِي مَسْجِدٍ.»\n\n“Seorang pendakwah Muslim tidak memiliki dirinya sendiri sehingga membolehkannya memberi cuti rehat kepada dirinya; bahkan dia ialah harta wakaf milik Allah Taala persis naskhah kitab bermanfaat yang diwakafkan di dalam masjid.”\n\n⚔️ Fiqh Tarbawi Haraki: Konsep 'Wakaf Jiwa': aktivis harakah memandang usianya sebagai amanah yang telah dibeli oleh Allah menerusi bay‘ah; tiada cuti rehat daripada amar makruf nahi mungkar sehingga ajal tiba.",
       "chapterIndex": 6,
       "chapter_id": 6,
       "chapterNumber": "BAB 4",
@@ -4214,8 +4214,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 42,
       "number": 42,
-      "speaker": "Maulana Abul A'la al-Maududi rahimahullah",
-      "tokoh": "Maulana Abul A'la al-Maududi rahimahullah",
+      "speaker": "Maulana Abul A‘lā al-Mawdūdī raḥimahullāh",
+      "tokoh": "Maulana Abul A‘lā al-Mawdūdī raḥimahullāh",
       "category": "salaf",
       "arabic": "لَابُدَّ أَنْ تَكُونَ فِي صُدُورِكُمْ نَارٌ تَتَأَجَّجُ كَنَارِ الوَالِدِ الَّذِي يَرَى وَلَدَهُ مَرِيضاً فَلَا يَقَرُّ لَهُ قَرَارٌ حَتَّى يَطْلُبَ لَهُ الشِّفَاءَ.",
       "translation": "“Sesungguhnya wajib wujud di dalam hati kamu api yang marak menyala, sekurang-kurangnya menyamai api yang menyala di dalam hati seorang bapa tatkala melihat anaknya sakit tenat lalu dia tidak berdiam diri sehinggalah dia mengheretnya berjumpa doktor.”",
@@ -4232,14 +4232,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 43,
       "number": 43,
-      "speaker": "Imam Ahmad bin Hanbal rahimahullah",
-      "tokoh": "Imam Ahmad bin Hanbal rahimahullah",
+      "speaker": "Imam Ahmad bin Hanbal raḥimahullāh",
+      "tokoh": "Imam Ahmad bin Hanbal raḥimahullāh",
       "category": "salaf",
       "arabic": "قِيلَ لَهُ: مَتَى يَجِدُ العَبْدُ طَعْمَ الرَّاحَةِ؟ قَالَ: عِنْدَ أَوَّلِ قَدَمٍ يَضَعُهَا فِي الجَنَّةِ.",
       "translation": "“Ditanya kepada Imam Ahmad: Bilakah seseorang hamba akan merasai kelazatan kerehatan? Beliau menjawab: Pada saat langkah pertama kakinya memijak ke dalam syurga.”",
-      "dimensi": "Eskatologi kerehatan: dunia adalah medan mujahadah dan keletihan; menuntut kerehatan sebelum syurga adalah ilusi yang melemahkan daya juang para da'i.",
-      "dimensi_haraki": "Eskatologi kerehatan: dunia adalah medan mujahadah dan keletihan; menuntut kerehatan sebelum syurga adalah ilusi yang melemahkan daya juang para da'i.",
-      "quote": "«قِيلَ لَهُ: مَتَى يَجِدُ العَبْدُ طَعْمَ الرَّاحَةِ؟ قَالَ: عِنْدَ أَوَّلِ قَدَمٍ يَضَعُهَا فِي الجَنَّةِ.»\n\n“Ditanya kepada Imam Ahmad: Bilakah seseorang hamba akan merasai kelazatan kerehatan? Beliau menjawab: Pada saat langkah pertama kakinya memijak ke dalam syurga.”\n\n⚔️ Fiqh Tarbawi Haraki: Eskatologi kerehatan: dunia adalah medan mujahadah dan keletihan; menuntut kerehatan sebelum syurga adalah ilusi yang melemahkan daya juang para da'i.",
+      "dimensi": "Eskatologi kerehatan: dunia adalah medan mujahadah dan keletihan; menuntut kerehatan sebelum syurga adalah ilusi yang melemahkan daya juang para da‘i.",
+      "dimensi_haraki": "Eskatologi kerehatan: dunia adalah medan mujahadah dan keletihan; menuntut kerehatan sebelum syurga adalah ilusi yang melemahkan daya juang para da‘i.",
+      "quote": "«قِيلَ لَهُ: مَتَى يَجِدُ العَبْدُ طَعْمَ الرَّاحَةِ؟ قَالَ: عِنْدَ أَوَّلِ قَدَمٍ يَضَعُهَا فِي الجَنَّةِ.»\n\n“Ditanya kepada Imam Ahmad: Bilakah seseorang hamba akan merasai kelazatan kerehatan? Beliau menjawab: Pada saat langkah pertama kakinya memijak ke dalam syurga.”\n\n⚔️ Fiqh Tarbawi Haraki: Eskatologi kerehatan: dunia adalah medan mujahadah dan keletihan; menuntut kerehatan sebelum syurga adalah ilusi yang melemahkan daya juang para da‘i.",
       "chapterIndex": 6,
       "chapter_id": 6,
       "chapterNumber": "BAB 4",
@@ -4268,8 +4268,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 45,
       "number": 45,
-      "speaker": "Syeikh al-Islam Ibnu Taimiyah rahimahullah",
-      "tokoh": "Syeikh al-Islam Ibnu Taimiyah rahimahullah",
+      "speaker": "Syeikh al-Islam Ibnu Taimiyah raḥimahullāh",
+      "tokoh": "Syeikh al-Islam Ibnu Taimiyah raḥimahullāh",
       "category": "salaf",
       "arabic": "عَقْدُ الأُخُوَّةِ يَزِيدُ فِي وُجُوبِ الإِيمَانِ وَحُقُوقِهِ؛ فَإِنَّ الإِسْلَامَ أَوْجَبَ حُقُوقاً لِلْمُسْلِمِينَ بَعْضِهِمْ عَلَى بَعْضٍ، فَإِذَا تَعَاقَدُوا عَلَى الأُخُوَّةِ تَأَكَّدَتْ تِلْكَ الحُقُوقُ.",
       "translation": "“Ikatan perjanjian persaudaraan menambahkan lagi keteguhan kewajipan iman dan hak-haknya. Sesungguhnya Islam telah mewajibkan hak-hak tertentu bagi sebahagian orang Islam ke atas sebahagian yang lain; maka apabila mereka mengikat janji setia atas dasar persaudaraan, hak-hak tersebut menjadi semakin kukuh dan berganda.”",
@@ -4286,8 +4286,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 46,
       "number": 46,
-      "speaker": "Saidina Umar bin al-Khattab RA",
-      "tokoh": "Saidina Umar bin al-Khattab RA",
+      "speaker": "Saidina Umar bin al-Khaṭṭāb RA",
+      "tokoh": "Saidina Umar bin al-Khaṭṭāb RA",
       "category": "salaf",
       "arabic": "مَا أُعْطِيَ عَبْدٌ بَعْدَ الإِسْلَامِ خَيْراً مِنْ أَخٍ صَالِحٍ؛ فَإِذَا رَأَى أَحَدُكُمْ وُدّاً مِنْ أَخِيهِ فَلْيَتَمَسَّكْ بِهِ، فَإِنَّهُ قَلَّمَا يُصِيبُ ذَلِكَ.",
       "translation": "“Tiadalah seseorang hamba itu dikurniakan suatu nikmat selepas Islam yang lebih baik daripada seorang saudara yang soleh. Maka apabila salah seorang daripada kamu mendapati kasih sayang yang tulus daripada saudaranya, hendaklah dia berpegang teguh dengannya, kerana peluang seumpama itu jarang-jarang ditemui.”",
@@ -4304,8 +4304,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 47,
       "number": 47,
-      "speaker": "Malik bin Dinar rahimahullah",
-      "tokoh": "Malik bin Dinar rahimahullah",
+      "speaker": "Malik bin Dinar raḥimahullāh",
+      "tokoh": "Malik bin Dinar raḥimahullāh",
       "category": "salaf",
       "arabic": "مَا بَقِيَ مِنْ رَوْحِ الدُّنْيَا إِلَّا ثَلَاثَةٌ: لِقَاءُ الإِخْوَانِ، وَالتَّهَجُّدُ بِالقُرْآنِ، وَبَيْتٌ خَالٍ يُذْكَرُ اللَّهُ فِيهِ.",
       "translation": "“Tiada yang berbaki daripada ketenangan jiwa dan kelazatan dunia ini melainkan tiga perkara: pertemuan bersama saudara-saudara seakidah, tahajud mendirikan al-Quran, dan sebuah rumah yang sunyi tempat mengingati Allah padanya.”",
@@ -4322,8 +4322,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 48,
       "number": 48,
-      "speaker": "Ja'far bin Muhammad al-Sadiq rahimahullah",
-      "tokoh": "Ja'far bin Muhammad al-Sadiq rahimahullah",
+      "speaker": "Ja‘far bin Muhammad al-Sadiq raḥimahullāh",
+      "tokoh": "Ja‘far bin Muhammad al-Sadiq raḥimahullāh",
       "category": "salaf",
       "arabic": "أَثْقَلُ إِخْوَانِي عَلَيَّ مَنْ يَتَكَلَّفُ لِي وَأَتَحَفَّظُ مِنْهُ، وَأَخَفُّهُمْ عَلَى قَلْبِي مَنْ أَكُونُ مَعَهُ كَمَا أَكُونُ وَحْدِي.",
       "translation": "“Saudaraku yang paling membebankan diriku ialah orang yang memaksakan diri berpura-pura terhadapku dan aku terpaksa berhati-hati dengannya; manakala saudaraku yang paling ringan di hatiku ialah orang yang apabila aku bersamanya, aku berasa bebas dan tenang seolah-olah aku sedang bersendirian.”",
@@ -4340,8 +4340,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 49,
       "number": 49,
-      "speaker": "Saidina Umar bin al-Khattab RA",
-      "tokoh": "Saidina Umar bin al-Khattab RA",
+      "speaker": "Saidina Umar bin al-Khaṭṭāb RA",
+      "tokoh": "Saidina Umar bin al-Khaṭṭāb RA",
       "category": "salaf",
       "arabic": "عَلَيْكَ بِإِخْوَانِ الصِّدْقِ؛ تَعِشْ فِي أَكْنَافِهِمْ، فَإِنَّهُمْ زِينَةٌ فِي الرَّخَاءِ، وَعُدَّةٌ فِي البَلَاءِ، وَلَا تَظُنَّنَّ بِكَلِمَةٍ خَرَجَتْ مِنْ أَخِيكَ سُوءاً وَأَنْتَ تَجِدُ لَهَا فِي الخَيْرِ مَحْمَلاً.",
       "translation": "“Lazimilah bersama sahabat-sahabat yang jujur, engkau akan hidup di bawah naungan mereka; sesungguhnya mereka adalah perhiasan pada waktu senang dan bekalan pertahanan pada waktu bala. Dan jangan sekali-kali engkau bersangka buruk terhadap sesuatu kalimah yang keluar daripada saudaramu sedangkan engkau masih mampu mencari andaian yang baik baginya.”",
@@ -4358,8 +4358,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 50,
       "number": 50,
-      "speaker": "Al-Fudhail bin 'Iyadh rahimahullah",
-      "tokoh": "Al-Fudhail bin 'Iyadh rahimahullah",
+      "speaker": "Al-Fudhail bin 'Iyadh raḥimahullāh",
+      "tokoh": "Al-Fudhail bin 'Iyadh raḥimahullāh",
       "category": "salaf",
       "arabic": "مَنْ طَلَبَ أَخاً بِلَا عَيْبٍ بَقِيَ بِلَا أَخٍ، وَمَنْ لَمْ يَرْضَ مِنْ صَدِيقِهِ إِلَّا بِالإِيثَارِ دَامَ سَخَطُهُ.",
       "translation": "“Sesiapa yang mencari seorang saudara yang bersih tanpa sebarang keaiban, nescaya dia akan kekal hidup sebatang kara tanpa saudara; dan sesiapa yang tidak berpuas hati daripada sahabatnya melainkan tuntutan pengorbanan sempurna, nescaya kemarahannya akan berpanjangan.”",
@@ -4376,8 +4376,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 51,
       "number": 51,
-      "speaker": "Penyair Salih Hayawi rahimahullah",
-      "tokoh": "Penyair Salih Hayawi rahimahullah",
+      "speaker": "Penyair Salih Hayawi raḥimahullāh",
+      "tokoh": "Penyair Salih Hayawi raḥimahullāh",
       "category": "syair",
       "arabic": "نُقَاسِمُ إِخْوَانَنَا فِي البَلَاءِ ... وَنُؤْثِرُهُمْ بِالرَّخَاءِ النَّضِيرِ\nإِذَا اشْتَدَّ كَرْبُهُمُ سِرْتُ فِيهِ ... وَإِنْ هَادَنُوا كُنْتُ سَمْحَ الضَّمِيرِ",
       "translation": "“Kami berkongsi penderitaan bersama saudara-saudara kami tatkala bala menghempas ... dan kami mengutamakan mereka tatkala kelapangan yang indah menyapa. Apabila kesukaran mereka memuncak, aku mara bersama mereka ... dan apabila mereka berdamai, aku bersikap lapang dada.”",
@@ -4394,14 +4394,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 52,
       "number": 52,
-      "speaker": "Imam Ibnu al-Qayyim rahimahullah",
-      "tokoh": "Imam Ibnu al-Qayyim rahimahullah",
+      "speaker": "Imam Ibnu al-Qayyim raḥimahullāh",
+      "tokoh": "Imam Ibnu al-Qayyim raḥimahullāh",
       "category": "salaf",
       "arabic": "مُخَالَطَةُ النَّاسِ عَلَى أَرْبَعَةِ أَقْسَامٍ: كَالغِذَاءِ لَا يُسْتَغْنَى عَنْهُ، وَكَالدَّوَاءِ يُحْتَاجُ إِلَيْهِ عِنْدَ المَرَضِ، وَكَالدَّاءِ يَمْرَضُ بِمُخَالَطَتِهِ القَلْبُ، وَكَالهَلَاكِ وَهُوَ كَأَكْلِ السُّمِّ.",
-      "translation": "“Pergaulan bersama manusia terbahagi kepada empat kategori: persis makanan ruji yang tidak dapat ditinggalkan (orang berilmu dan bertakwa), persis ubat yang diperlukan ketika sakit (urusan hajat harian), persis penyakit yang merosakkan hati (orang leka dan berangan-angan), dan persis racun pembunuh yang membinasakan (ahli bid'ah dan kefasikan).”",
-      "dimensi": "Kecerdasan interaksi sosial da'i: mengekalkan pergaulan utama dengan golongan rijal yang menyuburkan iman, dan berhati-hati agar tidak terpengaruh dengan atmosfera kelalaian orang awam.",
-      "dimensi_haraki": "Kecerdasan interaksi sosial da'i: mengekalkan pergaulan utama dengan golongan rijal yang menyuburkan iman, dan berhati-hati agar tidak terpengaruh dengan atmosfera kelalaian orang awam.",
-      "quote": "«مُخَالَطَةُ النَّاسِ عَلَى أَرْبَعَةِ أَقْسَامٍ: كَالغِذَاءِ لَا يُسْتَغْنَى عَنْهُ، وَكَالدَّوَاءِ يُحْتَاجُ إِلَيْهِ عِنْدَ المَرَضِ، وَكَالدَّاءِ يَمْرَضُ بِمُخَالَطَتِهِ القَلْبُ، وَكَالهَلَاكِ وَهُوَ كَأَكْلِ السُّمِّ.»\n\n“Pergaulan bersama manusia terbahagi kepada empat kategori: persis makanan ruji yang tidak dapat ditinggalkan (orang berilmu dan bertakwa), persis ubat yang diperlukan ketika sakit (urusan hajat harian), persis penyakit yang merosakkan hati (orang leka dan berangan-angan), dan persis racun pembunuh yang membinasakan (ahli bid'ah dan kefasikan).”\n\n⚔️ Fiqh Tarbawi Haraki: Kecerdasan interaksi sosial da'i: mengekalkan pergaulan utama dengan golongan rijal yang menyuburkan iman, dan berhati-hati agar tidak terpengaruh dengan atmosfera kelalaian orang awam.",
+      "translation": "“Pergaulan bersama manusia terbahagi kepada empat kategori: persis makanan ruji yang tidak dapat ditinggalkan (orang berilmu dan bertakwa), persis ubat yang diperlukan ketika sakit (urusan hajat harian), persis penyakit yang merosakkan hati (orang leka dan berangan-angan), dan persis racun pembunuh yang membinasakan (ahli bid‘ah dan kefasikan).”",
+      "dimensi": "Kecerdasan interaksi sosial da‘i: mengekalkan pergaulan utama dengan golongan rijal yang menyuburkan iman, dan berhati-hati agar tidak terpengaruh dengan atmosfera kelalaian orang awam.",
+      "dimensi_haraki": "Kecerdasan interaksi sosial da‘i: mengekalkan pergaulan utama dengan golongan rijal yang menyuburkan iman, dan berhati-hati agar tidak terpengaruh dengan atmosfera kelalaian orang awam.",
+      "quote": "«مُخَالَطَةُ النَّاسِ عَلَى أَرْبَعَةِ أَقْسَامٍ: كَالغِذَاءِ لَا يُسْتَغْنَى عَنْهُ، وَكَالدَّوَاءِ يُحْتَاجُ إِلَيْهِ عِنْدَ المَرَضِ، وَكَالدَّاءِ يَمْرَضُ بِمُخَالَطَتِهِ القَلْبُ، وَكَالهَلَاكِ وَهُوَ كَأَكْلِ السُّمِّ.»\n\n“Pergaulan bersama manusia terbahagi kepada empat kategori: persis makanan ruji yang tidak dapat ditinggalkan (orang berilmu dan bertakwa), persis ubat yang diperlukan ketika sakit (urusan hajat harian), persis penyakit yang merosakkan hati (orang leka dan berangan-angan), dan persis racun pembunuh yang membinasakan (ahli bid‘ah dan kefasikan).”\n\n⚔️ Fiqh Tarbawi Haraki: Kecerdasan interaksi sosial da‘i: mengekalkan pergaulan utama dengan golongan rijal yang menyuburkan iman, dan berhati-hati agar tidak terpengaruh dengan atmosfera kelalaian orang awam.",
       "chapterIndex": 7,
       "chapter_id": 7,
       "chapterNumber": "BAB 5",
@@ -4412,8 +4412,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 53,
       "number": 53,
-      "speaker": "Allamah Dr. Muhammad Iqbal rahimahullah",
-      "tokoh": "Allamah Dr. Muhammad Iqbal rahimahullah",
+      "speaker": "Allamah Dr. Muḥammad Iqbāl raḥimahullāh",
+      "tokoh": "Allamah Dr. Muḥammad Iqbāl raḥimahullāh",
       "category": "salaf",
       "arabic": "فَرْدٌ قَائِمٌ بِالجَمَاعَةِ كَالمَوْجِ فِي البَحْرِ ... لَا شَيْءَ المَوْجُ خَارِجَ البَحْرِ.",
       "translation": "“Seseorang individu itu tegak kuat kerana keberadaannya dalam jemaah persis ombak di tengah lautan ... Tiada sebarang erti bagi ombak sekiranya ia terpisah di luar lautan.”",
@@ -4430,14 +4430,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 54,
       "number": 54,
-      "speaker": "Dr. Abdul Wahhab 'Azzam rahimahullah",
-      "tokoh": "Dr. Abdul Wahhab 'Azzam rahimahullah",
+      "speaker": "Dr. Abdul Wahhab 'Azzam raḥimahullāh",
+      "tokoh": "Dr. Abdul Wahhab 'Azzam raḥimahullāh",
       "category": "salaf",
       "arabic": "أُخُوَّةُ الإِيمَانِ نَسِيجٌ وَثِيقٌ ... تَشُدُّ القُلُوبَ إِلَى بَعْضِهَا فِي اللَّأْوَاءِ، فَتَغْدُو القَبَائِلُ أُمَّةً وَاحِدَةً تَحْتَ لِوَاءِ التَّوْحِيدِ.",
       "translation": "“Persaudaraan iman adalah jalinan yang amat kukuh; ia merapatkan hati-hati antara satu sama lain tatkala dilanda kepayahan getir, lalu pelbagai kabilah dan bangsa bertukar menjadi satu umat di bawah panji tauhid.”",
-      "dimensi": "Peleburan asabiah kaum: ikatan harakah Islam meruntuhkan tembok perkauman, nasionalisme sempit, dan darjat keturunan demi menegakkan persaudaraan akidah sejagat.",
-      "dimensi_haraki": "Peleburan asabiah kaum: ikatan harakah Islam meruntuhkan tembok perkauman, nasionalisme sempit, dan darjat keturunan demi menegakkan persaudaraan akidah sejagat.",
-      "quote": "«أُخُوَّةُ الإِيمَانِ نَسِيجٌ وَثِيقٌ ... تَشُدُّ القُلُوبَ إِلَى بَعْضِهَا فِي اللَّأْوَاءِ، فَتَغْدُو القَبَائِلُ أُمَّةً وَاحِدَةً تَحْتَ لِوَاءِ التَّوْحِيدِ.»\n\n“Persaudaraan iman adalah jalinan yang amat kukuh; ia merapatkan hati-hati antara satu sama lain tatkala dilanda kepayahan getir, lalu pelbagai kabilah dan bangsa bertukar menjadi satu umat di bawah panji tauhid.”\n\n⚔️ Fiqh Tarbawi Haraki: Peleburan asabiah kaum: ikatan harakah Islam meruntuhkan tembok perkauman, nasionalisme sempit, dan darjat keturunan demi menegakkan persaudaraan akidah sejagat.",
+      "dimensi": "Peleburan ‘aṣabiyyah kaum: ikatan harakah Islam meruntuhkan tembok perkauman, nasionalisme sempit, dan darjat keturunan demi menegakkan persaudaraan akidah sejagat.",
+      "dimensi_haraki": "Peleburan ‘aṣabiyyah kaum: ikatan harakah Islam meruntuhkan tembok perkauman, nasionalisme sempit, dan darjat keturunan demi menegakkan persaudaraan akidah sejagat.",
+      "quote": "«أُخُوَّةُ الإِيمَانِ نَسِيجٌ وَثِيقٌ ... تَشُدُّ القُلُوبَ إِلَى بَعْضِهَا فِي اللَّأْوَاءِ، فَتَغْدُو القَبَائِلُ أُمَّةً وَاحِدَةً تَحْتَ لِوَاءِ التَّوْحِيدِ.»\n\n“Persaudaraan iman adalah jalinan yang amat kukuh; ia merapatkan hati-hati antara satu sama lain tatkala dilanda kepayahan getir, lalu pelbagai kabilah dan bangsa bertukar menjadi satu umat di bawah panji tauhid.”\n\n⚔️ Fiqh Tarbawi Haraki: Peleburan ‘aṣabiyyah kaum: ikatan harakah Islam meruntuhkan tembok perkauman, nasionalisme sempit, dan darjat keturunan demi menegakkan persaudaraan akidah sejagat.",
       "chapterIndex": 7,
       "chapter_id": 7,
       "chapterNumber": "BAB 5",
@@ -4448,8 +4448,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 55,
       "number": 55,
-      "speaker": "Syeikh al-Islam Ibnu Taimiyah rahimahullah",
-      "tokoh": "Syeikh al-Islam Ibnu Taimiyah rahimahullah",
+      "speaker": "Syeikh al-Islam Ibnu Taimiyah raḥimahullāh",
+      "tokoh": "Syeikh al-Islam Ibnu Taimiyah raḥimahullāh",
       "category": "salaf",
       "arabic": "مَا يَصْنَعُ أَعْدَائِي بِي؟ إِنَّ جَنَّتِي وَبُسْتَانِي فِي صَدْرِي، إِنْ رُحْتُ فَهِيَ مَعِي لَا تُفَارِقُنِي؛ قَتْلِي شَهَادَةٌ، وَإِخْرَاجِي سِيَاحَةٌ، وَسِجْنِي خَلْوَةٌ.",
       "translation": "“Apakah yang mampu dilakukan oleh musuh-musuhku terhadapku? Sesungguhnya syurgaku dan tamanku berada di dalam dadaku; ke mana sahaja aku pergi, ia sentiasa bersamaku dan tidak pernah berpisah daripadaku. Pembunuhanku adalah syahid, pembuanganku adalah musafir beribadah, dan penjaraku adalah peluang berkhalwat bersama Tuhanku.”",
@@ -4466,8 +4466,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 56,
       "number": 56,
-      "speaker": "Imam Ibnu al-Qayyim rahimahullah",
-      "tokoh": "Imam Ibnu al-Qayyim rahimahullah",
+      "speaker": "Imam Ibnu al-Qayyim raḥimahullāh",
+      "tokoh": "Imam Ibnu al-Qayyim raḥimahullāh",
       "category": "salaf",
       "arabic": "شَجَرَةُ الإِيمَانِ أَصْلُهَا ثَابِتٌ فِي قَلْبِ المُؤْمِنِ مَعْرِفَةً وَتَصْدِيقاً، وَفَرْعُهَا فِي السَّمَاءِ عَمَلاً وَجِهَاداً، وَثَمَرَتُهَا طَيِّبُ الحَيَاةِ فِي الدُّنْيَا وَالخُلْدُ فِي الجَنَّةِ.",
       "translation": "“Pohon keimanan itu akarnya terpacak kukuh di dalam hati orang yang beriman dalam bentuk makrifat dan pembenaran; ranting-rantingnya menjulang tinggi ke langit dalam bentuk amal soleh dan jihad; serta buahnya ialah kehidupan yang bahagia di dunia dan kenikmatan abadi di syurga.”",
@@ -4489,9 +4489,9 @@ window.ALRAQAIQ_DATA = {
       "category": "hadis",
       "arabic": "مَثَلُ المُؤْمِنِ مَثَلُ النَّخْلَةِ، مَا أَخَذْتَ مِنْهَا مِنْ شَيْءٍ نَفَعَكَ، وَلَا يَتَسَاقَطُ وَرَقُهَا.",
       "translation": "“Perumpamaan orang yang beriman itu sama seperti pohon kurma; apa sahaja yang engkau ambil daripadanya pasti memberi manfaat kepadamu, dan daun-daunnya tidak pernah gugur.”",
-      "dimensi": "Karakteristik da'i produktif: di mana sahaja seorang aktivis berada—sama ada di tempat kerja, universiti, kejiranan, atau penjara—dia sentiasa menjadi sumber inspirasi, bimbingan, dan khidmat kebajikan kepada masyarakat.",
-      "dimensi_haraki": "Karakteristik da'i produktif: di mana sahaja seorang aktivis berada—sama ada di tempat kerja, universiti, kejiranan, atau penjara—dia sentiasa menjadi sumber inspirasi, bimbingan, dan khidmat kebajikan kepada masyarakat.",
-      "quote": "«مَثَلُ المُؤْمِنِ مَثَلُ النَّخْلَةِ، مَا أَخَذْتَ مِنْهَا مِنْ شَيْءٍ نَفَعَكَ، وَلَا يَتَسَاقَطُ وَرَقُهَا.»\n\n“Perumpamaan orang yang beriman itu sama seperti pohon kurma; apa sahaja yang engkau ambil daripadanya pasti memberi manfaat kepadamu, dan daun-daunnya tidak pernah gugur.”\n\n⚔️ Fiqh Tarbawi Haraki: Karakteristik da'i produktif: di mana sahaja seorang aktivis berada—sama ada di tempat kerja, universiti, kejiranan, atau penjara—dia sentiasa menjadi sumber inspirasi, bimbingan, dan khidmat kebajikan kepada masyarakat.",
+      "dimensi": "Karakteristik da‘i produktif: di mana sahaja seorang aktivis berada—sama ada di tempat kerja, universiti, kejiranan, atau penjara—dia sentiasa menjadi sumber inspirasi, bimbingan, dan khidmat kebajikan kepada masyarakat.",
+      "dimensi_haraki": "Karakteristik da‘i produktif: di mana sahaja seorang aktivis berada—sama ada di tempat kerja, universiti, kejiranan, atau penjara—dia sentiasa menjadi sumber inspirasi, bimbingan, dan khidmat kebajikan kepada masyarakat.",
+      "quote": "«مَثَلُ المُؤْمِنِ مَثَلُ النَّخْلَةِ، مَا أَخَذْتَ مِنْهَا مِنْ شَيْءٍ نَفَعَكَ، وَلَا يَتَسَاقَطُ وَرَقُهَا.»\n\n“Perumpamaan orang yang beriman itu sama seperti pohon kurma; apa sahaja yang engkau ambil daripadanya pasti memberi manfaat kepadamu, dan daun-daunnya tidak pernah gugur.”\n\n⚔️ Fiqh Tarbawi Haraki: Karakteristik da‘i produktif: di mana sahaja seorang aktivis berada—sama ada di tempat kerja, universiti, kejiranan, atau penjara—dia sentiasa menjadi sumber inspirasi, bimbingan, dan khidmat kebajikan kepada masyarakat.",
       "chapterIndex": 8,
       "chapter_id": 8,
       "chapterNumber": "BAB 6",
@@ -4502,14 +4502,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 58,
       "number": 58,
-      "speaker": "Dr. Abdul Wahhab 'Azzam rahimahullah",
-      "tokoh": "Dr. Abdul Wahhab 'Azzam rahimahullah",
+      "speaker": "Dr. Abdul Wahhab 'Azzam raḥimahullāh",
+      "tokoh": "Dr. Abdul Wahhab 'Azzam raḥimahullāh",
       "category": "salaf",
       "arabic": "شَجَرَةُ المَجْدِ لَا تُورِقُ إِلَّا إِذَا سُقِيَتْ بِدَمِ الشَّهِيدِ وَعَرَقِ العَامِلِ، وَلَا يَسْتَظِلُّ بِظِلِّهَا إِلَّا مَنْ صَبَرَ عَلَى لَأْوَاءِ الطَّرِيقِ.",
-      "translation": "“Pohon kemuliaan tidak akan mengeluarkan daun-daunnya yang rendang melainkan apabila disiram dengan titisan darah para syuhada dan peluh keringat para pejuang; dan tidak akan dapat berteduh di bawah naungannya melainkan mereka yang sabar menempuh kepayahan perjalanan.”",
+      "translation": "“Pohon kemuliaan tidak akan mengeluarkan daun-daunnya yang rendang melainkan apabila disiram dengan titisan darah para syuhadā’ dan peluh keringat para pejuang; dan tidak akan dapat berteduh di bawah naungannya melainkan mereka yang sabar menempuh kepayahan perjalanan.”",
       "dimensi": "Harga sebuah kebangkitan (tamkin): kejayaan Islam menuntut pengorbanan darah dan keringat. Dakwah yang enggan berkorban tidak layak menuai buah kemuliaan.",
       "dimensi_haraki": "Harga sebuah kebangkitan (tamkin): kejayaan Islam menuntut pengorbanan darah dan keringat. Dakwah yang enggan berkorban tidak layak menuai buah kemuliaan.",
-      "quote": "«شَجَرَةُ المَجْدِ لَا تُورِقُ إِلَّا إِذَا سُقِيَتْ بِدَمِ الشَّهِيدِ وَعَرَقِ العَامِلِ، وَلَا يَسْتَظِلُّ بِظِلِّهَا إِلَّا مَنْ صَبَرَ عَلَى لَأْوَاءِ الطَّرِيقِ.»\n\n“Pohon kemuliaan tidak akan mengeluarkan daun-daunnya yang rendang melainkan apabila disiram dengan titisan darah para syuhada dan peluh keringat para pejuang; dan tidak akan dapat berteduh di bawah naungannya melainkan mereka yang sabar menempuh kepayahan perjalanan.”\n\n⚔️ Fiqh Tarbawi Haraki: Harga sebuah kebangkitan (tamkin): kejayaan Islam menuntut pengorbanan darah dan keringat. Dakwah yang enggan berkorban tidak layak menuai buah kemuliaan.",
+      "quote": "«شَجَرَةُ المَجْدِ لَا تُورِقُ إِلَّا إِذَا سُقِيَتْ بِدَمِ الشَّهِيدِ وَعَرَقِ العَامِلِ، وَلَا يَسْتَظِلُّ بِظِلِّهَا إِلَّا مَنْ صَبَرَ عَلَى لَأْوَاءِ الطَّرِيقِ.»\n\n“Pohon kemuliaan tidak akan mengeluarkan daun-daunnya yang rendang melainkan apabila disiram dengan titisan darah para syuhadā’ dan peluh keringat para pejuang; dan tidak akan dapat berteduh di bawah naungannya melainkan mereka yang sabar menempuh kepayahan perjalanan.”\n\n⚔️ Fiqh Tarbawi Haraki: Harga sebuah kebangkitan (tamkin): kejayaan Islam menuntut pengorbanan darah dan keringat. Dakwah yang enggan berkorban tidak layak menuai buah kemuliaan.",
       "chapterIndex": 8,
       "chapter_id": 8,
       "chapterNumber": "BAB 6",
@@ -4520,8 +4520,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 59,
       "number": 59,
-      "speaker": "Allamah Dr. Muhammad Iqbal rahimahullah",
-      "tokoh": "Allamah Dr. Muhammad Iqbal rahimahullah",
+      "speaker": "Allamah Dr. Muḥammad Iqbāl raḥimahullāh",
+      "tokoh": "Allamah Dr. Muḥammad Iqbāl raḥimahullāh",
       "category": "salaf",
       "arabic": "شَجَرَةُ التَّوْحِيدِ عَمِيقَةُ الجُذُورِ ... لَا تُزَعْزِعُهَا عَوَاصِفُ الضَّلَالِ، وَكُلَّمَا اشْتَدَّتِ الرِّيَاحُ ازْدَادَتْ رُسُوخاً فِي الثَّرَى.",
       "translation": "“Pohon tauhid itu begitu mendalam akar tunjangnya ... ia tidak dapat digoyahkan oleh taufan kesesatan; bahkan setiap kali ribut bertiup kencang, ia semakin bertambah kukuh mencengkam bumi.”",
@@ -4538,8 +4538,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 60,
       "number": 60,
-      "speaker": "Abu Hayan al-Tauhidi rahimahullah",
-      "tokoh": "Abu Hayan al-Tauhidi rahimahullah",
+      "speaker": "Abu Hayan al-Tawḥīdī raḥimahullāh",
+      "tokoh": "Abu Hayan al-Tawḥīdī raḥimahullāh",
       "category": "salaf",
       "arabic": "اسْتِقْلَالُ الوَسِيلَةِ عِزَّةٌ لِلنَّفْسِ وَصِيَانَةٌ لِلْمُرُوءَةِ؛ وَمَنِ اعْتَمَدَ عَلَى شَجَرَةِ غَيْرِهِ طَالَ هَوَانُهُ.",
       "translation": "“Kemandirian sarana (istiqlal al-wasilah) adalah kemuliaan bagi jiwa dan pemeliharaan bagi maruah; dan sesiapa yang bergantung kepada pohon milik orang lain, nescaya akan berpanjanganlah kehinaannya.”",
@@ -4556,8 +4556,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 61,
       "number": 61,
-      "speaker": "Imam Hasan al-Banna rahimahullah",
-      "tokoh": "Imam Hasan al-Banna rahimahullah",
+      "speaker": "Imam Ḥasan al-Bannā raḥimahullāh",
+      "tokoh": "Imam Ḥasan al-Bannā raḥimahullāh",
       "category": "haraki",
       "arabic": "أَشْجَارُ الإِيمَانِ تُغْرَسُ بِالتَّرْبِيَةِ، وَتُرْعَى بِالطَّاعَةِ، وَتُثْمِرُ الجِهَادَ؛ فَلَا تَسْتَعْجِلُوا الثَّمَرَاتِ قَبْلَ نُضْجِهَا، وَلَا تَقْطَعُوا الأَغْصَانَ بِالفُرْقَةِ.",
       "translation": "“Pohon-pohon keimanan itu disemai dengan tarbiah, dijaga dengan ketaatan, dan mengeluarkan buah jihad. Maka janganlah kamu terburu-buru memetik buah sebelum ia masak ranum, dan janganlah kamu mematahkan dahan-dahannya dengan perpecahan.”",
@@ -4574,14 +4574,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 62,
       "number": 62,
-      "speaker": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
-      "tokoh": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
+      "speaker": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
+      "tokoh": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
       "category": "haraki",
       "arabic": "لَقَدْ وَضَعْنَا الفَأْسَ فِي يَدِكَ لِتَغْرِسَ أَشْجَاراً جَدِيدَةً وَتَقْطَعَ عَوْسَجَ البَاطِلِ؛ فَلَا تَتَرَدَّدْ فِي الفَتْحِ وَالبِنَاءِ.",
       "translation": "“Sesungguhnya kami telah meletakkan kapak di tanganmu untuk menanam pohon-pohon yang baharu dan menebang pokok-pokok berduri kebatilan; maka janganlah engkau teragak-agak dalam membuka jalan dakwah dan membina masa depan.”",
-      "dimensi": "Mandat inisiatif da'i: kader bukan sekadar pengikut pasif yang menunggu arahan, sebaliknya perintis yang berani membuka cawangan dakwah baharu, meneroka medan digital, dan mencantas belukar jahiliah.",
-      "dimensi_haraki": "Mandat inisiatif da'i: kader bukan sekadar pengikut pasif yang menunggu arahan, sebaliknya perintis yang berani membuka cawangan dakwah baharu, meneroka medan digital, dan mencantas belukar jahiliah.",
-      "quote": "«لَقَدْ وَضَعْنَا الفَأْسَ فِي يَدِكَ لِتَغْرِسَ أَشْجَاراً جَدِيدَةً وَتَقْطَعَ عَوْسَجَ البَاطِلِ؛ فَلَا تَتَرَدَّدْ فِي الفَتْحِ وَالبِنَاءِ.»\n\n“Sesungguhnya kami telah meletakkan kapak di tanganmu untuk menanam pohon-pohon yang baharu dan menebang pokok-pokok berduri kebatilan; maka janganlah engkau teragak-agak dalam membuka jalan dakwah dan membina masa depan.”\n\n⚔️ Fiqh Tarbawi Haraki: Mandat inisiatif da'i: kader bukan sekadar pengikut pasif yang menunggu arahan, sebaliknya perintis yang berani membuka cawangan dakwah baharu, meneroka medan digital, dan mencantas belukar jahiliah.",
+      "dimensi": "Mandat inisiatif da‘i: kader bukan sekadar pengikut pasif yang menunggu arahan, sebaliknya perintis yang berani membuka cawangan dakwah baharu, meneroka medan digital, dan mencantas belukar jahiliah.",
+      "dimensi_haraki": "Mandat inisiatif da‘i: kader bukan sekadar pengikut pasif yang menunggu arahan, sebaliknya perintis yang berani membuka cawangan dakwah baharu, meneroka medan digital, dan mencantas belukar jahiliah.",
+      "quote": "«لَقَدْ وَضَعْنَا الفَأْسَ فِي يَدِكَ لِتَغْرِسَ أَشْجَاراً جَدِيدَةً وَتَقْطَعَ عَوْسَجَ البَاطِلِ؛ فَلَا تَتَرَدَّدْ فِي الفَتْحِ وَالبِنَاءِ.»\n\n“Sesungguhnya kami telah meletakkan kapak di tanganmu untuk menanam pohon-pohon yang baharu dan menebang pokok-pokok berduri kebatilan; maka janganlah engkau teragak-agak dalam membuka jalan dakwah dan membina masa depan.”\n\n⚔️ Fiqh Tarbawi Haraki: Mandat inisiatif da‘i: kader bukan sekadar pengikut pasif yang menunggu arahan, sebaliknya perintis yang berani membuka cawangan dakwah baharu, meneroka medan digital, dan mencantas belukar jahiliah.",
       "chapterIndex": 8,
       "chapter_id": 8,
       "chapterNumber": "BAB 6",
@@ -4597,9 +4597,9 @@ window.ALRAQAIQ_DATA = {
       "category": "salaf",
       "arabic": "مَنْ غَرَسَ شَجَرَةَ الأُنْسِ بِاللَّهِ اسْتَوْحَشَ مِنْ كُلِّ مَا يَشْغَلُهُ عَنْهُ، وَوَجَدَ فِي خَلْوَتِهِ لَذَّةً تَفُوقُ كُلَّ لَذَّةٍ.",
       "translation": "“Sesiapa yang menanam pohon kemesraan (al-uns) bersama Allah, nescaya dia akan berasa sunyi daripada segala perkara yang melalaikannya daripada Allah, dan dia akan mendapati dalam khalwatnya suatu kelazatan yang mengatasi segala kelazatan dunia.”",
-      "dimensi": "Ketenangan batiniah pemimpin: kebergantungan kepada Allah melindungi hati da'i daripada mabuk pujian pengikut dan melindunginya daripada rasa takut tatkala ditinggalkan keseorangan di medan juang.",
-      "dimensi_haraki": "Ketenangan batiniah pemimpin: kebergantungan kepada Allah melindungi hati da'i daripada mabuk pujian pengikut dan melindunginya daripada rasa takut tatkala ditinggalkan keseorangan di medan juang.",
-      "quote": "«مَنْ غَرَسَ شَجَرَةَ الأُنْسِ بِاللَّهِ اسْتَوْحَشَ مِنْ كُلِّ مَا يَشْغَلُهُ عَنْهُ، وَوَجَدَ فِي خَلْوَتِهِ لَذَّةً تَفُوقُ كُلَّ لَذَّةٍ.»\n\n“Sesiapa yang menanam pohon kemesraan (al-uns) bersama Allah, nescaya dia akan berasa sunyi daripada segala perkara yang melalaikannya daripada Allah, dan dia akan mendapati dalam khalwatnya suatu kelazatan yang mengatasi segala kelazatan dunia.”\n\n⚔️ Fiqh Tarbawi Haraki: Ketenangan batiniah pemimpin: kebergantungan kepada Allah melindungi hati da'i daripada mabuk pujian pengikut dan melindunginya daripada rasa takut tatkala ditinggalkan keseorangan di medan juang.",
+      "dimensi": "Ketenangan batiniah pemimpin: kebergantungan kepada Allah melindungi hati da‘i daripada mabuk pujian pengikut dan melindunginya daripada rasa takut tatkala ditinggalkan keseorangan di medan juang.",
+      "dimensi_haraki": "Ketenangan batiniah pemimpin: kebergantungan kepada Allah melindungi hati da‘i daripada mabuk pujian pengikut dan melindunginya daripada rasa takut tatkala ditinggalkan keseorangan di medan juang.",
+      "quote": "«مَنْ غَرَسَ شَجَرَةَ الأُنْسِ بِاللَّهِ اسْتَوْحَشَ مِنْ كُلِّ مَا يَشْغَلُهُ عَنْهُ، وَوَجَدَ فِي خَلْوَتِهِ لَذَّةً تَفُوقُ كُلَّ لَذَّةٍ.»\n\n“Sesiapa yang menanam pohon kemesraan (al-uns) bersama Allah, nescaya dia akan berasa sunyi daripada segala perkara yang melalaikannya daripada Allah, dan dia akan mendapati dalam khalwatnya suatu kelazatan yang mengatasi segala kelazatan dunia.”\n\n⚔️ Fiqh Tarbawi Haraki: Ketenangan batiniah pemimpin: kebergantungan kepada Allah melindungi hati da‘i daripada mabuk pujian pengikut dan melindunginya daripada rasa takut tatkala ditinggalkan keseorangan di medan juang.",
       "chapterIndex": 8,
       "chapter_id": 8,
       "chapterNumber": "BAB 6",
@@ -4610,14 +4610,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 64,
       "number": 64,
-      "speaker": "Saidina Abdullah bin Mas'ud RA",
-      "tokoh": "Saidina Abdullah bin Mas'ud RA",
+      "speaker": "Saidina Abdullah bin Mas‘ūd RA",
+      "tokoh": "Saidina Abdullah bin Mas‘ūd RA",
       "category": "salaf",
       "arabic": "خَطَّ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ خَطّاً مُرَبَّعاً، وَخَطَّ خَطّاً فِي الوَسَطِ خَارِجاً مِنْهُ، وَخَطَّ خُطَطاً صِغَاراً... فَقَالَ: (هَذَا الإِنْسَانُ، وَهَذَا أَجَلُهُ قَدْ أَحَاطَ بِهِ، وَهَذَا الَّذِي هُوَ خَارِجٌ أَمَلُهُ، وَهَذِهِ الخُطَطُ الصِّغَارُ الأَعْرَاضُ).",
       "translation": "“Nabi SAW pernah melakarkan satu garisan segi empat, dan melakarkan satu garisan di tengah-tengahnya yang menjulur keluar, serta melakarkan beberapa garisan kecil... lalu Baginda bersabda: ‘Ini adalah manusia, dan ini adalah ajalnya yang telah mengepungnya; manakala yang menjulur keluar ini adalah angan-angannya, dan garisan-garisan kecil ini adalah musibah dan rintangan yang menyergahnya.’”",
-      "dimensi": "Pendidikan visual Nabawi: peringatan konkrit bahawa ajal telah mengepung da'i dalam kotak waktu yang amat terhad; maka menangguhkan amal dakwah atas alasan angan-angan masa depan adalah jerangkap syaitan.",
-      "dimensi_haraki": "Pendidikan visual Nabawi: peringatan konkrit bahawa ajal telah mengepung da'i dalam kotak waktu yang amat terhad; maka menangguhkan amal dakwah atas alasan angan-angan masa depan adalah jerangkap syaitan.",
-      "quote": "«خَطَّ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ خَطّاً مُرَبَّعاً، وَخَطَّ خَطّاً فِي الوَسَطِ خَارِجاً مِنْهُ، وَخَطَّ خُطَطاً صِغَاراً... فَقَالَ: (هَذَا الإِنْسَانُ، وَهَذَا أَجَلُهُ قَدْ أَحَاطَ بِهِ، وَهَذَا الَّذِي هُوَ خَارِجٌ أَمَلُهُ، وَهَذِهِ الخُطَطُ الصِّغَارُ الأَعْرَاضُ).»\n\n“Nabi SAW pernah melakarkan satu garisan segi empat, dan melakarkan satu garisan di tengah-tengahnya yang menjulur keluar, serta melakarkan beberapa garisan kecil... lalu Baginda bersabda: ‘Ini adalah manusia, dan ini adalah ajalnya yang telah mengepungnya; manakala yang menjulur keluar ini adalah angan-angannya, dan garisan-garisan kecil ini adalah musibah dan rintangan yang menyergahnya.’”\n\n⚔️ Fiqh Tarbawi Haraki: Pendidikan visual Nabawi: peringatan konkrit bahawa ajal telah mengepung da'i dalam kotak waktu yang amat terhad; maka menangguhkan amal dakwah atas alasan angan-angan masa depan adalah jerangkap syaitan.",
+      "dimensi": "Pendidikan visual Nabawi: peringatan konkrit bahawa ajal telah mengepung da‘i dalam kotak waktu yang amat terhad; maka menangguhkan amal dakwah atas alasan angan-angan masa depan adalah jerangkap syaitan.",
+      "dimensi_haraki": "Pendidikan visual Nabawi: peringatan konkrit bahawa ajal telah mengepung da‘i dalam kotak waktu yang amat terhad; maka menangguhkan amal dakwah atas alasan angan-angan masa depan adalah jerangkap syaitan.",
+      "quote": "«خَطَّ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ خَطّاً مُرَبَّعاً، وَخَطَّ خَطّاً فِي الوَسَطِ خَارِجاً مِنْهُ، وَخَطَّ خُطَطاً صِغَاراً... فَقَالَ: (هَذَا الإِنْسَانُ، وَهَذَا أَجَلُهُ قَدْ أَحَاطَ بِهِ، وَهَذَا الَّذِي هُوَ خَارِجٌ أَمَلُهُ، وَهَذِهِ الخُطَطُ الصِّغَارُ الأَعْرَاضُ).»\n\n“Nabi SAW pernah melakarkan satu garisan segi empat, dan melakarkan satu garisan di tengah-tengahnya yang menjulur keluar, serta melakarkan beberapa garisan kecil... lalu Baginda bersabda: ‘Ini adalah manusia, dan ini adalah ajalnya yang telah mengepungnya; manakala yang menjulur keluar ini adalah angan-angannya, dan garisan-garisan kecil ini adalah musibah dan rintangan yang menyergahnya.’”\n\n⚔️ Fiqh Tarbawi Haraki: Pendidikan visual Nabawi: peringatan konkrit bahawa ajal telah mengepung da‘i dalam kotak waktu yang amat terhad; maka menangguhkan amal dakwah atas alasan angan-angan masa depan adalah jerangkap syaitan.",
       "chapterIndex": 9,
       "chapter_id": 9,
       "chapterNumber": "BAB 7",
@@ -4669,9 +4669,9 @@ window.ALRAQAIQ_DATA = {
       "category": "salaf",
       "arabic": "قُتِلَ مُصْعَبُ بْنُ عُمَيْرٍ وَهُوَ خَيْرٌ مِنِّي: كُفِّنَ فِي بُرْدَةٍ، إِنْ غُطِّيَ رَأْسُهُ بَدَتْ رِجْلَاهُ، وَإِنْ غُطِّيَتْ رِجْلَاهُ بَدَا رَأْسُهُ! ثُمَّ بُسِطَ لَنَا مِنَ الدُّنْيَا مَا بُسِطَ... وَإِنَّا نَخْشَى أَنْ تَكُونَ حَسَنَاتُنَا عُجِّلَتْ لَنَا!",
       "translation": "“Mus'ab bin Umair telah gugur syahid padahal dia jauh lebih baik daripadaku: dia hanya dikafankan dengan sehelai kain burdah lusuh; sekiranya ditutup kepalanya ternampaklah kedua-dua kakinya, dan sekiranya ditutup kakinya ternampaklah kepalanya! Kemudian dibentangkan kepada kita kekayaan dunia... dan sesungguhnya kami amat bimbang jika kebaikan-kebaikan kami telah disegerakan balasan nikmatnya di dunia ini!”",
-      "dimensi": "Kegerunan terhadap fitnah kekayaan: tangisan jutawan Sahabat mengingatkan da'i masa kini agar sentiasa berwaspada apabila harakah mula menikmati kemewahan infrastruktur dan dana, bimbang melunturkan keikhlasan generasi awal.",
-      "dimensi_haraki": "Kegerunan terhadap fitnah kekayaan: tangisan jutawan Sahabat mengingatkan da'i masa kini agar sentiasa berwaspada apabila harakah mula menikmati kemewahan infrastruktur dan dana, bimbang melunturkan keikhlasan generasi awal.",
-      "quote": "«قُتِلَ مُصْعَبُ بْنُ عُمَيْرٍ وَهُوَ خَيْرٌ مِنِّي: كُفِّنَ فِي بُرْدَةٍ، إِنْ غُطِّيَ رَأْسُهُ بَدَتْ رِجْلَاهُ، وَإِنْ غُطِّيَتْ رِجْلَاهُ بَدَا رَأْسُهُ! ثُمَّ بُسِطَ لَنَا مِنَ الدُّنْيَا مَا بُسِطَ... وَإِنَّا نَخْشَى أَنْ تَكُونَ حَسَنَاتُنَا عُجِّلَتْ لَنَا!»\n\n“Mus'ab bin Umair telah gugur syahid padahal dia jauh lebih baik daripadaku: dia hanya dikafankan dengan sehelai kain burdah lusuh; sekiranya ditutup kepalanya ternampaklah kedua-dua kakinya, dan sekiranya ditutup kakinya ternampaklah kepalanya! Kemudian dibentangkan kepada kita kekayaan dunia... dan sesungguhnya kami amat bimbang jika kebaikan-kebaikan kami telah disegerakan balasan nikmatnya di dunia ini!”\n\n⚔️ Fiqh Tarbawi Haraki: Kegerunan terhadap fitnah kekayaan: tangisan jutawan Sahabat mengingatkan da'i masa kini agar sentiasa berwaspada apabila harakah mula menikmati kemewahan infrastruktur dan dana, bimbang melunturkan keikhlasan generasi awal.",
+      "dimensi": "Kegerunan terhadap fitnah kekayaan: tangisan jutawan Sahabat mengingatkan da‘i masa kini agar sentiasa berwaspada apabila harakah mula menikmati kemewahan infrastruktur dan dana, bimbang melunturkan keikhlasan generasi awal.",
+      "dimensi_haraki": "Kegerunan terhadap fitnah kekayaan: tangisan jutawan Sahabat mengingatkan da‘i masa kini agar sentiasa berwaspada apabila harakah mula menikmati kemewahan infrastruktur dan dana, bimbang melunturkan keikhlasan generasi awal.",
+      "quote": "«قُتِلَ مُصْعَبُ بْنُ عُمَيْرٍ وَهُوَ خَيْرٌ مِنِّي: كُفِّنَ فِي بُرْدَةٍ، إِنْ غُطِّيَ رَأْسُهُ بَدَتْ رِجْلَاهُ، وَإِنْ غُطِّيَتْ رِجْلَاهُ بَدَا رَأْسُهُ! ثُمَّ بُسِطَ لَنَا مِنَ الدُّنْيَا مَا بُسِطَ... وَإِنَّا نَخْشَى أَنْ تَكُونَ حَسَنَاتُنَا عُجِّلَتْ لَنَا!»\n\n“Mus'ab bin Umair telah gugur syahid padahal dia jauh lebih baik daripadaku: dia hanya dikafankan dengan sehelai kain burdah lusuh; sekiranya ditutup kepalanya ternampaklah kedua-dua kakinya, dan sekiranya ditutup kakinya ternampaklah kepalanya! Kemudian dibentangkan kepada kita kekayaan dunia... dan sesungguhnya kami amat bimbang jika kebaikan-kebaikan kami telah disegerakan balasan nikmatnya di dunia ini!”\n\n⚔️ Fiqh Tarbawi Haraki: Kegerunan terhadap fitnah kekayaan: tangisan jutawan Sahabat mengingatkan da‘i masa kini agar sentiasa berwaspada apabila harakah mula menikmati kemewahan infrastruktur dan dana, bimbang melunturkan keikhlasan generasi awal.",
       "chapterIndex": 9,
       "chapter_id": 9,
       "chapterNumber": "BAB 7",
@@ -4682,8 +4682,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 68,
       "number": 68,
-      "speaker": "Saidina Abu al-Darda' RA",
-      "tokoh": "Saidina Abu al-Darda' RA",
+      "speaker": "Saidina Abu al-Dardā’' RA",
+      "tokoh": "Saidina Abu al-Dardā’' RA",
       "category": "salaf",
       "arabic": "ثَلَاثٌ أَعْجَبَتْنِي حَتَّى أَضْحَكَتْنِي: طَالِبُ دُنْيَا وَالمَوْتُ يَطْلُبُهُ، وَغَافِلٌ وَلَيْسَ بِمَغْفُولٍ عَنْهُ، وَضَاحِكٌ بِمِلْءِ فِيهِ وَلَا يَدْرِي أَسَاخِطٌ رَبُّهُ أَمْ رَاضٍ.",
       "translation": "“Ada tiga perkara yang membuatkan aku hairan sehingga membuatkan aku ketawa: orang yang mengejar dunia sedangkan maut giat memburunya; orang yang lalai sedangkan Allah tidak pernah lalai terhadapnya; dan orang yang ketawa terbahak-bahak memenuhi mulutnya sedangkan dia tidak tahu adakah Tuhannya murka atau reda kepadanya.”",
@@ -4700,14 +4700,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 69,
       "number": 69,
-      "speaker": "Saidina Abu al-Darda' RA di Damsyik",
-      "tokoh": "Saidina Abu al-Darda' RA di Damsyik",
+      "speaker": "Saidina Abu al-Dardā’' RA di Damsyik",
+      "tokoh": "Saidina Abu al-Dardā’' RA di Damsyik",
       "category": "salaf",
       "arabic": "يَا أَهْلَ دِمَشْقَ! أَلَا تَسْتَحْيُونَ؟ تَجْمَعُونَ مَا لَا تَأْكُلُونَ، وَتَبْنُونَ مَا لَا تَسْكُنُونَ، وَتَأْمُلُونَ مَا لَا تُدْرِكُونَ؟! قَدْ كَانَتْ قَبْلَكُمْ عَادٌ مَلَأُوا الأَرْضَ مَالاً فَأَصْبَحَ قَبْرُهُمْ مَرْتَعاً!",
       "translation": "“Wahai penduduk Damsyik! Tidakkah kamu merasa malu? Kamu mengumpul harta yang tidak kamu makan, kamu membina istana yang tidak kamu diami, dan kamu memasang angan-angan yang tidak mampu kamu capai?! Sesungguhnya sebelum kamu kaum 'Ad telah memenuhi bumi dengan kekayaan, namun akhirnya kubur mereka menjadi padang tandus!”",
-      "dimensi": "Peranan da'i sebagai penegur peradaban: menentang gelombang pembaziran fizikal dan pembinaan mega yang mengabaikan pembinaan jiwa dan pembebasan umat yang tertindas.",
-      "dimensi_haraki": "Peranan da'i sebagai penegur peradaban: menentang gelombang pembaziran fizikal dan pembinaan mega yang mengabaikan pembinaan jiwa dan pembebasan umat yang tertindas.",
-      "quote": "«يَا أَهْلَ دِمَشْقَ! أَلَا تَسْتَحْيُونَ؟ تَجْمَعُونَ مَا لَا تَأْكُلُونَ، وَتَبْنُونَ مَا لَا تَسْكُنُونَ، وَتَأْمُلُونَ مَا لَا تُدْرِكُونَ؟! قَدْ كَانَتْ قَبْلَكُمْ عَادٌ مَلَأُوا الأَرْضَ مَالاً فَأَصْبَحَ قَبْرُهُمْ مَرْتَعاً!»\n\n“Wahai penduduk Damsyik! Tidakkah kamu merasa malu? Kamu mengumpul harta yang tidak kamu makan, kamu membina istana yang tidak kamu diami, dan kamu memasang angan-angan yang tidak mampu kamu capai?! Sesungguhnya sebelum kamu kaum 'Ad telah memenuhi bumi dengan kekayaan, namun akhirnya kubur mereka menjadi padang tandus!”\n\n⚔️ Fiqh Tarbawi Haraki: Peranan da'i sebagai penegur peradaban: menentang gelombang pembaziran fizikal dan pembinaan mega yang mengabaikan pembinaan jiwa dan pembebasan umat yang tertindas.",
+      "dimensi": "Peranan da‘i sebagai penegur peradaban: menentang gelombang pembaziran fizikal dan pembinaan mega yang mengabaikan pembinaan jiwa dan pembebasan umat yang tertindas.",
+      "dimensi_haraki": "Peranan da‘i sebagai penegur peradaban: menentang gelombang pembaziran fizikal dan pembinaan mega yang mengabaikan pembinaan jiwa dan pembebasan umat yang tertindas.",
+      "quote": "«يَا أَهْلَ دِمَشْقَ! أَلَا تَسْتَحْيُونَ؟ تَجْمَعُونَ مَا لَا تَأْكُلُونَ، وَتَبْنُونَ مَا لَا تَسْكُنُونَ، وَتَأْمُلُونَ مَا لَا تُدْرِكُونَ؟! قَدْ كَانَتْ قَبْلَكُمْ عَادٌ مَلَأُوا الأَرْضَ مَالاً فَأَصْبَحَ قَبْرُهُمْ مَرْتَعاً!»\n\n“Wahai penduduk Damsyik! Tidakkah kamu merasa malu? Kamu mengumpul harta yang tidak kamu makan, kamu membina istana yang tidak kamu diami, dan kamu memasang angan-angan yang tidak mampu kamu capai?! Sesungguhnya sebelum kamu kaum 'Ad telah memenuhi bumi dengan kekayaan, namun akhirnya kubur mereka menjadi padang tandus!”\n\n⚔️ Fiqh Tarbawi Haraki: Peranan da‘i sebagai penegur peradaban: menentang gelombang pembaziran fizikal dan pembinaan mega yang mengabaikan pembinaan jiwa dan pembebasan umat yang tertindas.",
       "chapterIndex": 9,
       "chapter_id": 9,
       "chapterNumber": "BAB 7",
@@ -4736,8 +4736,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 71,
       "number": 71,
-      "speaker": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
-      "tokoh": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
+      "speaker": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
+      "tokoh": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
       "category": "haraki",
       "arabic": "فَهُوَ تَرَقُّبٌ جَمِيلٌ ، لَكِنَّهُ يَتَنَغَّصُ ... وَظِلٌّ ظَلِيلٌ ...... لَكِنَّهُ يَتَقَلَّصُ ... وَأَنْفَاسٌ قَبْلَ كُلِّ ذَلِكَ .... تُعَدُّ ... وَمَا ثَمَّ إِلَّا أَمَلٌ مَكْذُوبٌ ...... وَأَجَلٌ مَكْتُوبٌ.",
       "translation": "“Maka penantiannya yang indah itu akhirnya bertukar menjadi keresahan yang mencengkam; naungannya yang rendang semakin mengecut; hembusan nafasnya sebelum semua itu berlaku telah pun dihitung; dan tiada yang berbaki di sana melainkan angan-angan yang palsu dan ajal yang telah termaktub.”",
@@ -4754,14 +4754,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 72,
       "number": 72,
-      "speaker": "Mustafa Sadiq al-Rafi'i rahimahullah",
-      "tokoh": "Mustafa Sadiq al-Rafi'i rahimahullah",
+      "speaker": "Mustafa Sadiq al-Rāfi‘ī raḥimahullāh",
+      "tokoh": "Mustafa Sadiq al-Rāfi‘ī raḥimahullāh",
       "category": "salaf",
       "arabic": "الكَوْنُ كُلُّهُ لَا يَزَالُ يَبْنِي وَيَهْدِمُ، وَلَيْسَ مَنْ يَبْنِي بِخَالِدٍ مَعَ مَنْ هَدَمَ؛ وَإِنَّمَا الخُلُودُ لِلْأَثَرِ الصَّالِحِ الَّذِي يَبْقَى حَيّاً فِي صَدْرِ التَّارِيخِ.",
       "translation": "“Alam semesta keseluruhannya sentiasa membina dan meruntuhkan, dan orang yang membina tidak akan kekal abadi bersama runtuhan itu; hanyasanya keabadian itu milik peninggalan amal soleh yang kekal hidup di dada sejarah.”",
-      "dimensi": "Legasi dakwah abadi: bangunan dan empayar kebendaan pasti runtuh, namun institusi tarbiah dan generasi kader yang dibina oleh para da'i akan terus mengalirkan pahala ke liang lahad.",
-      "dimensi_haraki": "Legasi dakwah abadi: bangunan dan empayar kebendaan pasti runtuh, namun institusi tarbiah dan generasi kader yang dibina oleh para da'i akan terus mengalirkan pahala ke liang lahad.",
-      "quote": "«الكَوْنُ كُلُّهُ لَا يَزَالُ يَبْنِي وَيَهْدِمُ، وَلَيْسَ مَنْ يَبْنِي بِخَالِدٍ مَعَ مَنْ هَدَمَ؛ وَإِنَّمَا الخُلُودُ لِلْأَثَرِ الصَّالِحِ الَّذِي يَبْقَى حَيّاً فِي صَدْرِ التَّارِيخِ.»\n\n“Alam semesta keseluruhannya sentiasa membina dan meruntuhkan, dan orang yang membina tidak akan kekal abadi bersama runtuhan itu; hanyasanya keabadian itu milik peninggalan amal soleh yang kekal hidup di dada sejarah.”\n\n⚔️ Fiqh Tarbawi Haraki: Legasi dakwah abadi: bangunan dan empayar kebendaan pasti runtuh, namun institusi tarbiah dan generasi kader yang dibina oleh para da'i akan terus mengalirkan pahala ke liang lahad.",
+      "dimensi": "Legasi dakwah abadi: bangunan dan empayar kebendaan pasti runtuh, namun institusi tarbiah dan generasi kader yang dibina oleh para da‘i akan terus mengalirkan pahala ke liang lahad.",
+      "dimensi_haraki": "Legasi dakwah abadi: bangunan dan empayar kebendaan pasti runtuh, namun institusi tarbiah dan generasi kader yang dibina oleh para da‘i akan terus mengalirkan pahala ke liang lahad.",
+      "quote": "«الكَوْنُ كُلُّهُ لَا يَزَالُ يَبْنِي وَيَهْدِمُ، وَلَيْسَ مَنْ يَبْنِي بِخَالِدٍ مَعَ مَنْ هَدَمَ؛ وَإِنَّمَا الخُلُودُ لِلْأَثَرِ الصَّالِحِ الَّذِي يَبْقَى حَيّاً فِي صَدْرِ التَّارِيخِ.»\n\n“Alam semesta keseluruhannya sentiasa membina dan meruntuhkan, dan orang yang membina tidak akan kekal abadi bersama runtuhan itu; hanyasanya keabadian itu milik peninggalan amal soleh yang kekal hidup di dada sejarah.”\n\n⚔️ Fiqh Tarbawi Haraki: Legasi dakwah abadi: bangunan dan empayar kebendaan pasti runtuh, namun institusi tarbiah dan generasi kader yang dibina oleh para da‘i akan terus mengalirkan pahala ke liang lahad.",
       "chapterIndex": 9,
       "chapter_id": 9,
       "chapterNumber": "BAB 7",
@@ -4772,8 +4772,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 73,
       "number": 73,
-      "speaker": "Hadis Nabawi Riwayat Imam al-Bukhari",
-      "tokoh": "Hadis Nabawi Riwayat Imam al-Bukhari",
+      "speaker": "Hadis Nabawi Riwayat Imam al-Bukhārī",
+      "tokoh": "Hadis Nabawi Riwayat Imam al-Bukhārī",
       "category": "hadis",
       "arabic": "إِذَا وُضِعَتِ الجَنَازَةُ فَاحْتَمَلَهَا الرِّجَالُ عَلَى أَعْنَاقِهِمْ، فَإِنْ كَانَتْ صَالِحَةً قَالَتْ: (قَدِّمُونِي! قَدِّمُونِي!)، وَإِنْ كَانَتْ غَيْرَ صَالِحَةٍ قَالَتْ: (يَا وَيْلَهَا! أَيْنَ يَذْهَبُونَ بِهَا؟!)",
       "translation": "“Apabila jenazah telah diletakkan lalu diusung oleh orang-orang lelaki di atas bahu mereka; sekiranya ia jenazah yang soleh, ia akan berseru: ‘Segerakanlah aku! Segerakanlah aku!’ Dan sekiranya ia bukan jenazah yang soleh, ia akan menjerit: ‘Aduhai celakanya! Ke manakah mereka hendak membawanya?!’”",
@@ -4790,8 +4790,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 74,
       "number": 74,
-      "speaker": "Hadis Nabawi Riwayat Imam al-Bukhari & Muslim",
-      "tokoh": "Hadis Nabawi Riwayat Imam al-Bukhari & Muslim",
+      "speaker": "Hadis Nabawi Riwayat Imam al-Bukhārī & Muslim",
+      "tokoh": "Hadis Nabawi Riwayat Imam al-Bukhārī & Muslim",
       "category": "hadis",
       "arabic": "أُوحِيَ إِلَيَّ أَنَّكُمْ تُفْتَنُونَ فِي القُبُورِ قَرِيباً مِنْ فِتْنَةِ الدَّجَّالِ؛ يُؤْتَى أَحَدُكُمْ فَيُقَالُ: مَا عِلْمُكَ بِهَذَا الرَّجُلِ؟",
       "translation": "“Telah diwahyukan kepadaku bahawa sesungguhnya kamu akan diuji di dalam kubur seumpama (atau mendekati) fitnah dajal; didatangi salah seorang daripada kamu lalu ditanya: ‘Apakah pengetahuanmu tentang lelaki ini (Nabi Muhammad SAW)?’”",
@@ -4808,8 +4808,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 75,
       "number": 75,
-      "speaker": "Hadis Nabawi Riwayat Imam al-Bukhari & Muslim",
-      "tokoh": "Hadis Nabawi Riwayat Imam al-Bukhari & Muslim",
+      "speaker": "Hadis Nabawi Riwayat Imam al-Bukhārī & Muslim",
+      "tokoh": "Hadis Nabawi Riwayat Imam al-Bukhārī & Muslim",
       "category": "hadis",
       "arabic": "إِنَّ العَبْدَ إِذَا وُضِعَ فِي قَبْرِهِ وَتَوَلَّى عَنْهُ أَصْحَابُهُ، حَتَّى إِنَّهُ لَيَسْمَعُ قَرْعَ نِعَالِهِمْ: أَتَاهُ مَلَكَانِ فَيُقْعِدَانِهِ فَيَقُولَانِ لَهُ...",
       "translation": "“Sesungguhnya seorang hamba itu apabila telah diletakkan di dalam kuburnya lalu sahabat-sahabatnya berpaling dan beredar meninggalkannya, sehinggakan dia benar-benar mendengar derap kasut mereka: datanglah dua malaikat lalu mendudukkannya seraya bertanya...”",
@@ -4898,8 +4898,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 80,
       "number": 80,
-      "speaker": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
-      "tokoh": "Syeikh Muhammad Ahmad ar-Rasyid rahimahullah",
+      "speaker": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
+      "tokoh": "Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh",
       "category": "haraki",
       "arabic": "تِلَالُنَا الهَامِدَةُ تَنْتَظِرُ رِجَالاً لَمْ تُشْغِلْهُمُ الدُّنْيَا عَنِ الِاسْتِعْدَادِ لِلرَّحِيلِ؛ فَمَنْ سَبَقَ بِالعَمَلِ أَنَارَ قَبْرَهُ بِضِيَاءِ الإِيمَانِ.",
       "translation": "“Bukit-bukit perkuburan kita yang kaku sentiasa menanti rijal yang tidak dilalaikan oleh dunia daripada bersiap-sedia untuk berangkat pergi; maka sesiapa yang mendahului dengan amal soleh, kuburnya akan disinari dengan limpahan cahaya keimanan.”",
@@ -4952,14 +4952,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 83,
       "number": 83,
-      "speaker": "Uwais al-Qarani rahimahullah",
-      "tokoh": "Uwais al-Qarani rahimahullah",
+      "speaker": "Uwais al-Qarani raḥimahullāh",
+      "tokoh": "Uwais al-Qarani raḥimahullāh",
       "category": "salaf",
       "arabic": "إِنَّ مَوْتَ عُمَرَ هَدَّ رُكْنَ الإِسْلَامِ، وَإِنَّ ذِكْرَ المَوْتِ لَمْ يَدَعْ لِمُؤْمِنٍ فَرَحاً بِالدُّنْيَا، وَإِنَّ قِيَامَ المُؤْمِنِ بِالحَقِّ لَمْ يَدَعْ لَهُ صَدِيقاً.",
       "translation": "“Sesungguhnya kematian Umar telah meruntuhkan benteng Islam, dan sesungguhnya mengingati kematian tidak meninggalkan bagi seorang mukmin sebarang kegembiraan terhadap dunia; serta sesungguhnya ketegasan seorang mukmin menegakkan kebenaran tidak meninggalkan baginya seorang sahabat pun (yang cintakan dunia).”",
-      "dimensi": "Harga ketegasan amar makruf: menegakkan kebenaran syariat sering kali menyebabkan da'i dipulaukan oleh masyarakat jahiliah, namun mengingati kematian memberikan ketabahan untuk tetap berdiri teguh.",
-      "dimensi_haraki": "Harga ketegasan amar makruf: menegakkan kebenaran syariat sering kali menyebabkan da'i dipulaukan oleh masyarakat jahiliah, namun mengingati kematian memberikan ketabahan untuk tetap berdiri teguh.",
-      "quote": "«إِنَّ مَوْتَ عُمَرَ هَدَّ رُكْنَ الإِسْلَامِ، وَإِنَّ ذِكْرَ المَوْتِ لَمْ يَدَعْ لِمُؤْمِنٍ فَرَحاً بِالدُّنْيَا، وَإِنَّ قِيَامَ المُؤْمِنِ بِالحَقِّ لَمْ يَدَعْ لَهُ صَدِيقاً.»\n\n“Sesungguhnya kematian Umar telah meruntuhkan benteng Islam, dan sesungguhnya mengingati kematian tidak meninggalkan bagi seorang mukmin sebarang kegembiraan terhadap dunia; serta sesungguhnya ketegasan seorang mukmin menegakkan kebenaran tidak meninggalkan baginya seorang sahabat pun (yang cintakan dunia).”\n\n⚔️ Fiqh Tarbawi Haraki: Harga ketegasan amar makruf: menegakkan kebenaran syariat sering kali menyebabkan da'i dipulaukan oleh masyarakat jahiliah, namun mengingati kematian memberikan ketabahan untuk tetap berdiri teguh.",
+      "dimensi": "Harga ketegasan amar makruf: menegakkan kebenaran syariat sering kali menyebabkan da‘i dipulaukan oleh masyarakat jahiliah, namun mengingati kematian memberikan ketabahan untuk tetap berdiri teguh.",
+      "dimensi_haraki": "Harga ketegasan amar makruf: menegakkan kebenaran syariat sering kali menyebabkan da‘i dipulaukan oleh masyarakat jahiliah, namun mengingati kematian memberikan ketabahan untuk tetap berdiri teguh.",
+      "quote": "«إِنَّ مَوْتَ عُمَرَ هَدَّ رُكْنَ الإِسْلَامِ، وَإِنَّ ذِكْرَ المَوْتِ لَمْ يَدَعْ لِمُؤْمِنٍ فَرَحاً بِالدُّنْيَا، وَإِنَّ قِيَامَ المُؤْمِنِ بِالحَقِّ لَمْ يَدَعْ لَهُ صَدِيقاً.»\n\n“Sesungguhnya kematian Umar telah meruntuhkan benteng Islam, dan sesungguhnya mengingati kematian tidak meninggalkan bagi seorang mukmin sebarang kegembiraan terhadap dunia; serta sesungguhnya ketegasan seorang mukmin menegakkan kebenaran tidak meninggalkan baginya seorang sahabat pun (yang cintakan dunia).”\n\n⚔️ Fiqh Tarbawi Haraki: Harga ketegasan amar makruf: menegakkan kebenaran syariat sering kali menyebabkan da‘i dipulaukan oleh masyarakat jahiliah, namun mengingati kematian memberikan ketabahan untuk tetap berdiri teguh.",
       "chapterIndex": 11,
       "chapter_id": 11,
       "chapterNumber": "BAB 9",
@@ -4970,14 +4970,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 84,
       "number": 84,
-      "speaker": "Al-Rabi' bin Khutsaim rahimahullah",
-      "tokoh": "Al-Rabi' bin Khutsaim rahimahullah",
+      "speaker": "Al-Rabi' bin Khutsaim raḥimahullāh",
+      "tokoh": "Al-Rabi' bin Khutsaim raḥimahullāh",
       "category": "salaf",
       "arabic": "لَوْ فَارَقَ ذِكْرُ المَوْتِ قَلْبِي سَاعَةً وَاحِدَةً لَفَسَدَ عَلَيَّ؛ وَكَانَ قَدْ حَفَرَ قَبْراً فِي دَارِهِ يَنَامُ فِيهِ كُلَّ يَوْمٍ يَتْلُو: ﴿رَبِّ ارْجِعُونِ﴾ ثُمَّ يَقُولُ: (يَا رَبِيعُ، قَدْ أَرْجَعْنَاكَ فَاعْمَلْ!).",
       "translation": "“Sekiranya ingatan terhadap kematian berpisah daripada hatiku walau sesaat sahaja, nescaya akan rosaklah hatiku. Beliau pernah menggali sebuah liang kubur di dalam rumahnya dan tidur di dalamnya setiap hari sambil membaca ayat: (Wahai Tuhanku, kembalikanlah aku ke dunia), kemudian beliau berkata kepada dirinya: ‘Wahai Rabi', Kami telah mengembalikanmu ke dunia, maka beramallah!’”",
-      "dimensi": "Teknik tarbiah jiwa radikal: muhasabah kubur menghapuskan penyakit menangguhkan amal (taswif). Da'i menganggap setiap hari baharu sebagai peluang kedua selepas dibangkitkan dari kubur.",
-      "dimensi_haraki": "Teknik tarbiah jiwa radikal: muhasabah kubur menghapuskan penyakit menangguhkan amal (taswif). Da'i menganggap setiap hari baharu sebagai peluang kedua selepas dibangkitkan dari kubur.",
-      "quote": "«لَوْ فَارَقَ ذِكْرُ المَوْتِ قَلْبِي سَاعَةً وَاحِدَةً لَفَسَدَ عَلَيَّ؛ وَكَانَ قَدْ حَفَرَ قَبْراً فِي دَارِهِ يَنَامُ فِيهِ كُلَّ يَوْمٍ يَتْلُو: ﴿رَبِّ ارْجِعُونِ﴾ ثُمَّ يَقُولُ: (يَا رَبِيعُ، قَدْ أَرْجَعْنَاكَ فَاعْمَلْ!).»\n\n“Sekiranya ingatan terhadap kematian berpisah daripada hatiku walau sesaat sahaja, nescaya akan rosaklah hatiku. Beliau pernah menggali sebuah liang kubur di dalam rumahnya dan tidur di dalamnya setiap hari sambil membaca ayat: (Wahai Tuhanku, kembalikanlah aku ke dunia), kemudian beliau berkata kepada dirinya: ‘Wahai Rabi', Kami telah mengembalikanmu ke dunia, maka beramallah!’”\n\n⚔️ Fiqh Tarbawi Haraki: Teknik tarbiah jiwa radikal: muhasabah kubur menghapuskan penyakit menangguhkan amal (taswif). Da'i menganggap setiap hari baharu sebagai peluang kedua selepas dibangkitkan dari kubur.",
+      "dimensi": "Teknik tarbiah jiwa radikal: muhasabah kubur menghapuskan penyakit menangguhkan amal (taswif). Da‘i menganggap setiap hari baharu sebagai peluang kedua selepas dibangkitkan dari kubur.",
+      "dimensi_haraki": "Teknik tarbiah jiwa radikal: muhasabah kubur menghapuskan penyakit menangguhkan amal (taswif). Da‘i menganggap setiap hari baharu sebagai peluang kedua selepas dibangkitkan dari kubur.",
+      "quote": "«لَوْ فَارَقَ ذِكْرُ المَوْتِ قَلْبِي سَاعَةً وَاحِدَةً لَفَسَدَ عَلَيَّ؛ وَكَانَ قَدْ حَفَرَ قَبْراً فِي دَارِهِ يَنَامُ فِيهِ كُلَّ يَوْمٍ يَتْلُو: ﴿رَبِّ ارْجِعُونِ﴾ ثُمَّ يَقُولُ: (يَا رَبِيعُ، قَدْ أَرْجَعْنَاكَ فَاعْمَلْ!).»\n\n“Sekiranya ingatan terhadap kematian berpisah daripada hatiku walau sesaat sahaja, nescaya akan rosaklah hatiku. Beliau pernah menggali sebuah liang kubur di dalam rumahnya dan tidur di dalamnya setiap hari sambil membaca ayat: (Wahai Tuhanku, kembalikanlah aku ke dunia), kemudian beliau berkata kepada dirinya: ‘Wahai Rabi', Kami telah mengembalikanmu ke dunia, maka beramallah!’”\n\n⚔️ Fiqh Tarbawi Haraki: Teknik tarbiah jiwa radikal: muhasabah kubur menghapuskan penyakit menangguhkan amal (taswif). Da‘i menganggap setiap hari baharu sebagai peluang kedua selepas dibangkitkan dari kubur.",
       "chapterIndex": 11,
       "chapter_id": 11,
       "chapterNumber": "BAB 9",
@@ -4988,14 +4988,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 85,
       "number": 85,
-      "speaker": "Sa'id bin Jubair rahimahullah",
-      "tokoh": "Sa'id bin Jubair rahimahullah",
+      "speaker": "Sa‘īd bin Jubair raḥimahullāh",
+      "tokoh": "Sa‘īd bin Jubair raḥimahullāh",
       "category": "salaf",
       "arabic": "مَا رَأَيْتُ أَحَداً كَانَ أَشَدَّ تَذْكِيراً بِالمَوْتِ مِنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ، كَانَ إِذَا قَامَ فِينَا خَطِيباً كَأَنَّهُ يُنْذِرُ جَيْشاً يُصَبِّحُهُمْ أَوْ يُمَسِّيهِمْ.",
       "translation": "“Aku tidak pernah melihat seorang pun yang lebih bersungguh-sungguh mengingatkan kepada kematian melebihi Ali RA; apabila beliau berdiri berkhutbah di hadapan kami, seolah-olah beliau sedang memberi amaran tentang bala tentera musuh yang akan menyerang pada waktu pagi atau petang.”",
-      "dimensi": "Karisma khutbah da'i: peringatan tentang kematian dan akhirat mesti disampaikan dengan penuh getaran jiwa dan keikhlasan, mampu mengejutkan jemaah daripada lena panjang.",
-      "dimensi_haraki": "Karisma khutbah da'i: peringatan tentang kematian dan akhirat mesti disampaikan dengan penuh getaran jiwa dan keikhlasan, mampu mengejutkan jemaah daripada lena panjang.",
-      "quote": "«مَا رَأَيْتُ أَحَداً كَانَ أَشَدَّ تَذْكِيراً بِالمَوْتِ مِنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ، كَانَ إِذَا قَامَ فِينَا خَطِيباً كَأَنَّهُ يُنْذِرُ جَيْشاً يُصَبِّحُهُمْ أَوْ يُمَسِّيهِمْ.»\n\n“Aku tidak pernah melihat seorang pun yang lebih bersungguh-sungguh mengingatkan kepada kematian melebihi Ali RA; apabila beliau berdiri berkhutbah di hadapan kami, seolah-olah beliau sedang memberi amaran tentang bala tentera musuh yang akan menyerang pada waktu pagi atau petang.”\n\n⚔️ Fiqh Tarbawi Haraki: Karisma khutbah da'i: peringatan tentang kematian dan akhirat mesti disampaikan dengan penuh getaran jiwa dan keikhlasan, mampu mengejutkan jemaah daripada lena panjang.",
+      "dimensi": "Karisma khutbah da‘i: peringatan tentang kematian dan akhirat mesti disampaikan dengan penuh getaran jiwa dan keikhlasan, mampu mengejutkan jemaah daripada lena panjang.",
+      "dimensi_haraki": "Karisma khutbah da‘i: peringatan tentang kematian dan akhirat mesti disampaikan dengan penuh getaran jiwa dan keikhlasan, mampu mengejutkan jemaah daripada lena panjang.",
+      "quote": "«مَا رَأَيْتُ أَحَداً كَانَ أَشَدَّ تَذْكِيراً بِالمَوْتِ مِنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ، كَانَ إِذَا قَامَ فِينَا خَطِيباً كَأَنَّهُ يُنْذِرُ جَيْشاً يُصَبِّحُهُمْ أَوْ يُمَسِّيهِمْ.»\n\n“Aku tidak pernah melihat seorang pun yang lebih bersungguh-sungguh mengingatkan kepada kematian melebihi Ali RA; apabila beliau berdiri berkhutbah di hadapan kami, seolah-olah beliau sedang memberi amaran tentang bala tentera musuh yang akan menyerang pada waktu pagi atau petang.”\n\n⚔️ Fiqh Tarbawi Haraki: Karisma khutbah da‘i: peringatan tentang kematian dan akhirat mesti disampaikan dengan penuh getaran jiwa dan keikhlasan, mampu mengejutkan jemaah daripada lena panjang.",
       "chapterIndex": 11,
       "chapter_id": 11,
       "chapterNumber": "BAB 9",
@@ -5006,8 +5006,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 86,
       "number": 86,
-      "speaker": "Khalifah Umar bin Abdul Aziz rahimahullah",
-      "tokoh": "Khalifah Umar bin Abdul Aziz rahimahullah",
+      "speaker": "Khalifah Umar bin Abdul Aziz raḥimahullāh",
+      "tokoh": "Khalifah Umar bin Abdul Aziz raḥimahullāh",
       "category": "salaf",
       "arabic": "إِنَّ لَيْلِي وَنَهَارِي لَا يَسْتَوْعِبَانِ حَاجَاتِ أُمَّتِي، فَكَيْفَ أَنَامُ بَيْنَهُمَا؟! إِنِّي إِذَا نِمْتُ بِالنَّهَارِ ضَيَّعْتُ الرَّعِيَّةَ، وَإِنْ نِمْتُ بِاللَّيْلِ ضَيَّعْتُ نَفْسِي.",
       "translation": "“Sesungguhnya malam dan siangku tidak mampu menampung segala keperluan umatku, maka bagaimanakah aku boleh tidur di antara kedua-duanya?! Sekiranya aku tidur pada waktu siang aku mensia-siakan urusan rakyat, dan sekiranya aku tidur pada waktu malam aku mensia-siakan keselamatan diriku di hadapan Tuhanku.”",
@@ -5024,14 +5024,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 87,
       "number": 87,
-      "speaker": "Imam al-Hasan al-Basri rahimahullah",
-      "tokoh": "Imam al-Hasan al-Basri rahimahullah",
+      "speaker": "Imam al-Ḥasan al-Baṣrī raḥimahullāh",
+      "tokoh": "Imam al-Ḥasan al-Baṣrī raḥimahullāh",
       "category": "salaf",
       "arabic": "فَضَحَ المَوْتُ الدُّنْيَا، فَلَمْ يَتْرُكْ لِذِي عَقْلٍ فِيهَا فَرَحاً؛ وَمَا أَلْزَمَ عَبْدٌ قَلْبَهُ ذِكْرَ المَوْتِ إِلَّا صَغُرَتِ الدُّنْيَا فِي عَيْنِهِ وَهَانَ عَلَيْهِ كُلُّ مَا فِيهَا.",
       "translation": "“Kematian telah membongkar kepalsuan dunia, maka ia tidak meninggalkan bagi orang yang berakal sebarang kegembiraan padanya; dan tidaklah seseorang hamba melazimi hatinya dengan mengingati mati melainkan dunia akan mengecil di matanya dan terasa ringan baginya segala musibah.”",
-      "dimensi": "Neraca Basrah membedah dunia: da'i yang sentiasa mengingati maut tidak akan mudah goyah dengan ugutan pemecatan kerja, penjara, mahupun sekatan ekonomi oleh musuh dakwah.",
-      "dimensi_haraki": "Neraca Basrah membedah dunia: da'i yang sentiasa mengingati maut tidak akan mudah goyah dengan ugutan pemecatan kerja, penjara, mahupun sekatan ekonomi oleh musuh dakwah.",
-      "quote": "«فَضَحَ المَوْتُ الدُّنْيَا، فَلَمْ يَتْرُكْ لِذِي عَقْلٍ فِيهَا فَرَحاً؛ وَمَا أَلْزَمَ عَبْدٌ قَلْبَهُ ذِكْرَ المَوْتِ إِلَّا صَغُرَتِ الدُّنْيَا فِي عَيْنِهِ وَهَانَ عَلَيْهِ كُلُّ مَا فِيهَا.»\n\n“Kematian telah membongkar kepalsuan dunia, maka ia tidak meninggalkan bagi orang yang berakal sebarang kegembiraan padanya; dan tidaklah seseorang hamba melazimi hatinya dengan mengingati mati melainkan dunia akan mengecil di matanya dan terasa ringan baginya segala musibah.”\n\n⚔️ Fiqh Tarbawi Haraki: Neraca Basrah membedah dunia: da'i yang sentiasa mengingati maut tidak akan mudah goyah dengan ugutan pemecatan kerja, penjara, mahupun sekatan ekonomi oleh musuh dakwah.",
+      "dimensi": "Neraca Basrah membedah dunia: da‘i yang sentiasa mengingati maut tidak akan mudah goyah dengan ugutan pemecatan kerja, penjara, mahupun sekatan ekonomi oleh musuh dakwah.",
+      "dimensi_haraki": "Neraca Basrah membedah dunia: da‘i yang sentiasa mengingati maut tidak akan mudah goyah dengan ugutan pemecatan kerja, penjara, mahupun sekatan ekonomi oleh musuh dakwah.",
+      "quote": "«فَضَحَ المَوْتُ الدُّنْيَا، فَلَمْ يَتْرُكْ لِذِي عَقْلٍ فِيهَا فَرَحاً؛ وَمَا أَلْزَمَ عَبْدٌ قَلْبَهُ ذِكْرَ المَوْتِ إِلَّا صَغُرَتِ الدُّنْيَا فِي عَيْنِهِ وَهَانَ عَلَيْهِ كُلُّ مَا فِيهَا.»\n\n“Kematian telah membongkar kepalsuan dunia, maka ia tidak meninggalkan bagi orang yang berakal sebarang kegembiraan padanya; dan tidaklah seseorang hamba melazimi hatinya dengan mengingati mati melainkan dunia akan mengecil di matanya dan terasa ringan baginya segala musibah.”\n\n⚔️ Fiqh Tarbawi Haraki: Neraca Basrah membedah dunia: da‘i yang sentiasa mengingati maut tidak akan mudah goyah dengan ugutan pemecatan kerja, penjara, mahupun sekatan ekonomi oleh musuh dakwah.",
       "chapterIndex": 11,
       "chapter_id": 11,
       "chapterNumber": "BAB 9",
@@ -5042,8 +5042,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 88,
       "number": 88,
-      "speaker": "Imam Ibnu al-Jauzi rahimahullah",
-      "tokoh": "Imam Ibnu al-Jauzi rahimahullah",
+      "speaker": "Imam Ibnu al-Jawzī raḥimahullāh",
+      "tokoh": "Imam Ibnu al-Jawzī raḥimahullāh",
       "category": "salaf",
       "arabic": "يَا مَنْ أَعْمَارُهُمْ فِي حِسَابِ السَّاعَاتِ! كَيْفَ تُضَيِّعُونَ النَّفَائِسَ فِي اللَّهْوِ؟ لَوْ رَأَيْتُمْ مَنْ مَاتَ كَيْفَ يَتَمَنَّى رَكْعَةً وَاحِدَةً لَعَلِمْتُمْ قِيمَةَ الأَنْفَاسِ.",
       "translation": "“Wahai mereka yang umurnya berada dalam hitungan detik jam! Bagaimanakah kamu boleh mensia-siakan permata usia yang amat bernilai dalam kealpaan? Sekiranya kamu dapat melihat bagaimana orang yang telah mati merayu-rayu menginginkan walau satu rakaat solat, nescaya kamu akan menyedari betapa mahalnya setiap hembusan nafas.”",
@@ -5060,8 +5060,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 89,
       "number": 89,
-      "speaker": "Imam Ahmad bin Hanbal rahimahullah",
-      "tokoh": "Imam Ahmad bin Hanbal rahimahullah",
+      "speaker": "Imam Ahmad bin Hanbal raḥimahullāh",
+      "tokoh": "Imam Ahmad bin Hanbal raḥimahullāh",
       "category": "salaf",
       "arabic": "الزُّهْدُ فِي الدُّنْيَا قَصْرُ الأَمَلِ، وَلَيْسَ بِأَكْلِ الغَلِيظِ وَلَا لُبْسِ العَبَاءِ؛ وَإِنَّمَا هُوَ إِخْرَاجُ حُبِّهَا مِنَ القَلْبِ لِيَتَّسِعَ لِعِمَارَةِ الدِّينِ.",
       "translation": "“Zuhud terhadap dunia itu ialah memendekkan angan-angan, bukannya sekadar memakan makanan kasar atau memakai jubah usang; hanyasanya ia adalah mengeluarkan kecintaan dunia daripada hati agar dada menjadi lapang untuk memakmurkan agama.”",
@@ -5096,14 +5096,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 91,
       "number": 91,
-      "speaker": "Syeikh al-Islam Ibnu Taimiyah rahimahullah",
-      "tokoh": "Syeikh al-Islam Ibnu Taimiyah rahimahullah",
+      "speaker": "Syeikh al-Islam Ibnu Taimiyah raḥimahullāh",
+      "tokoh": "Syeikh al-Islam Ibnu Taimiyah raḥimahullāh",
       "category": "salaf",
       "arabic": "مَنْ كَانَ قَلْبُهُ مُعَلَّقاً بِالدِّينَارِ وَالدِّرْهَمِ فَهُوَ عَبْدٌ لَهُمَا، وَالحُرُّ مَنْ عَتَقَهُ اللَّهُ مِنْ أَسْرِ الهَوَى؛ فَمَا أَبْهَجَ الحَيَاةَ إِذَا انْفَكَّتْ قُيُودُ الطِّينِ عَنِ الرُّوحِ!",
       "translation": "“Sesiapa yang hatinya terpaut kepada dinar dan dirham maka dialah hamba kepada kedua-duanya; dan insan yang merdeka ialah sesiapa yang dibebaskan oleh Allah daripada tawanan hawa nafsu. Alangkah indahnya kehidupan tatkala belenggu-belenggu tanah tanah liat terputus daripada memenjarakan roh!”",
-      "dimensi": "Kemerdekaan ekonomi jiwa: da'i yang tidak dapat dibeli dengan wang ringgit atau projek kebendaan adalah senjata paling ditakuti oleh thaghut dan konspirator antarabangsa.",
-      "dimensi_haraki": "Kemerdekaan ekonomi jiwa: da'i yang tidak dapat dibeli dengan wang ringgit atau projek kebendaan adalah senjata paling ditakuti oleh thaghut dan konspirator antarabangsa.",
-      "quote": "«مَنْ كَانَ قَلْبُهُ مُعَلَّقاً بِالدِّينَارِ وَالدِّرْهَمِ فَهُوَ عَبْدٌ لَهُمَا، وَالحُرُّ مَنْ عَتَقَهُ اللَّهُ مِنْ أَسْرِ الهَوَى؛ فَمَا أَبْهَجَ الحَيَاةَ إِذَا انْفَكَّتْ قُيُودُ الطِّينِ عَنِ الرُّوحِ!»\n\n“Sesiapa yang hatinya terpaut kepada dinar dan dirham maka dialah hamba kepada kedua-duanya; dan insan yang merdeka ialah sesiapa yang dibebaskan oleh Allah daripada tawanan hawa nafsu. Alangkah indahnya kehidupan tatkala belenggu-belenggu tanah tanah liat terputus daripada memenjarakan roh!”\n\n⚔️ Fiqh Tarbawi Haraki: Kemerdekaan ekonomi jiwa: da'i yang tidak dapat dibeli dengan wang ringgit atau projek kebendaan adalah senjata paling ditakuti oleh thaghut dan konspirator antarabangsa.",
+      "dimensi": "Kemerdekaan ekonomi jiwa: da‘i yang tidak dapat dibeli dengan wang ringgit atau projek kebendaan adalah senjata paling ditakuti oleh thaghut dan konspirator antarabangsa.",
+      "dimensi_haraki": "Kemerdekaan ekonomi jiwa: da‘i yang tidak dapat dibeli dengan wang ringgit atau projek kebendaan adalah senjata paling ditakuti oleh thaghut dan konspirator antarabangsa.",
+      "quote": "«مَنْ كَانَ قَلْبُهُ مُعَلَّقاً بِالدِّينَارِ وَالدِّرْهَمِ فَهُوَ عَبْدٌ لَهُمَا، وَالحُرُّ مَنْ عَتَقَهُ اللَّهُ مِنْ أَسْرِ الهَوَى؛ فَمَا أَبْهَجَ الحَيَاةَ إِذَا انْفَكَّتْ قُيُودُ الطِّينِ عَنِ الرُّوحِ!»\n\n“Sesiapa yang hatinya terpaut kepada dinar dan dirham maka dialah hamba kepada kedua-duanya; dan insan yang merdeka ialah sesiapa yang dibebaskan oleh Allah daripada tawanan hawa nafsu. Alangkah indahnya kehidupan tatkala belenggu-belenggu tanah tanah liat terputus daripada memenjarakan roh!”\n\n⚔️ Fiqh Tarbawi Haraki: Kemerdekaan ekonomi jiwa: da‘i yang tidak dapat dibeli dengan wang ringgit atau projek kebendaan adalah senjata paling ditakuti oleh thaghut dan konspirator antarabangsa.",
       "chapterIndex": 12,
       "chapter_id": 12,
       "chapterNumber": "BAB 10",
@@ -5114,8 +5114,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 92,
       "number": 92,
-      "speaker": "Imam Ibnu al-Qayyim rahimahullah",
-      "tokoh": "Imam Ibnu al-Qayyim rahimahullah",
+      "speaker": "Imam Ibnu al-Qayyim raḥimahullāh",
+      "tokoh": "Imam Ibnu al-Qayyim raḥimahullāh",
       "category": "salaf",
       "arabic": "إِذَا اسْتَغْنَى النَّاسُ بِالدُّنْيَا فَاسْتَغْنِ أَنْتَ بِاللَّهِ، وَإِذَا فَرِحُوا بِالدُّنْيَا فَافْرَحْ أَنْتَ بِاللَّهِ، وَإِذَا أَنِسُوا بِأَحْبَابِهِمْ فَاجْعَلْ أُنْسَكَ بِاللَّهِ.",
       "translation": "“Apabila manusia berasa kaya dengan dunia, maka hendaklah engkau merasa kaya dengan Allah; apabila mereka bergembira dengan dunia, maka hendaklah engkau bergembira dengan Allah; dan apabila mereka merasa tenteram bersama kekasih-kekasih mereka, maka jadikanlah ketenteramanmu semata-mata bersama Allah.”",
@@ -5132,8 +5132,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 93,
       "number": 93,
-      "speaker": "Syeikh Abdul Qadir al-Jailani rahimahullah",
-      "tokoh": "Syeikh Abdul Qadir al-Jailani rahimahullah",
+      "speaker": "Syeikh Abdul Qadir al-Jīlānī raḥimahullāh",
+      "tokoh": "Syeikh Abdul Qadir al-Jīlānī raḥimahullāh",
       "category": "salaf",
       "arabic": "غَلِطَ أَهْلُ الجَفَاءِ فِي فَهْمِ الحَيَاةِ؛ حَسِبُوهَا جَمْعَ الحُطَامِ وَالتَّنَعُّمَ بِالشَّهَوَاتِ، وَإِنَّمَا الحَيَاةُ مَعْرِفَةُ المَلِكِ العَلَّامِ وَالبَذْلُ فِي سَبِيلِهِ.",
       "translation": "“Akan tetapi orang-orang yang berhati kasar tersilap dalam memahami erti kehidupan; di mana mereka menyangka bahawa kehidupan itu hanyalah mengumpul serpihan sampah dunia dan bersenang-lenang dengan syahwat. Padahal kehidupan yang sebenar adalah mengenali Raja Yang Maha Mengetahui serta berkorban di jalan-Nya.”",
@@ -5150,8 +5150,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 94,
       "number": 94,
-      "speaker": "Imam Hasan al-Banna rahimahullah",
-      "tokoh": "Imam Hasan al-Banna rahimahullah",
+      "speaker": "Imam Ḥasan al-Bannā raḥimahullāh",
+      "tokoh": "Imam Ḥasan al-Bannā raḥimahullāh",
       "category": "haraki",
       "arabic": "لَا تَكُونُوا أَسْرَى لِمَطَامِعِ الأَرْضِ، بَلْ حَلِّقُوا فِي آفَاقِ السَّمَاءِ بِأَرْوَاحِكُمْ؛ فَإِنَّ الأُمَّةَ لَا تُبْعَثُ إِلَّا إِذَا تَحَرَّرَتْ نُفُوسُ أَبْنَائِهَا مِنْ عِبَادَةِ المَادَّةِ.",
       "translation": "“Janganlah kamu menjadi tawanan kepada ketamakan tanah bumi, bahkan terbang tinggilah melayang di ufuk-ufuk langit dengan roh kamu; sesungguhnya sesuatu umat itu tidak akan dibangkitkan melainkan apabila jiwa para pemudanya telah bebas merdeka daripada perhambaan kebendaan.”",
@@ -5173,9 +5173,9 @@ window.ALRAQAIQ_DATA = {
       "category": "syair",
       "arabic": "قُلْتُ لِلصَّقْرِ وَهْوَ فِي الجَوِّ عَالِ : ... اهْبِطِ الأَرْضَ فَالهَوَاءُ جَدِيبُ\nقَالَ لِي الصَّقْرُ : فِي جَنَاحِي وَعَزْمِي ... وَعِنَانِ السَّمَاءِ مَرْعًى خَصِيبُ",
       "translation": "“Kukatakan kepada sang helang tatkala ia terbang tinggi melayang di angkasa: Turunlah ke bumi, kerana udara di atas sana kering tandus! Sang helang menjawab: Pada kedua-dua belah sayapku dan keazamanku, serta keluasan angkasa raya terbentang padang ragut yang amat subur!”",
-      "dimensi": "Simbolisme himmah sang da'i: orang-orang yang lemah mengajak da'i turun berkompromi dengan lumpur dunia atas alasan realiti politik; namun da'i berjiwa helang tetap memilih terbang tinggi memegang prinsip syariat.",
-      "dimensi_haraki": "Simbolisme himmah sang da'i: orang-orang yang lemah mengajak da'i turun berkompromi dengan lumpur dunia atas alasan realiti politik; namun da'i berjiwa helang tetap memilih terbang tinggi memegang prinsip syariat.",
-      "quote": "«قُلْتُ لِلصَّقْرِ وَهْوَ فِي الجَوِّ عَالِ : ... اهْبِطِ الأَرْضَ فَالهَوَاءُ جَدِيبُ\nقَالَ لِي الصَّقْرُ : فِي جَنَاحِي وَعَزْمِي ... وَعِنَانِ السَّمَاءِ مَرْعًى خَصِيبُ»\n\n“Kukatakan kepada sang helang tatkala ia terbang tinggi melayang di angkasa: Turunlah ke bumi, kerana udara di atas sana kering tandus! Sang helang menjawab: Pada kedua-dua belah sayapku dan keazamanku, serta keluasan angkasa raya terbentang padang ragut yang amat subur!”\n\n⚔️ Fiqh Tarbawi Haraki: Simbolisme himmah sang da'i: orang-orang yang lemah mengajak da'i turun berkompromi dengan lumpur dunia atas alasan realiti politik; namun da'i berjiwa helang tetap memilih terbang tinggi memegang prinsip syariat.",
+      "dimensi": "Simbolisme himmah sang da‘i: orang-orang yang lemah mengajak da‘i turun berkompromi dengan lumpur dunia atas alasan realiti politik; namun da‘i berjiwa helang tetap memilih terbang tinggi memegang prinsip syariat.",
+      "dimensi_haraki": "Simbolisme himmah sang da‘i: orang-orang yang lemah mengajak da‘i turun berkompromi dengan lumpur dunia atas alasan realiti politik; namun da‘i berjiwa helang tetap memilih terbang tinggi memegang prinsip syariat.",
+      "quote": "«قُلْتُ لِلصَّقْرِ وَهْوَ فِي الجَوِّ عَالِ : ... اهْبِطِ الأَرْضَ فَالهَوَاءُ جَدِيبُ\nقَالَ لِي الصَّقْرُ : فِي جَنَاحِي وَعَزْمِي ... وَعِنَانِ السَّمَاءِ مَرْعًى خَصِيبُ»\n\n“Kukatakan kepada sang helang tatkala ia terbang tinggi melayang di angkasa: Turunlah ke bumi, kerana udara di atas sana kering tandus! Sang helang menjawab: Pada kedua-dua belah sayapku dan keazamanku, serta keluasan angkasa raya terbentang padang ragut yang amat subur!”\n\n⚔️ Fiqh Tarbawi Haraki: Simbolisme himmah sang da‘i: orang-orang yang lemah mengajak da‘i turun berkompromi dengan lumpur dunia atas alasan realiti politik; namun da‘i berjiwa helang tetap memilih terbang tinggi memegang prinsip syariat.",
       "chapterIndex": 12,
       "chapter_id": 12,
       "chapterNumber": "BAB 10",
@@ -5186,8 +5186,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 96,
       "number": 96,
-      "speaker": "Asy-Syahid Sayid Qutb rahimahullah",
-      "tokoh": "Asy-Syahid Sayid Qutb rahimahullah",
+      "speaker": "Al-Syahīd Sayyid Quṭb raḥimahullāh",
+      "tokoh": "Al-Syahīd Sayyid Quṭb raḥimahullāh",
       "category": "haraki",
       "arabic": "التَّثَاقُلُ إِلَى الأَرْضِ هُوَ هُبُوطُ الرُّوحِ إِلَى مَرْتَبَةِ الطِّينِ حِينَ يُنَادِيهَا الجِهَادُ؛ وَلَا يَثْقُلُ إِلَى الأَرْضِ إِلَّا مَنْ شَكَّ فِي مَوْعُودِ اللَّهِ أَوْ رَضِيَ بِالدُّونِ.",
       "translation": "“Merasa berat lalu terpaku ke bumi (ath-thaqqaltum ila al-ard) adalah kejatuhan roh ke martabat tanah lumpur tatkala seruan jihad memanggilnya; dan tidaklah merasa berat menuju ke bumi melainkan mereka yang ragu terhadap janji Allah atau reda dengan kehinaan yang rendah.”",
@@ -5222,8 +5222,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 98,
       "number": 98,
-      "speaker": "Maulana Abul A'la al-Maududi rahimahullah",
-      "tokoh": "Maulana Abul A'la al-Maududi rahimahullah",
+      "speaker": "Maulana Abul A‘lā al-Mawdūdī raḥimahullāh",
+      "tokoh": "Maulana Abul A‘lā al-Mawdūdī raḥimahullāh",
       "category": "salaf",
       "arabic": "لَا يُمْكِنُ لِرِجَالِ الدَّعْوَةِ أَنْ يُقِيمُوا الإِسْلَامَ وَهُمْ مُكَبَّلُونَ بِحُبِّ الدَّعَةِ وَالرَّخَاءِ؛ لَابُدَّ مِنْ تَحْطِيمِ الأَغْلَالِ لِيَنْطَلِقُوا أَحْرَاراً فِي مَيْدَانِ العَمَلِ.",
       "translation": "“Tidak mungkin bagi rijal dakwah untuk menegakkan sistem Islam sedangkan mereka masih terbelenggu dengan kecintaan kepada kerehatan dan kesenangan; mestilah memecahkan belenggu-belenggu tersebut agar mereka mampu memecut bebas merdeka di medan amal.”",
@@ -5240,8 +5240,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 99,
       "number": 99,
-      "speaker": "Penyair Walid al-A'zami rahimahullah",
-      "tokoh": "Penyair Walid al-A'zami rahimahullah",
+      "speaker": "Penyair Walid al-A‘ẓamī raḥimahullāh",
+      "tokoh": "Penyair Walid al-A‘ẓamī raḥimahullāh",
       "category": "syair",
       "arabic": "قَدْ نَهَضْنَا لِلْمَعَالِي وَمَضَى عَنَّا الجُمُودْ ... وَرَسَمْنَاهَا خُطًى لِلْعِزِّ وَالنَّصْرِ تَقُودْ\nفَتَقَدَّمْ يَا أَخَا الإِسْلَامِ قَدْ سَارَ الجُنُودْ ... وَمَضَوْا لِلْمَجْدِ إِنَّ المَجْدَ بِالعَزْمِ يَعُودْ",
       "translation": "“Sesungguhnya kami telah bangkit memburu kemuliaan dan lenyaplah kejumudan daripada kami ... dan kami telah lakarkannya sebagai langkah-langkah yang memimpin menuju izzah dan kemenangan. Maka maralah ke hadapan wahai saudaraku, tentera kebenaran telah bergerak ... mereka mara memburu kemuliaan, kerana kemuliaan itu hanya kembali dengan keazaman waja!”",
@@ -5258,14 +5258,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 100,
       "number": 100,
-      "speaker": "Asy-Syahid Sayid Qutb rahimahullah",
-      "tokoh": "Asy-Syahid Sayid Qutb rahimahullah",
+      "speaker": "Al-Syahīd Sayyid Quṭb raḥimahullāh",
+      "tokoh": "Al-Syahīd Sayyid Quṭb raḥimahullāh",
       "category": "haraki",
       "arabic": "المُفَاصَلَةُ الشُّعُورِيَّةُ هِيَ مَفْرِقُ الطَّرِيقِ بَيْنَ عِبَادَةِ اللَّهِ وَعِبَادَةِ الطَّاغُوتِ؛ فَلَا تَلْقَى الجَاهِلِيَّةَ فِي مُنْتَصَفِ الطَّرِيقِ، بَلْ تَمَيَّزْ عَنْهَا بِعَقِيدَتِكَ وَقِيَمِكَ.",
       "translation": "“Pemisahan perasaan (al-mufasalah al-syu'uriyah) adalah simpang pemisah jalan antara perhambaan kepada Allah dengan perhambaan kepada thaghut; maka jangan sekali-kali engkau bertemu dengan jahiliah di pertengahan jalan kompromi, sebaliknya tonjolkanlah keperibadianmu dengan akidah dan nilai-nilaimu yang tersendiri.”",
-      "dimensi": "Integriti identiti Islam: penolakan terhadap asimilasi budaya barat dan ideologi sekular. Da'i wajib berbangga dengan manhaj Al-Quran tanpa rasa rendah diri (inferiority complex).",
-      "dimensi_haraki": "Integriti identiti Islam: penolakan terhadap asimilasi budaya barat dan ideologi sekular. Da'i wajib berbangga dengan manhaj Al-Quran tanpa rasa rendah diri (inferiority complex).",
-      "quote": "«المُفَاصَلَةُ الشُّعُورِيَّةُ هِيَ مَفْرِقُ الطَّرِيقِ بَيْنَ عِبَادَةِ اللَّهِ وَعِبَادَةِ الطَّاغُوتِ؛ فَلَا تَلْقَى الجَاهِلِيَّةَ فِي مُنْتَصَفِ الطَّرِيقِ، بَلْ تَمَيَّزْ عَنْهَا بِعَقِيدَتِكَ وَقِيَمِكَ.»\n\n“Pemisahan perasaan (al-mufasalah al-syu'uriyah) adalah simpang pemisah jalan antara perhambaan kepada Allah dengan perhambaan kepada thaghut; maka jangan sekali-kali engkau bertemu dengan jahiliah di pertengahan jalan kompromi, sebaliknya tonjolkanlah keperibadianmu dengan akidah dan nilai-nilaimu yang tersendiri.”\n\n⚔️ Fiqh Tarbawi Haraki: Integriti identiti Islam: penolakan terhadap asimilasi budaya barat dan ideologi sekular. Da'i wajib berbangga dengan manhaj Al-Quran tanpa rasa rendah diri (inferiority complex).",
+      "dimensi": "Integriti identiti Islam: penolakan terhadap asimilasi budaya barat dan ideologi sekular. Da‘i wajib berbangga dengan manhaj Al-Quran tanpa rasa rendah diri (inferiority complex).",
+      "dimensi_haraki": "Integriti identiti Islam: penolakan terhadap asimilasi budaya barat dan ideologi sekular. Da‘i wajib berbangga dengan manhaj Al-Quran tanpa rasa rendah diri (inferiority complex).",
+      "quote": "«المُفَاصَلَةُ الشُّعُورِيَّةُ هِيَ مَفْرِقُ الطَّرِيقِ بَيْنَ عِبَادَةِ اللَّهِ وَعِبَادَةِ الطَّاغُوتِ؛ فَلَا تَلْقَى الجَاهِلِيَّةَ فِي مُنْتَصَفِ الطَّرِيقِ، بَلْ تَمَيَّزْ عَنْهَا بِعَقِيدَتِكَ وَقِيَمِكَ.»\n\n“Pemisahan perasaan (al-mufasalah al-syu'uriyah) adalah simpang pemisah jalan antara perhambaan kepada Allah dengan perhambaan kepada thaghut; maka jangan sekali-kali engkau bertemu dengan jahiliah di pertengahan jalan kompromi, sebaliknya tonjolkanlah keperibadianmu dengan akidah dan nilai-nilaimu yang tersendiri.”\n\n⚔️ Fiqh Tarbawi Haraki: Integriti identiti Islam: penolakan terhadap asimilasi budaya barat dan ideologi sekular. Da‘i wajib berbangga dengan manhaj Al-Quran tanpa rasa rendah diri (inferiority complex).",
       "chapterIndex": 13,
       "chapter_id": 13,
       "chapterNumber": "BAB 11",
@@ -5294,8 +5294,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 102,
       "number": 102,
-      "speaker": "Saidina Umar bin al-Khattab RA",
-      "tokoh": "Saidina Umar bin al-Khattab RA",
+      "speaker": "Saidina Umar bin al-Khaṭṭāb RA",
+      "tokoh": "Saidina Umar bin al-Khaṭṭāb RA",
       "category": "salaf",
       "arabic": "مَتَى اسْتَعْبَدْتُمُ النَّاسَ وَقَدْ وَلَدَتْهُمْ أُمَّهَاتُهُمْ أَحْرَاراً ؟!",
       "translation": "“Sejak bilakah kamu memperhambakan manusia, padahal ibu-ibu mereka telah melahirkan mereka dalam keadaan merdeka?!”",
@@ -5330,14 +5330,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 104,
       "number": 104,
-      "speaker": "Abu al-Qasim al-Junaid al-Baghdadi rahimahullah",
-      "tokoh": "Abu al-Qasim al-Junaid al-Baghdadi rahimahullah",
+      "speaker": "Abu al-Qasim al-Junayd al-Baghdādī raḥimahullāh",
+      "tokoh": "Abu al-Qasim al-Junayd al-Baghdādī raḥimahullāh",
       "category": "salaf",
       "arabic": "العُبُودِيَّةُ لِلَّهِ هِيَ عَيْنُ الحُرِّيَّةِ عَمَّا سِوَاهُ؛ فَمَنْ تَمَّمَ عُبُودِيَّتَهُ لِرَبِّهِ لَمْ يَبْقَ فِيهِ مَوْضِعٌ لِرِقِّ المَخْلُوقِينَ.",
       "translation": "“Penghambaan diri semata-mata kepada Allah adalah hakikat kemerdekaan mutlak daripada selain-Nya; maka sesiapa yang menyempurnakan penghambaannya kepada Tuhannya, tidak akan berbaki lagi di dalam dirinya walau sedikit ruang pun untuk menjadi hamba kepada makhluk.”",
-      "dimensi": "Dialektika Ubudiah dan Kebebasan: semakin tunduk seorang da'i bersujud kepada Allah, semakin tegak kepalanya memandang thaghut tanpa sekelumit rasa gentar.",
-      "dimensi_haraki": "Dialektika Ubudiah dan Kebebasan: semakin tunduk seorang da'i bersujud kepada Allah, semakin tegak kepalanya memandang thaghut tanpa sekelumit rasa gentar.",
-      "quote": "«العُبُودِيَّةُ لِلَّهِ هِيَ عَيْنُ الحُرِّيَّةِ عَمَّا سِوَاهُ؛ فَمَنْ تَمَّمَ عُبُودِيَّتَهُ لِرَبِّهِ لَمْ يَبْقَ فِيهِ مَوْضِعٌ لِرِقِّ المَخْلُوقِينَ.»\n\n“Penghambaan diri semata-mata kepada Allah adalah hakikat kemerdekaan mutlak daripada selain-Nya; maka sesiapa yang menyempurnakan penghambaannya kepada Tuhannya, tidak akan berbaki lagi di dalam dirinya walau sedikit ruang pun untuk menjadi hamba kepada makhluk.”\n\n⚔️ Fiqh Tarbawi Haraki: Dialektika Ubudiah dan Kebebasan: semakin tunduk seorang da'i bersujud kepada Allah, semakin tegak kepalanya memandang thaghut tanpa sekelumit rasa gentar.",
+      "dimensi": "Dialektika Ubudiah dan Kebebasan: semakin tunduk seorang da‘i bersujud kepada Allah, semakin tegak kepalanya memandang thaghut tanpa sekelumit rasa gentar.",
+      "dimensi_haraki": "Dialektika Ubudiah dan Kebebasan: semakin tunduk seorang da‘i bersujud kepada Allah, semakin tegak kepalanya memandang thaghut tanpa sekelumit rasa gentar.",
+      "quote": "«العُبُودِيَّةُ لِلَّهِ هِيَ عَيْنُ الحُرِّيَّةِ عَمَّا سِوَاهُ؛ فَمَنْ تَمَّمَ عُبُودِيَّتَهُ لِرَبِّهِ لَمْ يَبْقَ فِيهِ مَوْضِعٌ لِرِقِّ المَخْلُوقِينَ.»\n\n“Penghambaan diri semata-mata kepada Allah adalah hakikat kemerdekaan mutlak daripada selain-Nya; maka sesiapa yang menyempurnakan penghambaannya kepada Tuhannya, tidak akan berbaki lagi di dalam dirinya walau sedikit ruang pun untuk menjadi hamba kepada makhluk.”\n\n⚔️ Fiqh Tarbawi Haraki: Dialektika Ubudiah dan Kebebasan: semakin tunduk seorang da‘i bersujud kepada Allah, semakin tegak kepalanya memandang thaghut tanpa sekelumit rasa gentar.",
       "chapterIndex": 13,
       "chapter_id": 13,
       "chapterNumber": "BAB 11",
@@ -5348,8 +5348,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 105,
       "number": 105,
-      "speaker": "Al-Fudhail bin 'Iyadh rahimahullah",
-      "tokoh": "Al-Fudhail bin 'Iyadh rahimahullah",
+      "speaker": "Al-Fudhail bin 'Iyadh raḥimahullāh",
+      "tokoh": "Al-Fudhail bin 'Iyadh raḥimahullāh",
       "category": "salaf",
       "arabic": "مَنْ خَافَ اللَّهَ لَمْ يَضُرَّهُ أَحَدٌ، وَمَنْ خَافَ غَيْرَ اللَّهِ لَمْ يَنْفَعْهُ أَحَدٌ؛ وَحُرِّيَّةُ القَلْبِ فِي التَّوَكُّلِ عَلَى الحَيِّ الَّذِي لَا يَمُوتُ.",
       "translation": "“Sesiapa yang takut kepada Allah nescaya tiada siapa pun yang mampu memudaratkannya; dan sesiapa yang takut kepada selain Allah nescaya tiada siapa pun yang mampu memberinya manfaat. Kemerdekaan hati terletak pada tawakal kepada Tuhan Yang Maha Hidup yang tidak pernah mati.”",
@@ -5366,14 +5366,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 106,
       "number": 106,
-      "speaker": "Keteguhan Imam Sa'id bin al-Musayab & Sa'id bin Jubair",
-      "tokoh": "Keteguhan Imam Sa'id bin al-Musayab & Sa'id bin Jubair",
+      "speaker": "Keteguhan Imam Sa‘īd bin al-Musayab & Sa‘īd bin Jubair",
+      "tokoh": "Keteguhan Imam Sa‘īd bin al-Musayab & Sa‘īd bin Jubair",
       "category": "salaf",
       "arabic": "إِنَّ عِزَّةَ المُؤْمِنِ تَأْبَى الخُضُوعَ لِسَيْفِ الجَلَّادِ، وَلَا تَبِيعُ دِينَهَا بِدُنْيَا غَيْرِهَا؛ إِنَّمَا هِيَ رَأْسٌ وَاحِدَةٌ فَلْتَكُنْ فِي سَبِيلِ اللَّهِ!",
       "translation": "“Sesungguhnya kemuliaan maruah seorang mukmin enggan tunduk kepada pedang algojo zalim, dan tidak sekali-kali menjual agamanya demi kesenangan dunia orang lain; sesungguhnya ia hanyalah satu kepala, maka biarlah ia melayang pada jalan Allah!”",
-      "dimensi": "Keteguhan ulama di hadapan penguasa: teladan Sa'id bin Jubair menghadapi Hajjaj bin Yusuf; keberanian menyatakan kebenaran walau leher di bawah mata pedang adalah mahkota kehormatan da'i.",
-      "dimensi_haraki": "Keteguhan ulama di hadapan penguasa: teladan Sa'id bin Jubair menghadapi Hajjaj bin Yusuf; keberanian menyatakan kebenaran walau leher di bawah mata pedang adalah mahkota kehormatan da'i.",
-      "quote": "«إِنَّ عِزَّةَ المُؤْمِنِ تَأْبَى الخُضُوعَ لِسَيْفِ الجَلَّادِ، وَلَا تَبِيعُ دِينَهَا بِدُنْيَا غَيْرِهَا؛ إِنَّمَا هِيَ رَأْسٌ وَاحِدَةٌ فَلْتَكُنْ فِي سَبِيلِ اللَّهِ!»\n\n“Sesungguhnya kemuliaan maruah seorang mukmin enggan tunduk kepada pedang algojo zalim, dan tidak sekali-kali menjual agamanya demi kesenangan dunia orang lain; sesungguhnya ia hanyalah satu kepala, maka biarlah ia melayang pada jalan Allah!”\n\n⚔️ Fiqh Tarbawi Haraki: Keteguhan ulama di hadapan penguasa: teladan Sa'id bin Jubair menghadapi Hajjaj bin Yusuf; keberanian menyatakan kebenaran walau leher di bawah mata pedang adalah mahkota kehormatan da'i.",
+      "dimensi": "Keteguhan ulama di hadapan penguasa: teladan Sa‘īd bin Jubair menghadapi Hajjaj bin Yusuf; keberanian menyatakan kebenaran walau leher di bawah mata pedang adalah mahkota kehormatan da‘i.",
+      "dimensi_haraki": "Keteguhan ulama di hadapan penguasa: teladan Sa‘īd bin Jubair menghadapi Hajjaj bin Yusuf; keberanian menyatakan kebenaran walau leher di bawah mata pedang adalah mahkota kehormatan da‘i.",
+      "quote": "«إِنَّ عِزَّةَ المُؤْمِنِ تَأْبَى الخُضُوعَ لِسَيْفِ الجَلَّادِ، وَلَا تَبِيعُ دِينَهَا بِدُنْيَا غَيْرِهَا؛ إِنَّمَا هِيَ رَأْسٌ وَاحِدَةٌ فَلْتَكُنْ فِي سَبِيلِ اللَّهِ!»\n\n“Sesungguhnya kemuliaan maruah seorang mukmin enggan tunduk kepada pedang algojo zalim, dan tidak sekali-kali menjual agamanya demi kesenangan dunia orang lain; sesungguhnya ia hanyalah satu kepala, maka biarlah ia melayang pada jalan Allah!”\n\n⚔️ Fiqh Tarbawi Haraki: Keteguhan ulama di hadapan penguasa: teladan Sa‘īd bin Jubair menghadapi Hajjaj bin Yusuf; keberanian menyatakan kebenaran walau leher di bawah mata pedang adalah mahkota kehormatan da‘i.",
       "chapterIndex": 13,
       "chapter_id": 13,
       "chapterNumber": "BAB 11",
@@ -5384,8 +5384,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 107,
       "number": 107,
-      "speaker": "Imam Hasan al-Banna rahimahullah",
-      "tokoh": "Imam Hasan al-Banna rahimahullah",
+      "speaker": "Imam Ḥasan al-Bannā raḥimahullāh",
+      "tokoh": "Imam Ḥasan al-Bannā raḥimahullāh",
       "category": "haraki",
       "arabic": "نَحْنُ أَعِزَّاءُ بِالإِسْلَامِ، أَحْرَارٌ تَحْتَ رَايَةِ القُرْآنِ؛ لَا نَرْكَعُ لِأَحَدٍ سِوَى الرَّحْمَنِ، وَلَا نَسْتَمِدُّ قُوَّتَنَا إِلَّا مِنْ إِيمَانِنَا.",
       "translation": "“Kita adalah insan-insan yang mulia dengan Islam, hamba-hamba yang merdeka di bawah panji al-Quran; kita tidak sekali-kali rukuk kepada sesiapapun selain Ar-Rahman, dan kita tidak menimba kekuatan kita melainkan daripada keimanan kita.”",
@@ -5407,9 +5407,9 @@ window.ALRAQAIQ_DATA = {
       "category": "hadis",
       "arabic": "﴿قَالَ رَبِّ إِنِّى دَعَوْتُ قَوْمِى لَيْلًۭا وَنَهَارًۭا ۝ فَلَمْ يَزِدْهُمْ دُعَآءِىٓ إِلَّا فِرَارًۭا ۝ ثُمَّ إِنِّى دَعَوْتُهُمْ جِهَارًۭا ۝ ثُمَّ إِنِّىٓ أَعْلَنتُ لَهُمْ وَأَسْرَرْتُ لَهُمْ إِسْرَارًۭا﴾",
       "translation": "“Nabi Nuh berkata: ‘Wahai Tuhanku! Sesungguhnya aku telah menyeru kaumku malam dan siang; maka seruanku itu tidak menambah kepada mereka melainkan mereka melarikan diri... Kemudian sesungguhnya aku menyeru mereka secara terang-terangan; kemudian sesungguhnya aku menyatakan kepada mereka secara terbuka dan berbisik secara rahsia.’”",
-      "dimensi": "Istiqamah dakwah tanpa putus asa: 950 tahun berdakwah siang dan malam dengan pelbagai pendekatan (terbuka dan rahsia) mengajar da'i moden agar tidak mudah kecewa apabila seruan dakwah ditolak oleh masyarakat.",
-      "dimensi_haraki": "Istiqamah dakwah tanpa putus asa: 950 tahun berdakwah siang dan malam dengan pelbagai pendekatan (terbuka dan rahsia) mengajar da'i moden agar tidak mudah kecewa apabila seruan dakwah ditolak oleh masyarakat.",
-      "quote": "«﴿قَالَ رَبِّ إِنِّى دَعَوْتُ قَوْمِى لَيْلًۭا وَنَهَارًۭا ۝ فَلَمْ يَزِدْهُمْ دُعَآءِىٓ إِلَّا فِرَارًۭا ۝ ثُمَّ إِنِّى دَعَوْتُهُمْ جِهَارًۭا ۝ ثُمَّ إِنِّىٓ أَعْلَنتُ لَهُمْ وَأَسْرَرْتُ لَهُمْ إِسْرَارًۭا﴾»\n\n“Nabi Nuh berkata: ‘Wahai Tuhanku! Sesungguhnya aku telah menyeru kaumku malam dan siang; maka seruanku itu tidak menambah kepada mereka melainkan mereka melarikan diri... Kemudian sesungguhnya aku menyeru mereka secara terang-terangan; kemudian sesungguhnya aku menyatakan kepada mereka secara terbuka dan berbisik secara rahsia.’”\n\n⚔️ Fiqh Tarbawi Haraki: Istiqamah dakwah tanpa putus asa: 950 tahun berdakwah siang dan malam dengan pelbagai pendekatan (terbuka dan rahsia) mengajar da'i moden agar tidak mudah kecewa apabila seruan dakwah ditolak oleh masyarakat.",
+      "dimensi": "Istiqamah dakwah tanpa putus asa: 950 tahun berdakwah siang dan malam dengan pelbagai pendekatan (terbuka dan rahsia) mengajar da‘i moden agar tidak mudah kecewa apabila seruan dakwah ditolak oleh masyarakat.",
+      "dimensi_haraki": "Istiqamah dakwah tanpa putus asa: 950 tahun berdakwah siang dan malam dengan pelbagai pendekatan (terbuka dan rahsia) mengajar da‘i moden agar tidak mudah kecewa apabila seruan dakwah ditolak oleh masyarakat.",
+      "quote": "«﴿قَالَ رَبِّ إِنِّى دَعَوْتُ قَوْمِى لَيْلًۭا وَنَهَارًۭا ۝ فَلَمْ يَزِدْهُمْ دُعَآءِىٓ إِلَّا فِرَارًۭا ۝ ثُمَّ إِنِّى دَعَوْتُهُمْ جِهَارًۭا ۝ ثُمَّ إِنِّىٓ أَعْلَنتُ لَهُمْ وَأَسْرَرْتُ لَهُمْ إِسْرَارًۭا﴾»\n\n“Nabi Nuh berkata: ‘Wahai Tuhanku! Sesungguhnya aku telah menyeru kaumku malam dan siang; maka seruanku itu tidak menambah kepada mereka melainkan mereka melarikan diri... Kemudian sesungguhnya aku menyeru mereka secara terang-terangan; kemudian sesungguhnya aku menyatakan kepada mereka secara terbuka dan berbisik secara rahsia.’”\n\n⚔️ Fiqh Tarbawi Haraki: Istiqamah dakwah tanpa putus asa: 950 tahun berdakwah siang dan malam dengan pelbagai pendekatan (terbuka dan rahsia) mengajar da‘i moden agar tidak mudah kecewa apabila seruan dakwah ditolak oleh masyarakat.",
       "chapterIndex": 14,
       "chapter_id": 14,
       "chapterNumber": "BAB 12",
@@ -5479,9 +5479,9 @@ window.ALRAQAIQ_DATA = {
       "category": "salaf",
       "arabic": "إِنْ كُنْتُ لَآتِي بَابَ الرَّجُلِ فِي طَلَبِ الحَدِيثِ فَيَسْفِي الرِّيحُ عَلَيَّ مِنَ التُّرَابِ، وَلَوْ شِئْتُ لَخَرَجَ إِلَيَّ لِمَكَانِي مِنْ رَسُولِ اللَّهِ، وَلَكِنَّ العِلْمَ يُؤْتَى وَلَا يَأْتِي.",
       "translation": "“Sesungguhnya aku pernah mendatangi pintu rumah seorang sahabat demi menuntut satu hadis, lalu angin meniupkan debu tanah ke atas mukaku sedang aku berbantalkan kain serbanku di ambang pintunya. Sekiranya aku mahu dia keluar menemuiku nescaya dia akan keluar kerana kedudukanku di sisi Rasulullah, namun ilmu itu wajib didatangi dan bukan datang bergolek.”",
-      "dimensi": "Tawaduk menuntut ilmu: keturunan bangsawan Rasulullah rela tidur di atas debu demi memburu satu hadis. Da'i wajib menghapuskan ego peribadi dalam menimba kefahaman syariat.",
-      "dimensi_haraki": "Tawaduk menuntut ilmu: keturunan bangsawan Rasulullah rela tidur di atas debu demi memburu satu hadis. Da'i wajib menghapuskan ego peribadi dalam menimba kefahaman syariat.",
-      "quote": "«إِنْ كُنْتُ لَآتِي بَابَ الرَّجُلِ فِي طَلَبِ الحَدِيثِ فَيَسْفِي الرِّيحُ عَلَيَّ مِنَ التُّرَابِ، وَلَوْ شِئْتُ لَخَرَجَ إِلَيَّ لِمَكَانِي مِنْ رَسُولِ اللَّهِ، وَلَكِنَّ العِلْمَ يُؤْتَى وَلَا يَأْتِي.»\n\n“Sesungguhnya aku pernah mendatangi pintu rumah seorang sahabat demi menuntut satu hadis, lalu angin meniupkan debu tanah ke atas mukaku sedang aku berbantalkan kain serbanku di ambang pintunya. Sekiranya aku mahu dia keluar menemuiku nescaya dia akan keluar kerana kedudukanku di sisi Rasulullah, namun ilmu itu wajib didatangi dan bukan datang bergolek.”\n\n⚔️ Fiqh Tarbawi Haraki: Tawaduk menuntut ilmu: keturunan bangsawan Rasulullah rela tidur di atas debu demi memburu satu hadis. Da'i wajib menghapuskan ego peribadi dalam menimba kefahaman syariat.",
+      "dimensi": "Tawaduk menuntut ilmu: keturunan bangsawan Rasulullah rela tidur di atas debu demi memburu satu hadis. Da‘i wajib menghapuskan ego peribadi dalam menimba kefahaman syariat.",
+      "dimensi_haraki": "Tawaduk menuntut ilmu: keturunan bangsawan Rasulullah rela tidur di atas debu demi memburu satu hadis. Da‘i wajib menghapuskan ego peribadi dalam menimba kefahaman syariat.",
+      "quote": "«إِنْ كُنْتُ لَآتِي بَابَ الرَّجُلِ فِي طَلَبِ الحَدِيثِ فَيَسْفِي الرِّيحُ عَلَيَّ مِنَ التُّرَابِ، وَلَوْ شِئْتُ لَخَرَجَ إِلَيَّ لِمَكَانِي مِنْ رَسُولِ اللَّهِ، وَلَكِنَّ العِلْمَ يُؤْتَى وَلَا يَأْتِي.»\n\n“Sesungguhnya aku pernah mendatangi pintu rumah seorang sahabat demi menuntut satu hadis, lalu angin meniupkan debu tanah ke atas mukaku sedang aku berbantalkan kain serbanku di ambang pintunya. Sekiranya aku mahu dia keluar menemuiku nescaya dia akan keluar kerana kedudukanku di sisi Rasulullah, namun ilmu itu wajib didatangi dan bukan datang bergolek.”\n\n⚔️ Fiqh Tarbawi Haraki: Tawaduk menuntut ilmu: keturunan bangsawan Rasulullah rela tidur di atas debu demi memburu satu hadis. Da‘i wajib menghapuskan ego peribadi dalam menimba kefahaman syariat.",
       "chapterIndex": 14,
       "chapter_id": 14,
       "chapterNumber": "BAB 12",
@@ -5492,8 +5492,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 113,
       "number": 113,
-      "speaker": "Ishaq bin Mansur al-Kausaj rahimahullah",
-      "tokoh": "Ishaq bin Mansur al-Kausaj rahimahullah",
+      "speaker": "Ishaq bin Mansur al-Kausaj raḥimahullāh",
+      "tokoh": "Ishaq bin Mansur al-Kausaj raḥimahullāh",
       "category": "salaf",
       "arabic": "حَمَلَ جِرَابَهُ عَلَى ظَهْرِهِ رَاجِلاً مِنَ الرَّيِّ إِلَى بَغْدَادَ وَأَحْمَدَ فِي الحَبْسِ، فَلَمَّا خَرَجَ عَرَضَ عَلَيْهِ مَسَائِلَهُ؛ فَقَالَ أَحْمَدُ: (يَرْحَمُ اللَّهُ إِسْحَاقَ! مَا أَعْظَمَ حِرْصَهُ عَلَى العِلْمِ!).",
       "translation": "“Beliau memikul uncang kitabnya di atas belakangnya dengan berjalan kaki meredah perjalanan beribu batu daripada kota Ray menuju Baghdad tatkala Imam Ahmad di penjara; maka apabila Imam Ahmad dibebaskan, beliau membentangkan masalah-masalah ilmunya. Lalu Imam Ahmad berkata: ‘Semoga Allah merahmati Ishaq! Alangkah agungnya kegigihannya terhadap ilmu!’”",
@@ -5510,8 +5510,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 114,
       "number": 114,
-      "speaker": "Abu Wa'il Syaqiq bin Salamah rahimahullah",
-      "tokoh": "Abu Wa'il Syaqiq bin Salamah rahimahullah",
+      "speaker": "Abu Wa'il Syaqiq bin Salamah raḥimahullāh",
+      "tokoh": "Abu Wa'il Syaqiq bin Salamah raḥimahullāh",
       "category": "salaf",
       "arabic": "كَانَ حِصْناً حَصِيناً فِي القِيَامِ وَالجِهَادِ، حَضَرَ القَادِسِيَّةَ وَمَا بَعْدَهَا، وَكَانَ إِذَا دَخَلَ فِي صَلَاتِهِ كَأَنَّهُ خَشَبَةٌ مَنْصُوبَةٌ لَا تَتَحَرَّكُ مِنْ خَوْفِ اللَّهِ.",
       "translation": "“Beliau merupakan sebuah kubu pertahanan yang amat kukuh dalam ibadah malam dan jihad; beliau hadir menyertai Perang al-Qadisiyah dan pertempuran-pertempuran selepasnya. Apabila beliau melangkah masuk ke dalam solatnya, seolah-olah beliau adalah sebatang kayu yang terpacak tegak tidak bergerak kerana takutkan Allah.”",
@@ -5528,14 +5528,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 115,
       "number": 115,
-      "speaker": "Khalifah Umar bin Abdul Aziz rahimahullah",
-      "tokoh": "Khalifah Umar bin Abdul Aziz rahimahullah",
+      "speaker": "Khalifah Umar bin Abdul Aziz raḥimahullāh",
+      "tokoh": "Khalifah Umar bin Abdul Aziz raḥimahullāh",
       "category": "salaf",
       "arabic": "وَأَيْنَ الفَرَاغُ؟ ذَهَبَ الفَرَاغُ فَلَا فَرَاغَ إِلَّا عِنْدَ اللَّهِ!",
       "translation": "“Di manakah lagi adanya waktu terluang? Lenyaplah waktu terluang, maka tiada lagi masa lapang melainkan di sisi Allah!”",
-      "dimensi": "Doktrin lenyapnya masa lapang: bagi da'i yang menyedari keluasan kerosakan umat dan singkatnya usia, istilah 'bosan' atau 'membuang masa' telah terhapus daripada kamus hidupnya.",
-      "dimensi_haraki": "Doktrin lenyapnya masa lapang: bagi da'i yang menyedari keluasan kerosakan umat dan singkatnya usia, istilah 'bosan' atau 'membuang masa' telah terhapus daripada kamus hidupnya.",
-      "quote": "«وَأَيْنَ الفَرَاغُ؟ ذَهَبَ الفَرَاغُ فَلَا فَرَاغَ إِلَّا عِنْدَ اللَّهِ!»\n\n“Di manakah lagi adanya waktu terluang? Lenyaplah waktu terluang, maka tiada lagi masa lapang melainkan di sisi Allah!”\n\n⚔️ Fiqh Tarbawi Haraki: Doktrin lenyapnya masa lapang: bagi da'i yang menyedari keluasan kerosakan umat dan singkatnya usia, istilah 'bosan' atau 'membuang masa' telah terhapus daripada kamus hidupnya.",
+      "dimensi": "Doktrin lenyapnya masa lapang: bagi da‘i yang menyedari keluasan kerosakan umat dan singkatnya usia, istilah 'bosan' atau 'membuang masa' telah terhapus daripada kamus hidupnya.",
+      "dimensi_haraki": "Doktrin lenyapnya masa lapang: bagi da‘i yang menyedari keluasan kerosakan umat dan singkatnya usia, istilah 'bosan' atau 'membuang masa' telah terhapus daripada kamus hidupnya.",
+      "quote": "«وَأَيْنَ الفَرَاغُ؟ ذَهَبَ الفَرَاغُ فَلَا فَرَاغَ إِلَّا عِنْدَ اللَّهِ!»\n\n“Di manakah lagi adanya waktu terluang? Lenyaplah waktu terluang, maka tiada lagi masa lapang melainkan di sisi Allah!”\n\n⚔️ Fiqh Tarbawi Haraki: Doktrin lenyapnya masa lapang: bagi da‘i yang menyedari keluasan kerosakan umat dan singkatnya usia, istilah 'bosan' atau 'membuang masa' telah terhapus daripada kamus hidupnya.",
       "chapterIndex": 14,
       "chapter_id": 14,
       "chapterNumber": "BAB 12",
@@ -5546,8 +5546,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 116,
       "number": 116,
-      "speaker": "Abu al-Wafa' Ibnu 'Aqil al-Hanbali rahimahullah",
-      "tokoh": "Abu al-Wafa' Ibnu 'Aqil al-Hanbali rahimahullah",
+      "speaker": "Abu al-Wafa' Ibnu 'Aqil al-Hanbali raḥimahullāh",
+      "tokoh": "Abu al-Wafa' Ibnu 'Aqil al-Hanbali raḥimahullāh",
       "category": "salaf",
       "arabic": "إِنِّي لَا يَحِلُّ لِي أَنْ أُضَيِّعَ سَاعَةً مِنْ عُمْرِي، حَتَّى إِذَا تَعَطَّلَ لِسَانِي عَنْ مُذَاكَرَةٍ وَمُنَاظَرَةٍ، وَبَصَرِي عَنْ مُطَالَعَةٍ: أَعْمَلْتُ فِكْرِي فِي حَالِ رَاحَتِي وَأَنَا مُسْتَطْرِحٌ.",
       "translation": "“Sesungguhnya tidak halal bagiku untuk mensia-siakan walau sesaat daripada usiaku; sehinggakan apabila lidahku terhenti daripada muzakarah dan perbahasan ilmiah, dan mataku terhenti daripada menelaah: aku menyibukkan fikiranku (tentang dakwah dan ilmu) dalam keadaan aku sedang berbaring berehat.”",
@@ -5564,8 +5564,8 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 117,
       "number": 117,
-      "speaker": "Imam Hasan al-Banna rahimahullah",
-      "tokoh": "Imam Hasan al-Banna rahimahullah",
+      "speaker": "Imam Ḥasan al-Bannā raḥimahullāh",
+      "tokoh": "Imam Ḥasan al-Bannā raḥimahullāh",
       "category": "haraki",
       "arabic": "قَدْ سَهِرَتْ عُيُونُهُمْ وَالنَّاسُ نِيَامٌ، وَشُغِلَتْ نُفُوسُهُمْ وَالخَلِيُّونَ هُجَّعٌ... وَمَالُهُ: خَادِماً لِغَايَتِهِ، وَلِسَانُ حَالِهِ يَقُولُ لِبَنِي قَوْمِهِ: ﴿لَآ أَسْـَٔلُكُمْ عَلَيْهِ أَجْرًا ۖ إِنْ أَجْرِىَ إِلَّا عَلَى ٱللَّهِ﴾.",
       "translation": "“Mata mereka telah berjaga malam tatkala manusia sedang nyenyak tidur; jiwa mereka disibukkan dengan urusan ummah tatkala orang-orang yang bersenang-lenang lena dalam keasyikan... Dan hartanya dijadikan khadam kepada matlamat perjuangannya, serta keadaan dirinya seakan-akan berkata kepada kaumnya: ‘Aku tidak meminta upah daripada kamu atas dakwah ini; upahku hanyalah daripada Allah semata-mata.’”",
@@ -5582,14 +5582,14 @@ window.ALRAQAIQ_DATA = {
     {
       "id": 118,
       "number": 118,
-      "speaker": "Nasyid Kebangkitan Para Da'i (Bab 12 al-Raqā'iq)",
-      "tokoh": "Nasyid Kebangkitan Para Da'i (Bab 12 al-Raqā'iq)",
+      "speaker": "Nasyid Kebangkitan Para Da‘i (Bab 12 al-Raqā'iq)",
+      "tokoh": "Nasyid Kebangkitan Para Da‘i (Bab 12 al-Raqā'iq)",
       "category": "syair",
       "arabic": "فِي ضَمِيرِي دَائِمًا صَوْتُ النَّبِي ... آمِرًا : جَاهِدْ ، وَكَابِدْ ، وَاتْعَبِ\nصَائِحًا : غَالِبْ ، وَطَالِبْ ، وَادْأَبِ ... صَارِخًا : كُنْ أَبَدًا حُرًّا أَبِي",
       "translation": "“Di dalam sanubariku sentiasa bergema suara Nabi ... memerintahkan: berjuanglah, hadapilah kepayahan, dan berpenat-lelah! Melaungkan: tundukkanlah musuh, tuntutlah hak, dan berterusanlah! Menyerukan: jadilah selamanya insan yang bebas lagi bermaruah teguh!”",
-      "dimensi": "Semboyan peneguh langkah penutup kitab al-Raqā'iq: membebaskan jiwa da'i daripada kelalaian dan kerehatan duniawi agar teguh bermaruah, istiqamah menempuh mujahadah, dan bersiap siaga menggalas amanah dakwah.",
-      "dimensi_haraki": "Semboyan peneguh langkah penutup kitab al-Raqā'iq: membebaskan jiwa da'i daripada kelalaian dan kerehatan duniawi agar teguh bermaruah, istiqamah menempuh mujahadah, dan bersiap siaga menggalas amanah dakwah.",
-      "quote": "«فِي ضَمِيرِي دَائِمًا صَوْتُ النَّبِي ... آمِرًا : جَاهِدْ ، وَكَابِدْ ، وَاتْعَبِ\nصَائِحًا : غَالِبْ ، وَطَالِبْ ، وَادْأَبِ ... صَارِخًا : كُنْ أَبَدًا حُرًّا أَبِي»\n\n“Di dalam sanubariku sentiasa bergema suara Nabi ... memerintahkan: berjuanglah, hadapilah kepayahan, dan berpenat-lelah! Melaungkan: tundukkanlah musuh, tuntutlah hak, dan berterusanlah! Menyerukan: jadilah selamanya insan yang bebas lagi bermaruah teguh!”\n\n⚔️ Fiqh Tarbawi Haraki: Semboyan peneguh langkah penutup kitab al-Raqā'iq: membebaskan jiwa da'i daripada kelalaian dan kerehatan duniawi agar teguh bermaruah, istiqamah menempuh mujahadah, dan bersiap siaga menggalas amanah dakwah.",
+      "dimensi": "Semboyan peneguh langkah penutup kitab al-Raqā'iq: membebaskan jiwa da‘i daripada kelalaian dan kerehatan duniawi agar teguh bermaruah, istiqamah menempuh mujahadah, dan bersiap siaga menggalas amanah dakwah.",
+      "dimensi_haraki": "Semboyan peneguh langkah penutup kitab al-Raqā'iq: membebaskan jiwa da‘i daripada kelalaian dan kerehatan duniawi agar teguh bermaruah, istiqamah menempuh mujahadah, dan bersiap siaga menggalas amanah dakwah.",
+      "quote": "«فِي ضَمِيرِي دَائِمًا صَوْتُ النَّبِي ... آمِرًا : جَاهِدْ ، وَكَابِدْ ، وَاتْعَبِ\nصَائِحًا : غَالِبْ ، وَطَالِبْ ، وَادْأَبِ ... صَارِخًا : كُنْ أَبَدًا حُرًّا أَبِي»\n\n“Di dalam sanubariku sentiasa bergema suara Nabi ... memerintahkan: berjuanglah, hadapilah kepayahan, dan berpenat-lelah! Melaungkan: tundukkanlah musuh, tuntutlah hak, dan berterusanlah! Menyerukan: jadilah selamanya insan yang bebas lagi bermaruah teguh!”\n\n⚔️ Fiqh Tarbawi Haraki: Semboyan peneguh langkah penutup kitab al-Raqā'iq: membebaskan jiwa da‘i daripada kelalaian dan kerehatan duniawi agar teguh bermaruah, istiqamah menempuh mujahadah, dan bersiap siaga menggalas amanah dakwah.",
       "chapterIndex": 13,
       "chapter_id": 13,
       "chapterNumber": "BAB 12",
@@ -5599,19 +5599,19 @@ window.ALRAQAIQ_DATA = {
     }
   ],
   "summary": {
-    "MUKADIMAH": "MUKADIMAH: JIWA YANG BERIMAN\n### *(Al-Nafs al-Mu’minah - النَّفْسُ المُؤْمِنَةُ)*\n\n* **Ringkasan Am Mukadimah:**\n  Gerakan dakwah Islam berdiri di atas dua rukun utama: memilih pemuda yang berani dan cerdas, serta mentarbiah mereka dengan tarbiah yang mendalam, syumul dan kental. Syeikh al-Rasyid menegaskan bahawa bahaya terbesar sesebuah harakah adalah \"kebankrapan kader\" apabila tokoh-tokohnya lenyap seorang demi seorang tanpa pengganti yang setaraf. Jiwa yang beriman adalah benteng pertahanan terakhir; tanpa penyucian jiwa dan pelembut hati (*al-raqā'iq*), gerakan akan menjadi jasad kaku yang kehilangan roh perjuangan.\n\n* **Intisari Subtajuk:**\n  * **• Gerakan Islam Wajib Memiliki Firasat Meneliti Dirinya Sendiri:**\n    * **Firasat Dalaman Mendahului Firasat Luaran:** Menuruti mutiara kata Samnun al-Muhibb, sesiapa yang celik meneliti aib dan kelemahan dirinya, firasatnya terhadap orang lain dan musuh akan menjadi tajam dan tepat.\n    * **Keutamaan Amal (*Al-Mufadhalah*):** Mengelakkan tarbiah semberono; harakah mesti mendahulukan perkara yang paling mendesak mengikut tuntutan fasa perjuangan.\n    * **Sepuluh Disiplin Asas Kader Rabbani:** \n      1. Menjaga solat dan memperkukuh akidah.\n      2. Beriltizam dengan adab persaudaraan (*ukhuwwah*).\n      3. Bergembira dengan keletihan dan pengorbanan harian.\n      4. Rindu kepada jihad dan syahid tanpa terburu-buru.\n      5. Berdisiplin dengan ketaatan jemaah.\n      6. Memadai dengan dunia yang sedikit dan mencari keringanan beban di akhirat.\n      7. Mengintai kedatangan maut dan mematikan angan-angan palsu.\n      8. Mencintai Allah SWT yang dikawal oleh rasa takut (*khawf*).\n      9. Bersikap tegas memisahkan diri (*al-mufāṣalah*) daripada kekufuran dan nifak.\n      10. Bersabar menempuh mehnah dan ujian.\n\n---",
-    "BAB 1": "BAB 1: TASBIH MENGUKUHKAN KEKUASAAN\n### *(Tasbih Yang Mengukuhkan Kerajaan - تَسْبِيحٌ يَشُدُّ المُلْكَ)*\n\n* **Ringkasan Am Bab 1:**\n  Kekuasaan, kepimpinan, dan kemenangan haraki tidak akan teguh dengan kehebatan strategi semata-mata, sebaliknya berpaksi kukuh pada tasbih, istighfar, dan ketundukan sujud di hadapan Allah SWT. Meneladani Nabi Daud AS yang dianugerahkan kerajaan agung kerana sentiasa bertasbih dan bertahajud, aktivis dakwah diingatkan bahawa solat yang khusyuk dan rukuk yang panjang adalah sumber ketahanan empayar Islam.\n\n* **Intisari Subtajuk:**\n  * **• Sahutlah Seruan Nabimu SAW:**\n    * Menyuburkan jiwa dengan zikir dan doa harian; bukan zikir lisan yang kosong, tetapi zikir yang menghidupkan muraqabah.\n    * Solat fardhu berjemaah di masjid adalah nadi utama yang membezakan pejuang ikhlas dengan penuntut keselesaan duniawi.\n  * **• Keutamaan Golongan Terdahulu Menjaga Solat:**\n    * Menyorot teladan para sahabat dan tabi'in (seperti Sa'id bin al-Musayab yang tidak pernah terlepas takbiratul ihram selama 40 tahun).\n    * Tangisan para salaf tatkala terlepas solat berjemaah mencerminkan kepekaan hati yang hidup.\n  * **• Dakwah yang Menimba Pengajaran daripada Nabi Daud AS:**\n    * Rahsia kekuatan kerajaan Nabi Daud AS ialah baginda seorang raja yang sentiasa merintih (*awwāb*), banyak bertasbih, dan bangun pada sebahagian malam.\n    * Amaran keras terhadap \"syaitan kelalaian\" yang cuba mencuri waktu-waktu sujud seorang da'i di sebalik kesibukan kerja-kerja teknikal harakah.\n\n---",
-    "BAB 2": "BAB 2: MINIT-MINIT YANG BERHARGA\n### *(Syurga Orang yang Beriman Berada di Mihrabnya - الدَّقَائِقُ الغَالِيَةُ)*\n\n* **Ringkasan Am Bab 2:**\n  Waktu sepertiga malam terakhir (waktu sahur) adalah \"minit-minit emas\" yang menjadi pemutus darjat di sisi Allah Taala. Kemenangan dakwah pada siang hari ditentukan oleh air mata munajat para pendakwah pada malam hari. Barang siapa yang gagal menakluk tilam tidurnya pada waktu malam, dia pasti tewas berhadapan dengan gelombang musuh pada siang hari.\n\n* **Intisari Subtajuk:**\n  * **• Tokoh-Tokoh Madrasah Malam:**\n    * Gambaran qiamullail para pejuang Islam sepanjang zaman; bagaimana mereka membelah malam dengan tilawah, tangisan taubat, dan rintihan hajat.\n    * Solat malam melahirkan ketenangan jiwa yang teguh, wajah yang bercahaya, dan ketajaman bashirah.\n  * **• Adakah Burung Merpati Mendahuluimu?:**\n    * Refleksi mendalam daripada bait penyair: Malunya seorang da'i apabila burung merpati telah bangun bertasbih pada waktu fajar menyingsing, sedangkan manusia yang memikul risalah dakwah masih lena dibalut kehangatan selimut.\n    * Bangun bertahajud menuntut pengorbanan hawa nafsu dan latihan mujahadah yang berterusan.\n\n---",
+    "MUKADIMAH": "MUKADIMAH: JIWA YANG BERIMAN\n### *(Al-Nafs al-Mu’minah - النَّفْسُ المُؤْمِنَةُ)*\n\n* **Ringkasan Am Mukadimah:**\n  Gerakan dakwah Islam berdiri di atas dua rukun utama: memilih pemuda yang berani dan cerdas, serta mentarbiah mereka dengan tarbiah yang mendalam, syumul dan kental. Syeikh al-Rāsyid menegaskan bahawa bahaya terbesar sesebuah harakah adalah \"kebankrapan kader\" apabila tokoh-tokohnya lenyap seorang demi seorang tanpa pengganti yang setaraf. Jiwa yang beriman adalah benteng pertahanan terakhir; tanpa penyucian jiwa dan pelembut hati (*al-raqā'iq*), gerakan akan menjadi jasad kaku yang kehilangan roh perjuangan.\n\n* **Intisari Subtajuk:**\n  * **• Gerakan Islam Wajib Memiliki Firasat Meneliti Dirinya Sendiri:**\n    * **Firasat Dalaman Mendahului Firasat Luaran:** Menuruti mutiara kata Samnun al-Muhibb, sesiapa yang celik meneliti aib dan kelemahan dirinya, firasatnya terhadap orang lain dan musuh akan menjadi tajam dan tepat.\n    * **Keutamaan Amal (*Al-Mufadhalah*):** Mengelakkan tarbiah semberono; harakah mesti mendahulukan perkara yang paling mendesak mengikut tuntutan fasa perjuangan.\n    * **Sepuluh Disiplin Asas Kader Rabbani:** \n      1. Menjaga solat dan memperkukuh akidah.\n      2. Beriltizam dengan adab persaudaraan (*ukhuwwah*).\n      3. Bergembira dengan keletihan dan pengorbanan harian.\n      4. Rindu kepada jihad dan syahid tanpa terburu-buru.\n      5. Berdisiplin dengan ketaatan jemaah.\n      6. Memadai dengan dunia yang sedikit dan mencari keringanan beban di akhirat.\n      7. Mengintai kedatangan maut dan mematikan angan-angan palsu.\n      8. Mencintai Allah SWT yang dikawal oleh rasa takut (*khawf*).\n      9. Bersikap tegas memisahkan diri (*al-mufāṣalah*) daripada kekufuran dan nifak.\n      10. Bersabar menempuh mehnah dan ujian.\n\n---",
+    "BAB 1": "BAB 1: TASBIH MENGUKUHKAN KEKUASAAN\n### *(Tasbih Yang Mengukuhkan Kerajaan - تَسْبِيحٌ يَشُدُّ المُلْكَ)*\n\n* **Ringkasan Am Bab 1:**\n  Kekuasaan, kepimpinan, dan kemenangan haraki tidak akan teguh dengan kehebatan strategi semata-mata, sebaliknya berpaksi kukuh pada tasbih, istighfar, dan ketundukan sujud di hadapan Allah SWT. Meneladani Nabi Daud AS yang dianugerahkan kerajaan agung kerana sentiasa bertasbih dan bertahajud, aktivis dakwah diingatkan bahawa solat yang khusyuk dan rukuk yang panjang adalah sumber ketahanan empayar Islam.\n\n* **Intisari Subtajuk:**\n  * **• Sahutlah Seruan Nabimu SAW:**\n    * Menyuburkan jiwa dengan zikir dan doa harian; bukan zikir lisan yang kosong, tetapi zikir yang menghidupkan muraqabah.\n    * Solat fardhu berjemaah di masjid adalah nadi utama yang membezakan pejuang ikhlas dengan penuntut keselesaan duniawi.\n  * **• Keutamaan Golongan Terdahulu Menjaga Solat:**\n    * Menyorot teladan para sahabat dan tābi‘īn (seperti Sa‘īd bin al-Musayab yang tidak pernah terlepas takbiratul ihram selama 40 tahun).\n    * Tangisan para salaf tatkala terlepas solat berjemaah mencerminkan kepekaan hati yang hidup.\n  * **• Dakwah yang Menimba Pengajaran daripada Nabi Daud AS:**\n    * Rahsia kekuatan kerajaan Nabi Daud AS ialah baginda seorang raja yang sentiasa merintih (*awwāb*), banyak bertasbih, dan bangun pada sebahagian malam.\n    * Amaran keras terhadap \"syaitan kelalaian\" yang cuba mencuri waktu-waktu sujud seorang da‘i di sebalik kesibukan kerja-kerja teknikal harakah.\n\n---",
+    "BAB 2": "BAB 2: MINIT-MINIT YANG BERHARGA\n### *(Syurga Orang yang Beriman Berada di Mihrabnya - الدَّقَائِقُ الغَالِيَةُ)*\n\n* **Ringkasan Am Bab 2:**\n  Waktu sepertiga malam terakhir (waktu sahur) adalah \"minit-minit emas\" yang menjadi pemutus darjat di sisi Allah Taala. Kemenangan dakwah pada siang hari ditentukan oleh air mata munajat para pendakwah pada malam hari. Barang siapa yang gagal menakluk tilam tidurnya pada waktu malam, dia pasti tewas berhadapan dengan gelombang musuh pada siang hari.\n\n* **Intisari Subtajuk:**\n  * **• Tokoh-Tokoh Madrasah Malam:**\n    * Gambaran qiamullail para pejuang Islam sepanjang zaman; bagaimana mereka membelah malam dengan tilawah, tangisan taubat, dan rintihan hajat.\n    * Solat malam melahirkan ketenangan jiwa yang teguh, wajah yang bercahaya, dan ketajaman bashirah.\n  * **• Adakah Burung Merpati Mendahuluimu?:**\n    * Refleksi mendalam daripada bait penyair: Malunya seorang da‘i apabila burung merpati telah bangun bertasbih pada waktu fajar menyingsing, sedangkan manusia yang memikul risalah dakwah masih lena dibalut kehangatan selimut.\n    * Bangun bertahajud menuntut pengorbanan hawa nafsu dan latihan mujahadah yang berterusan.\n\n---",
     "BAB 3": "BAB 3: PERMULAAN\n### *(Permulaan - الابْتِدَاءُ)*\n\n* **Ringkasan Am Bab 3:**\n  Langkah pertama menentukan ke mana arah pengakhiran. Kejernihan niat pada permulaan langkah (*tajarrud*) adalah syarat mutlak bagi menjamin keikhlasan yang berkekalan. Setiap langkah awal yang dicemari oleh tuntutan syahwat tersembunyi, cita-cita kedudukan, atau mencari pujian manusia akan berakhir dengan kegagalan, kekecewaan, dan kehancuran tarbiah.\n\n* **Intisari Subtajuk:**\n  * **• Kejernihan Langkah Permulaan:**\n    * Memulakan perjalanan dakwah dengan hati yang bersih daripada sebarang kepentingan peribadi.\n    * Membina persepsi bahawa dakwah adalah medan memberi dan berkorban, bukan medan mengambil atau menuai faedah duniawi.\n  * **• Niat yang Bebas Ikhlas:**\n    * Niat yang tulus ikhlas adalah \"ruh\" bagi setiap gerak kerja; tanpa keikhlasan, amal sebesar gunung akan hancur menjadi debu berterbangan.\n    * Sentiasa memperbaharui dan memeriksa niat pada setiap persimpangan jalan agar tidak diragut oleh penyakit riak dan ujub.\n  * **• Mengorak Langkah Mengharungi Kesukaran:**\n    * Kesediaan mental dan rohani untuk menghadapi jalan dakwah yang sememangnya dipagari oleh kepayahan (*makārih*), cemuhan manusia, dan keletihan fizikal.\n    * Sikap istiqamah adalah buah daripada permulaan yang sahih.\n\n---",
-    "BAB 4": "BAB 4: MENUJU KEGEMBIRAAN AKHIRAT\n### *(Menuju Kegembiraan Akhirat - نَحْوَ أَفْرَاحِ الآخِرَةِ)*\n\n* **Ringkasan Am Bab 4:**\n  Perjalanan seorang da'i adalah perjalanan merentas dunia yang fana menuju majlis-majlis kegembiraan abadi di syurga (*afrāḥ al-ākhirah*). Dunia ini bukanlah tempat berehat atau bersenang-lenang; martabat yang tinggi di akhirat hanya boleh ditebus dengan keletihan dan kelelahan yang berterusan di dunia.\n\n* **Intisari Subtajuk:**\n  * **• Ketinggian Martabat... Harganya Ialah Keletihan:**\n    * Kebahagiaan abadi tidak dapat diraih melalui keselesaan jasad; siapa yang inginkan kerehatan di akhirat mesti sanggup meletihkan dirinya di dunia.\n  * **• Engkau Pemilik Iman:**\n    * Iman yang mendalam memberikan daya tahan luar biasa kepada aktivis untuk mengharungi tekanan dan mehnah.\n  * **• Manusia yang Paling Penat Ialah yang Agung Tuntutan Cita-Citanya:**\n    * Semakin tinggi himmah (cita-cita) seorang insan, semakin penat jasadnya memikul tuntutan jiwa tersebut.\n  * **• Engkau Insan Merdeka yang Mulia:**\n    * Jiwa yang merdeka tidak sujud kepada kebendaan dan tidak tunduk kepada ugutan penguasa zalim.\n  * **• Engkau Pemilik Matlamat:**\n    * Matlamat yang jelas memandu da'i agar tidak terpesong oleh godaan remeh di tepi jalan.\n  * **• Engkau Penuntut Akses Menuju Allah:**\n    * Mendekatkan diri kepada Allah melalui pintu-pintu ketaatan dan tawajuh yang ikhlas.\n  * **• Ujian Kelapangan Masa dan Kelalaian:**\n    * Masa lapang adalah jerangkap maut bagi aktivis; ruang kosong yang tidak diisi dengan kebaikan pasti akan diracuni oleh fitnah syubhat dan syahwat.\n\n---",
-    "BAB 5": "BAB 5: PERSAUDARAAN SYIAR DAKWAH KITA\n### *(Persaudaraan Syiar Dakwah Kita - الأُخُوَّةُ شِعَارُ دَعْوَتِنَا)*\n\n* **Ringkasan Am Bab 5:**\n  Persaudaraan Islam (*ukhuwwah*) bukanlah sekadar slogan retorik atau kemesraan luaran, sebaliknya ia adalah tiang penegak tanzim dakwah yang berakar umbi pada ketakwaan. Syeikh al-Rasyid memperincikan etika pergaulan para kader serta amaran keras terhadap penyakit-penyakit majlis yang boleh meretakkan saf perjuangan.\n\n* **Intisari Subtajuk:**\n  * **• Ketakwaan Terlebih Dahulu:**\n    * Persaudaraan yang hakiki tidak akan tegak melainkan di atas paksi takwa; ikatan tanpa takwa akan bertukar menjadi permusuhan di akhirat.\n  * **• Kita Mengiringinya dengan Persaudaraan...:**\n    * Mengintegrasikan hubungan ukhuwwah dengan amalan ibadah malam dan zikir bersama.\n  * **• Ikatan Perjanjian Persaudaraan:**\n    * Menjaga hak-hak persaudaraan seperti menjaga amanah akidah.\n  * **• Neraca Persahabatan:**\n    * Menilai sahabat berdasarkan ketaatan mereka kepada syariat, bukan kepentingan material.\n  * **• Enam Sifat Rabbani Sahabat Sejati:**\n    1. *Pertuturan yang baik:* Berbicara dengan perkataan yang menyejukkan hati.\n    2. *Mengangkat beban kepura-puraan (takalluf):* Hubungan yang tulus, bersahaja, dan tiada rasa kekok.\n    3. *Meninggalkan kehinaan dinar dan dirham:* Bebas daripada sifat tamak dan berkira harta.\n    4. *Saling mengingatkan tentang akhirat:* Pertemuan yang sentiasa menghidupkan jiwa.\n    5. *Mengutamakan orang lain (al-i'tsār):* Sedia berkorban demi saudara seakidah.\n    6. *Sedia mencurahkan nasihat:* Menegur dengan kasih sayang dan adab.\n  * **• Penyakit-penyakit Majlis & Memperbesarkan Kesilapan Kecil:**\n    * Bahaya mengumpat, berdebat kusir, mencari aib saudara, serta bersikap sinis yang meruntuhkan mahabbah dalam jemaah.\n\n---",
-    "BAB 6": "BAB 6: POHON-POHON KEIMANAN\n### *(Pohon-Pohon Keimanan - أَشْجَارُ الإِيمَانِ)*\n\n* **Ringkasan Am Bab 6:**\n  Syeikh al-Rasyid membina metafora sastera yang amat memukau: mengibaratkan jiwa mukmin laksana sebuah rimba keimanan yang sarat dengan pohon-pohon yang rendang dan berbuah lebat. Sepuluh pohon keimanan dihuraikan secara artistik dan mendalam sebagai paksi keperibadian da'i.\n\n* **Intisari Sepuluh Pohon Keimanan:**\n  1. **• Pohon Tauhid:** Akar umbi yang menembusi bumi keyakinan, menolak segala bentuk syirik dan pergantungan selain Allah.\n  2. **• Pohon Ketaatan:** Sentiasa berbunga dengan ketaatan melaksanakan perintah syariat dan tanzim.\n  3. **• Pohon Keikhlasan:** Melindungi diri daripada debu-debu riak; mehnah adalah air yang menyiram kesuburannya.\n  4. **• Pohon Sabar:** Ditanam oleh sunnah Nabi SAW; bertahan ketika diuji dan teguh ketika diserang.\n  5. **• Pohon Keteguhan (Tsabāt):** Tidak goyah oleh tiupan angin fitnah atau godaan kebendaan.\n  6. **• Pohon Ketenangan (al-Uns):** Memberikan ketenteraman tatkala bersendirian bermunajat bersama Allah.\n  7. **• Pohon Pemisahan Mutlak (al-Mufāṣalah):** Garis pemisah yang tegas antara iman dan kufur, haq dan batil.\n  8. **• Pohon Memaafkan (al-Ightifār):** Berlapang dada terhadap kesilapan saudara dan memaafkan kelemahan manusia.\n  9. **• Pohon Zuhud:** Memandang dunia dengan kadar keperluannya, melepaskan keterikatan hati daripada kemewahan.\n  10. **• Pohon Santun (al-Ḥilm) — Sulaman Hasan al-Banna:** Bersikap lemah-lembut, menahan kemarahan, dan mendidik mad'u dengan hikmah yang mendalam.\n\n---",
-    "BAB 7": "BAB 7: KEPUNGAN ANGAN-ANGAN\n### *(Kepungan Angan-angan - حِصَارُ الأَمَلِ)*\n\n* **Ringkasan Am Bab 7:**\n  Angan-angan panjang (*tūl al-amal*) adalah racun pembunuh yang melalaikan manusia daripada persiapan akhirat. Syeikh al-Rasyid melukiskan bagaimana angan-angan mengepung da'i dengan ilusi masa depan duniawi, lalu mencadangkan penawarnya: menghidupkan ingatan terhadap mati dan merasai betapa hampirnya ajal.\n\n* **Intisari Subtajuk:**\n  * **• Keagungan Perkara yang Disaksikan: Dalil Perkara Ghaib:**\n    * Memerhatikan kematian orang lain sebagai bukti nyata bahawa giliran kita pasti akan tiba.\n  * **• Lukisan daripada Seni Kesenian Islam:**\n    * Menghayati hadis garisan Nabi SAW di atas pasir: kotak yang mengepung manusia, cita-cita yang menjulur keluar, dan ajal yang memintas tiba-tiba.\n  * **• Puisi Bebas Syeikh al-Rasyid:**\n    * *\"Maka penantiannya yang indah itu akhirnya bertukar menjadi keresahan yang mencengkam; naungannya yang rendang semakin mengecut; cita-citanya yang menjangkau lembah dan padang pasir tidak akan mampu melangkau apa yang telah ditakdirkan untuknya...\"*\n  * **• Pandangan yang Menjangkau Jauh:**\n    * Menembusi tirai masa kini untuk melihat hakikat kubur dan kebangkitan semula.\n  * **• Melupakan Kematian Permulaan Penyelewengan:**\n    * Apabila rasa takut kepada kematian pudar, da'i mula berundur ke belakang dan mencari kompromi dengan kebatilan.\n  * **• Menghidupkan Umat dengan Mengingati Kematian:**\n    * Ingatan maut bukanlah keputusasaan, tetapi suntikan keberanian untuk menjual diri demi syurga Allah.\n\n---",
-    "BAB 8": "BAB 8: KUBUR-KUBUR KITA YANG KAKU\n### *(Tilālunā al-Hāmidah - تِلاَلُنَا الهَامِدَةُ)*\n\n* **Ringkasan Am Bab 8:**\n  Menggambarkan kubur-kubur yang sunyi sepi (\"bukit-bukit kita yang kaku\") di mana jasad manusia terbujur kaku di bawah timbunan tanah debu. Melalui dialog penuh hikmah Abu al-Darda' RA, bab ini mengupas kepalsuan gelak tawa manusia yang lalai sedangkan maut sedang mengejar di belakangnya.\n\n* **Intisari Subtajuk:**\n  * **• Tiga Perkara yang Menggelikan Hati Abu al-Darda' RA:**\n    1. Orang yang mengejar dunia sedangkan maut giat memburunya.\n    2. Orang yang lalai sedangkan Allah tidak pernah lalai terhadapnya.\n    3. Orang yang ketawa terbahak-bahak sedangkan dia tidak tahu adakah Tuhannya reda atau murka kepadanya.\n  * **• Hari Penuaian:**\n    * Saat kematian tiba menuai nyawa manusia laksana sabit menuai tanaman yang telah masak; tiada penangguhan walau sesaat.\n  * **• Kemudian Hari Tidur yang Panjang:**\n    * Tempoh penantian alam barzakh di bawah timbunan tanah, menunggu tiupan sangkakala.\n  * **• Hisab dan Kitab Amalan:**\n    * Lembaran amalan yang dibentangkan tanpa ada satu kejahatan atau kebaikan kecil pun yang tertinggal.\n  * **• Tiada Selepas Ini Melainkan Menyingsing Lengan Baju:**\n    * Kesedaran bahawa waktu untuk beramal adalah sangat singkat; menyeru para da'i untuk segera bangkit menyingsing lengan berkhidmat untuk Islam.\n\n---",
-    "BAB 9": "BAB 9: SEKOLAH-SEKOLAH KEMATIAN\n### *(Madāris al-Mawt - مَدَارِسُ المَوْتِ)*\n\n* **Ringkasan Am Bab 9:**\n  Mengembara menelusuri sejarah keemasan Islam untuk melihat bagaimana empat madrasah tarbiah agung (Kufah, Syam, Basrah, dan Baghdad) mendidik para rijal dengan zikir kematian sehingga mereka menjadi tokoh-tokoh pembimbing umat yang zuhud dan berani.\n\n* **Intisari Subtajuk:**\n  * **• Madrasah Kufah Meneruskan Peringatan:**\n    * Dipimpin oleh sahabat agung Abdullah bin Mas'ud RA dan murid-muridnya (seperti Al-Rabi' bin Khutsaim yang menggali kubur di dalam rumahnya untuk mengingati maut).\n  * **• Muncullah Umar bin Abdul Aziz di Syam:**\n    * Khalifah Umar bin Abdul Aziz mentarbiah para gabenor dan tenteranya dengan peringatan maut, meruntuhkan keangkuhan kuasa dan mengalirkan air mata keinsafan.\n  * **• Madrasah Basrah Menyokong:**\n    * Al-Hasan al-Basri memimpin gelombang zuhud di Basrah; kata-katanya laksana panah yang merobek kelalaian hati para pembesar dan pedagang.\n  * **• Neraca Hasan al-Basri dalam Fiqh Dakwah:**\n    * Mengimbangi antara tuntutan mencari rezeki dengan penumpuan jiwa kepada dakwah; dunia di tangan, akhirat di hati.\n  * **• Madrasah Baghdad Cenderung kepada Kesederhanaan:**\n    * Dipelopori oleh Imam Ahmad bin Hanbal dan para muhaddisin; kesederhanaan hidup yang menewaskan fitnah kemewahan khalifah Abbasiyah.\n  * **• Tarbiah Melalui Pengakuan & Selepas Itu...:**\n    * Muhasabah harian secara jujur dan berterusan; pengakuan terhadap kelemahan diri di hadapan Allah melahirkan kekuatan luar biasa di medan masyarakat.\n\n---",
-    "BAB 10": "BAB 10: TIDAK.. WAHAI BELENGGU-BELENGGU BUMI!\n### *(Lā.. Yā Quyūd al-Arḍ - لاَ.. يَا قُيُودَ الأَرْضِ)*\n\n* **Ringkasan Am Bab 10:**\n  Bab ini merupakan jeritan pembebasan daripada \"belenggu-belenggu bumi\" (*quyūd al-arḍ*) — iaitu harta benda, kemewahan kediaman, jawatan berprestij, sanjungan keluarga, dan ketakutan kehilangan rezeki. Syeikh al-Rasyid menyeru para pemuda dakwah agar memutuskan belenggu ini sebelum ia mengikat leher mereka dan mengheret mereka ke lembah pengkhianatan haraki.\n\n* **Intisari Subtajuk:**\n  * **• Hakikat Belenggu Dunia dan Rayuannya:**\n    * Dunia datang memikat dengan pelbagai hiasan yang mempesonakan; aktivis yang lemah azamnya akan perlahan-lahan terjerat dan mula meninggalkan medan perjuangan.\n  * **• Mengutamakan Akhirat daripada Harta dan Keselesaan:**\n    * Memaparkan teladan Mus'ab bin Umair RA yang meninggalkan kekayaan Makkah demi memeluk Islam, serta para sahabat yang menjual perniagaan mereka demi membeli syurga.\n  * **• Selepas Itu...:**\n    * Da'i yang berjaya melepaskan diri daripada belenggu bumi akan merasai kelapangan jiwa yang luar biasa; langkahnya menjadi ringan dan kata-katanya memiliki wibawa yang menggetarkan musuh.\n\n---",
-    "BAB 11": "BAB 11: HAMBA YANG MERDEKA\n### *(Al-'Abd al-Hurr - العَبْدُ الحُرُّ)*\n\n* **Ringkasan Am Bab 11:**\n  Paradoks agung dalam Islam: seseorang insan hanya akan mencapai kemerdekaan hakiki apabila dia menzahirkan penghambaan mutlak (*'ubudiyah*) kepada Allah Taala semata-mata. Hamba yang merdeka adalah insan yang jiwanya bebas daripada tunduk kepada hawa nafsu dan kezaliman penguasa thaghut.\n\n* **Intisari Subtajuk:**\n  * **• Pembebasan Jiwa daripada Kehambaan Hawa Nafsu:**\n    * Menghambakan diri kepada nafsu adalah seburuk-buruk perhambaan; orang yang mengejar kemasyhuran sebenarnya diperhamba oleh pandangan manusia.\n  * **• Izzah Seorang Mukmin Berdepan Penguasa Dunia:**\n    * Menyorot keberanian para ulama salaf (seperti Sa'id bin al-Musayab dan Sa'id bin Jubair) yang berdiri teguh tanpa gentar di hadapan al-Hajjaj bin Yusuf dan raja-raja Bani Umaiyah.\n    * Kematian di jalan Allah adalah kemuncak kemerdekaan jiwa.\n  * **• Kemanisan Ketaatan Hakiki:**\n    * Ketaatan kepada syariat bukanlah bebanan yang menyeksa, sebaliknya ia adalah sumber kelazatan rohani yang tidak dapat ditandingi oleh mana-mana kenikmatan duniawi.\n\n---",
-    "BAB 12": "BAB 12: KISAH-KISAH \"HIBURAN\" PARA DA'I\n### *(Qiṣaṣ min Lahw al-Du'āt - قِصَصٌ مِنْ لَهْوِ الدُّعَاةِ)*\n\n* **Ringkasan Am Bab 12:**\n  Bab kemuncak yang penuh dengan sentuhan estetika dan paradoks sastera dakwah: Syeikh al-Rasyid menggunakan istilah *\"lahw\"* (hiburan/keseronokan) secara ironi. \"Hiburan\" bagi seorang da'i bukanlah bersenang-lenang atau membuang masa, tetapi \"hiburan\" mereka adalah berpenat-lelah menuntut ilmu, berhijrah, berjihad, meringkuk di penjara, dan syahid di jalan Allah!\n\n* **Intisari Subtajuk:**\n  * **• Kemuliaan dalam Kehidupan...:**\n    * Da'i hidup dengan kebebasan yang mematahkan belenggu syahwat dan harapan yang membakar keyakinan kemenangan.\n  * **• Berdakwah Siang dan Malam:**\n    * Meneladani Nabi Nuh AS yang berdakwah tanpa henti malam dan siang, rahsia mahupun terang-terangan.\n  * **• Berdakwah Ketika Langkah-Langkah Hijrah:**\n    * Nabi SAW tidak pernah lalai daripada berdakwah walau ketika diburu musuh dalam perjalanan hijrah (mengislamkan Buraidah al-Aslami).\n  * **• Berdakwah di dalam Penjara:**\n    * Nabi Yusuf AS segera merebut peluang mentauhidkan dua penghuni penjara sebelum mentafsirkan mimpi mereka.\n  * **• Petunjuk Menghalang Rasa Mengantuk:**\n    * Abu Bakar al-Siddiq RA tidak pernah lena sehingga bermimpi kerana memikul beban riddah dan kedaulatan negara Islam.\n  * **• Debu... !:**\n    * Abdullah bin Abbas RA tidur di hadapan pintu rumah sahabat demi menuntut hadis sehingga diselubungi debu angin panas.\n  * **• Kegemaran Mengangkat Beban yang Berat:**\n    * Kabilah al-Nakha' dalam perang al-Qadisiyah berlumba-lumba memikul beban pertempuran paling sukar.\n  * **• Kubu Tarbiah al-Asadiah:**\n    * Abu Wa'il Syaqiq membina kubu sempit di Kufah hanya untuk dirinya, kudanya dan senjatanya demi bersiap sedia untuk jihad.\n  * **• Lenyaplah Waktu Terluang... !:**\n    * Umar bin Abdul Aziz menolak pelawaan rakan lamanya untuk berehat dengan lafaz: *\"Di manakah lagi adanya waktu terluang? Lenyaplah waktu terluang, maka tiada lagi masa lapang melainkan di sisi Allah!\"*\n  * **• Al-Kausaj Menjelajah Mencari Ilmu dengan Berjalan Kaki:**\n    * Al-Kausaj berjalan kaki dari Khurasan ke Baghdad demi mengesahkan masalah fiqh di hadapan Imam Ahmad.\n  * **• Ulama Mazhab Hanbali Memelihara Keterampilan dan Wibawa:**\n    * Ibnu Aqil tidak mensia-siakan walau sesaat, berfikir tentang dakwah tatkala berbaring; Muhammad bin Ahmad al-Dabbahi yang memancarkan tanda kesungguhan pada raut wajahnya.\n  * **• Sahabat-Sahabat Imam al-Banna Memperbaharui Jejak Ini:**\n    * Berjaga malam, bekerja dari asar hingga tengah malam, dan mendermakan gaji bulanan untuk tanzim dakwah.\n  * **• Kemuliaan Tatkala Saat Kematian... !:**\n    * Kisah Abu Safwan al-Dabbagh di Iraq (1952 M) yang memperbaharui baiah di atas katil hospital sejurus sebelum menghembuskan nafas terakhir.\n\n---",
-    "KHATIMAH": "KHATIMAH: MENUJU KEMUNCAK TETRALOGI «AL-MASAR»\n### *(Ilā Dhirwati «al-Masār» - إِلَى ذِرْوَةِ «المَسَارِ»)*\n\n* **Intisari Penutup Agung:**\n  Syeikh Muhammad Ahmad al-Rasyid menutup mahakarya *al-Raqā'iq* ini sebagai bekalan penyucian jiwa pejuang (*tazkiyah ruhiyyah*) sebelum melangkah ke siri kemuncak Tetralogi: **«Al-Masār»** (Seni Bina Perancangan, Polisi Pentadbiran, Strategi Harakah & Wawasan Pembinaan Peradaban Baru Islam). Jiwa yang telah dilembutkan oleh *al-Raqā'iq* kini bersedia menggalas amanah kepimpinan, merangka polisi siyasah syar'iyyah, dan memandu bahtera perubahan ummah.\n  *(Nota: Di akhir naskhah asal, ungkapan metafora 'وَانْتَظِرْ «البَوَارِقَ»' digunakan sebagai isyarat kilauan pedang perjuangan, manakala siri kanun rasmi keempat yang diterbitkan melengkapkan siri fiqh dakwah ini ialah kitab «Al-Masār»).*"
+    "BAB 4": "BAB 4: MENUJU KEGEMBIRAAN AKHIRAT\n### *(Menuju Kegembiraan Akhirat - نَحْوَ أَفْرَاحِ الآخِرَةِ)*\n\n* **Ringkasan Am Bab 4:**\n  Perjalanan seorang da‘i adalah perjalanan merentas dunia yang fana menuju majlis-majlis kegembiraan abadi di syurga (*afrāḥ al-ākhirah*). Dunia ini bukanlah tempat berehat atau bersenang-lenang; martabat yang tinggi di akhirat hanya boleh ditebus dengan keletihan dan kelelahan yang berterusan di dunia.\n\n* **Intisari Subtajuk:**\n  * **• Ketinggian Martabat... Harganya Ialah Keletihan:**\n    * Kebahagiaan abadi tidak dapat diraih melalui keselesaan jasad; siapa yang inginkan kerehatan di akhirat mesti sanggup meletihkan dirinya di dunia.\n  * **• Engkau Pemilik Iman:**\n    * Iman yang mendalam memberikan daya tahan luar biasa kepada aktivis untuk mengharungi tekanan dan mehnah.\n  * **• Manusia yang Paling Penat Ialah yang Agung Tuntutan Cita-Citanya:**\n    * Semakin tinggi himmah (cita-cita) seorang insan, semakin penat jasadnya memikul tuntutan jiwa tersebut.\n  * **• Engkau Insan Merdeka yang Mulia:**\n    * Jiwa yang merdeka tidak sujud kepada kebendaan dan tidak tunduk kepada ugutan penguasa zalim.\n  * **• Engkau Pemilik Matlamat:**\n    * Matlamat yang jelas memandu da‘i agar tidak terpesong oleh godaan remeh di tepi jalan.\n  * **• Engkau Penuntut Akses Menuju Allah:**\n    * Mendekatkan diri kepada Allah melalui pintu-pintu ketaatan dan tawajuh yang ikhlas.\n  * **• Ujian Kelapangan Masa dan Kelalaian:**\n    * Masa lapang adalah jerangkap maut bagi aktivis; ruang kosong yang tidak diisi dengan kebaikan pasti akan diracuni oleh fitnah syubhat dan syahwat.\n\n---",
+    "BAB 5": "BAB 5: PERSAUDARAAN SYIAR DAKWAH KITA\n### *(Persaudaraan Syiar Dakwah Kita - الأُخُوَّةُ شِعَارُ دَعْوَتِنَا)*\n\n* **Ringkasan Am Bab 5:**\n  Persaudaraan Islam (*ukhuwwah*) bukanlah sekadar slogan retorik atau kemesraan luaran, sebaliknya ia adalah tiang penegak tanzim dakwah yang berakar umbi pada ketakwaan. Syeikh al-Rāsyid memperincikan etika pergaulan para kader serta amaran keras terhadap penyakit-penyakit majlis yang boleh meretakkan saf perjuangan.\n\n* **Intisari Subtajuk:**\n  * **• Ketakwaan Terlebih Dahulu:**\n    * Persaudaraan yang hakiki tidak akan tegak melainkan di atas paksi takwa; ikatan tanpa takwa akan bertukar menjadi permusuhan di akhirat.\n  * **• Kita Mengiringinya dengan Persaudaraan...:**\n    * Mengintegrasikan hubungan ukhuwwah dengan amalan ibadah malam dan zikir bersama.\n  * **• Ikatan Perjanjian Persaudaraan:**\n    * Menjaga hak-hak persaudaraan seperti menjaga amanah akidah.\n  * **• Neraca Persahabatan:**\n    * Menilai sahabat berdasarkan ketaatan mereka kepada syariat, bukan kepentingan material.\n  * **• Enam Sifat Rabbani Sahabat Sejati:**\n    1. *Pertuturan yang baik:* Berbicara dengan perkataan yang menyejukkan hati.\n    2. *Mengangkat beban kepura-puraan (takalluf):* Hubungan yang tulus, bersahaja, dan tiada rasa kekok.\n    3. *Meninggalkan kehinaan dinar dan dirham:* Bebas daripada sifat tamak dan berkira harta.\n    4. *Saling mengingatkan tentang akhirat:* Pertemuan yang sentiasa menghidupkan jiwa.\n    5. *Mengutamakan orang lain (al-i'tsār):* Sedia berkorban demi saudara seakidah.\n    6. *Sedia mencurahkan nasihat:* Menegur dengan kasih sayang dan adab.\n  * **• Penyakit-penyakit Majlis & Memperbesarkan Kesilapan Kecil:**\n    * Bahaya mengumpat, berdebat kusir, mencari aib saudara, serta bersikap sinis yang meruntuhkan mahabbah dalam jemaah.\n\n---",
+    "BAB 6": "BAB 6: POHON-POHON KEIMANAN\n### *(Pohon-Pohon Keimanan - أَشْجَارُ الإِيمَانِ)*\n\n* **Ringkasan Am Bab 6:**\n  Syeikh al-Rāsyid membina metafora sastera yang amat memukau: mengibaratkan jiwa mukmin laksana sebuah rimba keimanan yang sarat dengan pohon-pohon yang rendang dan berbuah lebat. Sepuluh pohon keimanan dihuraikan secara artistik dan mendalam sebagai paksi keperibadian da‘i.\n\n* **Intisari Sepuluh Pohon Keimanan:**\n  1. **• Pohon Tauhid:** Akar umbi yang menembusi bumi keyakinan, menolak segala bentuk syirik dan pergantungan selain Allah.\n  2. **• Pohon Ketaatan:** Sentiasa berbunga dengan ketaatan melaksanakan perintah syariat dan tanzim.\n  3. **• Pohon Keikhlasan:** Melindungi diri daripada debu-debu riak; mehnah adalah air yang menyiram kesuburannya.\n  4. **• Pohon Sabar:** Ditanam oleh sunnah Nabi SAW; bertahan ketika diuji dan teguh ketika diserang.\n  5. **• Pohon Keteguhan (Tsabāt):** Tidak goyah oleh tiupan angin fitnah atau godaan kebendaan.\n  6. **• Pohon Ketenangan (al-Uns):** Memberikan ketenteraman tatkala bersendirian bermunajat bersama Allah.\n  7. **• Pohon Pemisahan Mutlak (al-Mufāṣalah):** Garis pemisah yang tegas antara iman dan kufur, haq dan batil.\n  8. **• Pohon Memaafkan (al-Ightifār):** Berlapang dada terhadap kesilapan saudara dan memaafkan kelemahan manusia.\n  9. **• Pohon Zuhud:** Memandang dunia dengan kadar keperluannya, melepaskan keterikatan hati daripada kemewahan.\n  10. **• Pohon Santun (al-Ḥilm) — Sulaman Ḥasan al-Bannā:** Bersikap lemah-lembut, menahan kemarahan, dan mendidik mad‘ū dengan hikmah yang mendalam.\n\n---",
+    "BAB 7": "BAB 7: KEPUNGAN ANGAN-ANGAN\n### *(Kepungan Angan-angan - حِصَارُ الأَمَلِ)*\n\n* **Ringkasan Am Bab 7:**\n  Angan-angan panjang (*tūl al-amal*) adalah racun pembunuh yang melalaikan manusia daripada persiapan akhirat. Syeikh al-Rāsyid melukiskan bagaimana angan-angan mengepung da‘i dengan ilusi masa depan duniawi, lalu mencadangkan penawarnya: menghidupkan ingatan terhadap mati dan merasai betapa hampirnya ajal.\n\n* **Intisari Subtajuk:**\n  * **• Keagungan Perkara yang Disaksikan: Dalil Perkara Ghaib:**\n    * Memerhatikan kematian orang lain sebagai bukti nyata bahawa giliran kita pasti akan tiba.\n  * **• Lukisan daripada Seni Kesenian Islam:**\n    * Menghayati hadis garisan Nabi SAW di atas pasir: kotak yang mengepung manusia, cita-cita yang menjulur keluar, dan ajal yang memintas tiba-tiba.\n  * **• Puisi Bebas Syeikh al-Rāsyid:**\n    * *\"Maka penantiannya yang indah itu akhirnya bertukar menjadi keresahan yang mencengkam; naungannya yang rendang semakin mengecut; cita-citanya yang menjangkau lembah dan padang pasir tidak akan mampu melangkau apa yang telah ditakdirkan untuknya...\"*\n  * **• Pandangan yang Menjangkau Jauh:**\n    * Menembusi tirai masa kini untuk melihat hakikat kubur dan kebangkitan semula.\n  * **• Melupakan Kematian Permulaan Penyelewengan:**\n    * Apabila rasa takut kepada kematian pudar, da‘i mula berundur ke belakang dan mencari kompromi dengan kebatilan.\n  * **• Menghidupkan Umat dengan Mengingati Kematian:**\n    * Ingatan maut bukanlah keputusasaan, tetapi suntikan keberanian untuk menjual diri demi syurga Allah.\n\n---",
+    "BAB 8": "BAB 8: KUBUR-KUBUR KITA YANG KAKU\n### *(Tilālunā al-Hāmidah - تِلاَلُنَا الهَامِدَةُ)*\n\n* **Ringkasan Am Bab 8:**\n  Menggambarkan kubur-kubur yang sunyi sepi (\"bukit-bukit kita yang kaku\") di mana jasad manusia terbujur kaku di bawah timbunan tanah debu. Melalui dialog penuh hikmah Abu al-Dardā’' RA, bab ini mengupas kepalsuan gelak tawa manusia yang lalai sedangkan maut sedang mengejar di belakangnya.\n\n* **Intisari Subtajuk:**\n  * **• Tiga Perkara yang Menggelikan Hati Abu al-Dardā’' RA:**\n    1. Orang yang mengejar dunia sedangkan maut giat memburunya.\n    2. Orang yang lalai sedangkan Allah tidak pernah lalai terhadapnya.\n    3. Orang yang ketawa terbahak-bahak sedangkan dia tidak tahu adakah Tuhannya reda atau murka kepadanya.\n  * **• Hari Penuaian:**\n    * Saat kematian tiba menuai nyawa manusia laksana sabit menuai tanaman yang telah masak; tiada penangguhan walau sesaat.\n  * **• Kemudian Hari Tidur yang Panjang:**\n    * Tempoh penantian alam barzakh di bawah timbunan tanah, menunggu tiupan sangkakala.\n  * **• Hisab dan Kitab Amalan:**\n    * Lembaran amalan yang dibentangkan tanpa ada satu kejahatan atau kebaikan kecil pun yang tertinggal.\n  * **• Tiada Selepas Ini Melainkan Menyingsing Lengan Baju:**\n    * Kesedaran bahawa waktu untuk beramal adalah sangat singkat; menyeru para da‘i untuk segera bangkit menyingsing lengan berkhidmat untuk Islam.\n\n---",
+    "BAB 9": "BAB 9: SEKOLAH-SEKOLAH KEMATIAN\n### *(Madāris al-Mawt - مَدَارِسُ المَوْتِ)*\n\n* **Ringkasan Am Bab 9:**\n  Mengembara menelusuri sejarah keemasan Islam untuk melihat bagaimana empat madrasah tarbiah agung (Kufah, Syam, Basrah, dan Baghdad) mendidik para rijal dengan zikir kematian sehingga mereka menjadi tokoh-tokoh pembimbing umat yang zuhud dan berani.\n\n* **Intisari Subtajuk:**\n  * **• Madrasah Kufah Meneruskan Peringatan:**\n    * Dipimpin oleh sahabat agung Abdullah bin Mas‘ūd RA dan murid-muridnya (seperti Al-Rabi' bin Khutsaim yang menggali kubur di dalam rumahnya untuk mengingati maut).\n  * **• Muncullah Umar bin Abdul Aziz di Syam:**\n    * Khalifah Umar bin Abdul Aziz mentarbiah para gabenor dan tenteranya dengan peringatan maut, meruntuhkan keangkuhan kuasa dan mengalirkan air mata keinsafan.\n  * **• Madrasah Basrah Menyokong:**\n    * Al-Hasan al-Baṣrī memimpin gelombang zuhud di Basrah; kata-katanya laksana panah yang merobek kelalaian hati para pembesar dan pedagang.\n  * **• Neraca Hasan al-Baṣrī dalam Fiqh Dakwah:**\n    * Mengimbangi antara tuntutan mencari rezeki dengan penumpuan jiwa kepada dakwah; dunia di tangan, akhirat di hati.\n  * **• Madrasah Baghdad Cenderung kepada Kesederhanaan:**\n    * Dipelopori oleh Imam Ahmad bin Hanbal dan para muhaddisin; kesederhanaan hidup yang menewaskan fitnah kemewahan khalifah Abbasiyah.\n  * **• Tarbiah Melalui Pengakuan & Selepas Itu...:**\n    * Muhasabah harian secara jujur dan berterusan; pengakuan terhadap kelemahan diri di hadapan Allah melahirkan kekuatan luar biasa di medan masyarakat.\n\n---",
+    "BAB 10": "BAB 10: TIDAK.. WAHAI BELENGGU-BELENGGU BUMI!\n### *(Lā.. Yā Quyūd al-Arḍ - لاَ.. يَا قُيُودَ الأَرْضِ)*\n\n* **Ringkasan Am Bab 10:**\n  Bab ini merupakan jeritan pembebasan daripada \"belenggu-belenggu bumi\" (*quyūd al-arḍ*) — iaitu harta benda, kemewahan kediaman, jawatan berprestij, sanjungan keluarga, dan ketakutan kehilangan rezeki. Syeikh al-Rāsyid menyeru para pemuda dakwah agar memutuskan belenggu ini sebelum ia mengikat leher mereka dan mengheret mereka ke lembah pengkhianatan haraki.\n\n* **Intisari Subtajuk:**\n  * **• Hakikat Belenggu Dunia dan Rayuannya:**\n    * Dunia datang memikat dengan pelbagai hiasan yang mempesonakan; aktivis yang lemah azamnya akan perlahan-lahan terjerat dan mula meninggalkan medan perjuangan.\n  * **• Mengutamakan Akhirat daripada Harta dan Keselesaan:**\n    * Memaparkan teladan Mus'ab bin Umair RA yang meninggalkan kekayaan Makkah demi memeluk Islam, serta para sahabat yang menjual perniagaan mereka demi membeli syurga.\n  * **• Selepas Itu...:**\n    * Da‘i yang berjaya melepaskan diri daripada belenggu bumi akan merasai kelapangan jiwa yang luar biasa; langkahnya menjadi ringan dan kata-katanya memiliki wibawa yang menggetarkan musuh.\n\n---",
+    "BAB 11": "BAB 11: HAMBA YANG MERDEKA\n### *(Al-'Abd al-Hurr - العَبْدُ الحُرُّ)*\n\n* **Ringkasan Am Bab 11:**\n  Paradoks agung dalam Islam: seseorang insan hanya akan mencapai kemerdekaan hakiki apabila dia menzahirkan penghambaan mutlak (*'ubudiyah*) kepada Allah Taala semata-mata. Hamba yang merdeka adalah insan yang jiwanya bebas daripada tunduk kepada hawa nafsu dan kezaliman penguasa thaghut.\n\n* **Intisari Subtajuk:**\n  * **• Pembebasan Jiwa daripada Kehambaan Hawa Nafsu:**\n    * Menghambakan diri kepada nafsu adalah seburuk-buruk perhambaan; orang yang mengejar kemasyhuran sebenarnya diperhamba oleh pandangan manusia.\n  * **• Izzah Seorang Mukmin Berdepan Penguasa Dunia:**\n    * Menyorot keberanian para ulama salaf (seperti Sa‘īd bin al-Musayab dan Sa‘īd bin Jubair) yang berdiri teguh tanpa gentar di hadapan al-Hajjaj bin Yusuf dan raja-raja Bani Umaiyah.\n    * Kematian di jalan Allah adalah kemuncak kemerdekaan jiwa.\n  * **• Kemanisan Ketaatan Hakiki:**\n    * Ketaatan kepada syariat bukanlah bebanan yang menyeksa, sebaliknya ia adalah sumber kelazatan rohani yang tidak dapat ditandingi oleh mana-mana kenikmatan duniawi.\n\n---",
+    "BAB 12": "BAB 12: KISAH-KISAH \"HIBURAN\" PARA DA'I\n### *(Qiṣaṣ min Lahw al-Du'āt - قِصَصٌ مِنْ لَهْوِ الدُّعَاةِ)*\n\n* **Ringkasan Am Bab 12:**\n  Bab kemuncak yang penuh dengan sentuhan estetika dan paradoks sastera dakwah: Syeikh al-Rāsyid menggunakan istilah *\"lahw\"* (hiburan/keseronokan) secara ironi. \"Hiburan\" bagi seorang da‘i bukanlah bersenang-lenang atau membuang masa, tetapi \"hiburan\" mereka adalah berpenat-lelah menuntut ilmu, berhijrah, berjihad, meringkuk di penjara, dan syahid di jalan Allah!\n\n* **Intisari Subtajuk:**\n  * **• Kemuliaan dalam Kehidupan...:**\n    * Da‘i hidup dengan kebebasan yang mematahkan belenggu syahwat dan harapan yang membakar keyakinan kemenangan.\n  * **• Berdakwah Siang dan Malam:**\n    * Meneladani Nabi Nuh AS yang berdakwah tanpa henti malam dan siang, rahsia mahupun terang-terangan.\n  * **• Berdakwah Ketika Langkah-Langkah Hijrah:**\n    * Nabi SAW tidak pernah lalai daripada berdakwah walau ketika diburu musuh dalam perjalanan hijrah (mengislamkan Buraidah al-Aslami).\n  * **• Berdakwah di dalam Penjara:**\n    * Nabi Yusuf AS segera merebut peluang mentauhidkan dua penghuni penjara sebelum mentafsirkan mimpi mereka.\n  * **• Petunjuk Menghalang Rasa Mengantuk:**\n    * Abu Bakar al-Siddiq RA tidak pernah lena sehingga bermimpi kerana memikul beban riddah dan kedaulatan negara Islam.\n  * **• Debu... !:**\n    * Abdullah bin Abbas RA tidur di hadapan pintu rumah sahabat demi menuntut hadis sehingga diselubungi debu angin panas.\n  * **• Kegemaran Mengangkat Beban yang Berat:**\n    * Kabilah al-Nakha' dalam perang al-Qadisiyah berlumba-lumba memikul beban pertempuran paling sukar.\n  * **• Kubu Tarbiah al-Asadiah:**\n    * Abu Wa'il Syaqiq membina kubu sempit di Kufah hanya untuk dirinya, kudanya dan senjatanya demi bersiap sedia untuk jihad.\n  * **• Lenyaplah Waktu Terluang... !:**\n    * Umar bin Abdul Aziz menolak pelawaan rakan lamanya untuk berehat dengan lafaz: *\"Di manakah lagi adanya waktu terluang? Lenyaplah waktu terluang, maka tiada lagi masa lapang melainkan di sisi Allah!\"*\n  * **• Al-Kausaj Menjelajah Mencari Ilmu dengan Berjalan Kaki:**\n    * Al-Kausaj berjalan kaki dari Khurasan ke Baghdad demi mengesahkan masalah fiqh di hadapan Imam Ahmad.\n  * **• Ulama Mazhab Hanbali Memelihara Keterampilan dan Wibawa:**\n    * Ibnu Aqil tidak mensia-siakan walau sesaat, berfikir tentang dakwah tatkala berbaring; Muhammad bin Ahmad al-Dabbahi yang memancarkan tanda kesungguhan pada raut wajahnya.\n  * **• Sahabat-Sahabat Imam al-Banna Memperbaharui Jejak Ini:**\n    * Berjaga malam, bekerja dari asar hingga tengah malam, dan mendermakan gaji bulanan untuk tanzim dakwah.\n  * **• Kemuliaan Tatkala Saat Kematian... !:**\n    * Kisah Abu Safwan al-Dabbagh di Iraq (1952 M) yang memperbaharui bay‘ah di atas katil hospital sejurus sebelum menghembuskan nafas terakhir.\n\n---",
+    "KHATIMAH": "KHATIMAH: MENUJU KEMUNCAK TETRALOGI «AL-MASAR»\n### *(Ilā Dhirwati «al-Masār» - إِلَى ذِرْوَةِ «المَسَارِ»)*\n\n* **Intisari Penutup Agung:**\n  Syeikh Muḥammad Aḥmad al-Rāsyid menutup mahakarya *al-Raqā'iq* ini sebagai bekalan penyucian jiwa pejuang (*tazkiyah ruhiyyah*) sebelum melangkah ke siri kemuncak Tetralogi: **«Al-Masār»** (Seni Bina Perancangan, Polisi Pentadbiran, Strategi Harakah & Wawasan Pembinaan Peradaban Baru Islam). Jiwa yang telah dilembutkan oleh *al-Raqā'iq* kini bersedia menggalas amanah kepimpinan, merangka polisi siyasah syar'iyyah, dan memandu bahtera perubahan ummah.\n  *(Nota: Di akhir naskhah asal, ungkapan metafora 'وَانْتَظِرْ «البَوَارِقَ»' digunakan sebagai isyarat kilauan pedang perjuangan, manakala siri kanun rasmi keempat yang diterbitkan melengkapkan siri fiqh dakwah ini ialah kitab «Al-Masār»).*"
   }
 };
