@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAFDFC"/>
+      <stop offset="100%" stop-color="#EEF7F3"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#042F24"/>
+      <stop offset="100%" stop-color="#065F46"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="16" fill="url(#bgGrad)"/>
+  <rect x="14" y="14" width="932" height="592" rx="12" fill="none" stroke="#C8A55B" stroke-width="1.5" stroke-opacity="0.8"/>
+  <rect x="14" y="14" width="932" height="130" rx="12" fill="url(#headGrad)"/>
+  <text x="42" y="45" font-family="system-ui, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#FDE68A" letter-spacing="1.2">FASA 1 · MUNAJAT &amp; WAKTU</text>
+  <text x="42" y="79" font-family="Georgia, serif" font-size="24.5" font-weight="700" fill="#FFFFFF">Jiwa Beriman, Tasbih &amp; Minit Berharga</text>
+  <text x="42" y="108" font-family="system-ui, Segoe UI, sans-serif" font-size="13" fill="#D1FAE5">Meneguhkan asas rohani pejuang sebelum meredah medan dakwah dan cubaan duniawi.</text>
+  <text x="918" y="48" text-anchor="end" font-family="Amiri, Traditional Arabic, serif" font-size="21" font-weight="700" fill="#FDE68A">تَسْبِيحُ الرُّوحِ وَقِيمَةُ الدَّقَائِقِ</text>
+  <g>
+    <rect x="42.0" y="165.0" width="428.0" height="185.5" rx="12" fill="#FFFFFF" stroke="#CBE3D9" stroke-width="1.5"/>
+    <rect x="42.0" y="165.0" width="6" height="185.5" rx="3" fill="#B88326"/>
+    <text x="60.0" y="190.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B88326" letter-spacing="0.8">EPIGRAF &amp; MUKADIMAH</text>
+    <text x="60.0" y="214.0" font-family="Georgia, serif" font-size="15.2" font-weight="700" fill="#064E3B">Lukisan Takdir &amp; Jiwa Mukmin</text>
+    <text x="60.0" y="239.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.2" fill="#1E2E28"><tspan x="60" dy="0">Hadis lukisan garisan ajal dan angan-angan;</tspan><tspan x="60" dy="18.5">seruan memilih kebangkitan rohani demi</tspan><tspan x="60" dy="18.5">melahirkan jiwa merdeka dari syahwat.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="165.0" width="428.0" height="185.5" rx="12" fill="#FFFFFF" stroke="#CBE3D9" stroke-width="1.5"/>
+    <rect x="490.0" y="165.0" width="6" height="185.5" rx="3" fill="#B88326"/>
+    <text x="508.0" y="190.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B88326" letter-spacing="0.8">BAB 1 · TASBIH MENGUKUHKAN KERAJAAN</text>
+    <text x="508.0" y="214.0" font-family="Georgia, serif" font-size="15.2" font-weight="700" fill="#064E3B">Bekal Rohani Di Sebalik Kesibukan</text>
+    <text x="508.0" y="239.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.2" fill="#1E2E28"><tspan x="508" dy="0">Kisah Nabi Dāwūd AS, munajat malam, dan</tspan><tspan x="508" dy="18.5">keseimbangan ilmu serta amal yang membuat</tspan><tspan x="508" dy="18.5">da‘ī tetap teguh walau dihimpit urusan.</tspan></text>
+  </g>
+  <g>
+    <rect x="42.0" y="366.5" width="428.0" height="185.5" rx="12" fill="#FFFFFF" stroke="#CBE3D9" stroke-width="1.5"/>
+    <rect x="42.0" y="366.5" width="6" height="185.5" rx="3" fill="#B88326"/>
+    <text x="60.0" y="391.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B88326" letter-spacing="0.8">BAB 2 · MINIT-MINIT YANG BERHARGA</text>
+    <text x="60.0" y="415.5" font-family="Georgia, serif" font-size="15.2" font-weight="700" fill="#064E3B">Ekonomi Masa &amp; Solat Malam</text>
+    <text x="60.0" y="440.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.2" fill="#1E2E28"><tspan x="60" dy="0">Memanfaatkan setiap detik dalam perjalanan,</tspan><tspan x="60" dy="18.5">berjimat dalam tidur serta makan, demi</tspan><tspan x="60" dy="18.5">meraih manisnya munajat di sepertiga malam.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="366.5" width="428.0" height="185.5" rx="12" fill="#FFFFFF" stroke="#CBE3D9" stroke-width="1.5"/>
+    <rect x="490.0" y="366.5" width="6" height="185.5" rx="3" fill="#B88326"/>
+    <text x="508.0" y="391.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B88326" letter-spacing="0.8">PRINSIP TERAS FASA 1</text>
+    <text x="508.0" y="415.5" font-family="Georgia, serif" font-size="15.2" font-weight="700" fill="#064E3B">Keseimbangan Hati &amp; Aktivisme</text>
+    <text x="508.0" y="440.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.2" fill="#1E2E28"><tspan x="508" dy="0">Gerakan dakwah tanpa raqā’iq menjadi kering;</tspan><tspan x="508" dy="18.5">raqā’iq tanpa harakah pula pincang — kedua-</tspan><tspan x="508" dy="18.5">duanya saling menyuburkan jiwa da‘ī.</tspan></text>
+  </g>
+  <line x1="42" y1="572" x2="918" y2="572" stroke="#CBE3D9" stroke-width="1"/>
+  <text x="42" y="593" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#3B544A">Kitab Al-Raqā’iq · Karya Muḥammad Aḥmad al-Rāsyid raḥimahullāh</text>
+  <text x="918" y="593" text-anchor="end" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#064E3B">Web-PWA · @Nagieb.SY</text>
+</svg>

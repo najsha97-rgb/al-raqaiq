@@ -77,7 +77,6 @@ window.ALRAQAIQ_QUIZ_GROUPS = [
     "title": "Bab 12: Hamba Merdeka & Epilog: Kisah \"Hiburan\" Para Da’i"
   }
 ];
-
 window.ALRAQAIQ_QUIZ = [
   {
     "groupId": "g1",
@@ -1279,7 +1278,7 @@ window.ALRAQAIQ_QUIZ = [
       },
       {
         "opts": [
-          "al-mufashalah",
+          "al-mufāṣalah",
           "al-takalluf",
           "al-bahimiah"
         ],
@@ -1305,8 +1304,8 @@ window.ALRAQAIQ_QUIZ = [
   {
     "groupId": "g7",
     "type": "single",
-    "topic": "Punca Tangisan Abu al-Dardā’’ RA & Salman al-Farisi RA (Bab 8)",
-    "q": "Apakah sebab sebenar tangisan sahabat mulia seperti Abu al-Dardā’’ dan Salman al-Farisi RA dalam Bab 8 walaupun ketika itu kaum muslimin menikmati keluasan harta rampasan?",
+    "topic": "Punca Tangisan Abu al-Dardā’ RA & Salman al-Farisi RA (Bab 8)",
+    "q": "Apakah sebab sebenar tangisan sahabat mulia seperti Abu al-Dardā’ dan Salman al-Farisi RA dalam Bab 8 walaupun ketika itu kaum muslimin menikmati keluasan harta rampasan?",
     "opts": [
       "Bersedih kerana tidak mendapat bahagian harta kekayaan yang cukup",
       "Ketakutan yang tulus kalau-kalau limpahan kemewahan dan perkara mubah itu menjadi ganjaran baik yang disegerakan di dunia lalu menyekat bahagian akhirat mereka",
@@ -1333,8 +1332,8 @@ window.ALRAQAIQ_QUIZ = [
   {
     "groupId": "g7",
     "type": "multi",
-    "topic": "Tiga Perkara Yang Membuat Abu al-Dardā’’ RA Ketawa (Bab 9)",
-    "q": "Pilih TIGA jenis manusia yang membuatkan Abu al-Dardā’’ RA ketawa hairan dalam permulaan Bab 9:",
+    "topic": "Tiga Perkara Yang Membuat Abu al-Dardā’ RA Ketawa (Bab 9)",
+    "q": "Pilih TIGA jenis manusia yang membuatkan Abu al-Dardā’ RA ketawa hairan dalam permulaan Bab 9:",
     "opts": [
       "Orang yang menggunung angan-angannya terhadap dunia sedangkan maut sentiasa memburunya",
       "Orang yang lalai padahal dirinya tidak pernah dilalaikan (sentiasa dalam pengawasan Allah)",
@@ -1346,7 +1345,7 @@ window.ALRAQAIQ_QUIZ = [
       1,
       2
     ],
-    "exp": "Ketiga-tiga peringatan Abu al-Dardā’’ RA meruntuhkan kealpaan jiwa yang rasa selamat daripada hisab."
+    "exp": "Ketiga-tiga peringatan Abu al-Dardā’ RA meruntuhkan kealpaan jiwa yang rasa selamat daripada hisab."
   },
   {
     "groupId": "g7",
@@ -1665,7 +1664,7 @@ window.ALRAQAIQ_QUIZ = [
     "groupId": "g9",
     "type": "single",
     "topic": "Makna \"Al-Tamayyuz\" / Pemisahan Prinsip (Bab 12)",
-    "q": "Mengapakah Bab 12 (\"Hamba Yang Merdeka\") menuntut seorang Muslim menyempurnakan kebangkitannya dengan langkah pemisahan prinsip (al-tamayyuz / al-mufashalah)?",
+    "q": "Mengapakah Bab 12 (\"Hamba Yang Merdeka\") menuntut seorang Muslim menyempurnakan kebangkitannya dengan langkah pemisahan prinsip (al-tamayyuz / al-mufāṣalah)?",
     "opts": [
       "Supaya dia boleh menyembunyikan identiti Islam di hadapan masyarakat",
       "Agar gambaran Islam yang tulen kekal cemerlang serta meruntuhkan tasawur jahiliah, kefasikan, dan perikatan palsu daripada menenggelamkan jati diri da’i",
@@ -1709,7 +1708,7 @@ window.ALRAQAIQ_QUIZ = [
     "topic": "Tiga Dimensi Kemerdekaan Sejati Hamba Merdeka (Bab 12)",
     "q": "Pilih TIGA dimensi kemerdekaan hakiki yang digariskan di akhir Bab 12 (\"Kemanisan Ketaatan Hakiki\"):",
     "opts": [
-      "Kemerdekaan jiwa dan hati (al-mufashalah al-syu‘uriyyah): berasa mulia dan luhur tanpa takut kepada makhluk",
+      "Kemerdekaan jiwa dan hati (al-mufāṣalah al-syu‘uriyyah): berasa mulia dan luhur tanpa takut kepada makhluk",
       "Kemerdekaan pemikiran: tidak mencampuradukkan syariat Allah dengan tasawur ciptaan bumi yang bidaah dan sesat",
       "Kemerdekaan amal: menzahirkan keunikan diri dalam saf dakwah serta meninggalkan perikatan palsu yang merugikan",
       "Kemerdekaan mengabaikan disiplin jamā‘ah dan bertindak mengikut nafsu individu"
@@ -1779,7 +1778,7 @@ window.ALRAQAIQ_QUIZ = [
         "b": "Menjelajah mencari hadis dengan berjalan kaki serta berpakaian sederhana"
       },
       {
-        "a": "Ibnu Aqil al-Hanbali",
+        "a": "Ibnu Aqil al-Ḥanbalī",
         "b": "Tidak halal mensia-siakan sesaat usia walaupun ketika berbaring berehat"
       },
       {
