@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alraqaiq-v95-dwibahasa-fasaG';
+const CACHE_NAME = 'alraqaiq-v95-dwibahasa-fasaG-tts4';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
