@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alraqaiq-v95-dwibahasa-fasaG-tts5';
+const CACHE_NAME = 'alraqaiq-v95-dwibahasa-fasaG-r2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -6,7 +6,7 @@ const ASSETS_TO_CACHE = [
   './images/hero-bg.jpg',
   './images/hero-bg-dark.jpg',
   './css/style.css?v=20261212_v94_fasaD',
-  './js/app.js?v=20261212_v94_fasaD',
+  './js/app.js?v=20261212_v94_fasaD_r2',
   './data/alraqaiq_data.js?v=20261212_v94_fasaD',
   './data/alraqaiq_quiz.js?v=20261212_v94_fasaD',
   './data/alraqaiq_quotes.js?v=20261212_v94_fasaD',
