@@ -1454,8 +1454,8 @@ body.light-theme .mobile-menu-btn:hover .menu-icon-svg {
 
 .hikmah-hero-quote .ar-quote,
 .hikmah-card-body .ar-quote,
-.quote-highlight-box .ar-quote,
-.ar-quote {
+.quote-highlight-box div.ar-quote,
+div.ar-quote {
   display: block !important;
   width: 100% !important;
   font-family: 'Amiri', 'Traditional Arabic', 'Arabic Typesetting', 'Almarai', serif !important;
@@ -1480,13 +1480,44 @@ body.light-theme .mobile-menu-btn:hover .menu-icon-svg {
   box-sizing: border-box !important;
 }
 
+span.ar-quote {
+  display: inline !important;
+  width: auto !important;
+  font-family: 'Amiri', 'Traditional Arabic', 'Arabic Typesetting', 'Almarai', serif !important;
+  font-style: normal !important;
+  color: var(--gold-light, #fde047) !important;
+  direction: rtl !important;
+  unicode-bidi: isolate !important;
+  padding: 0 4px !important;
+  margin: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
 [data-theme="light"] .hikmah-hero-quote .ar-quote,
 [data-theme="light"] .hikmah-card-body .ar-quote,
-[data-theme="light"] .ar-quote {
+[data-theme="light"] div.ar-quote {
   color: #8c6b00 !important;
   background: rgba(212, 175, 55, 0.1) !important;
   border-right-color: #b38600 !important;
   box-shadow: 0 2px 8px rgba(212, 175, 55, 0.08);
+}
+
+[data-theme="light"] span.ar-quote {
+  color: #8c6b00 !important;
+}
+
+.reader-bullet-list {
+  margin: 0.75rem 0 1.15rem 1.4rem;
+  padding-left: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.reader-bullet-list li {
+  line-height: 1.85;
 }
 
 /* Jajaran bait syair berbilang baris: baris kedua dan seterusnya mesti rapat ke margin kanan */

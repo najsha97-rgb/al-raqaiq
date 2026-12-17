@@ -870,6 +870,18 @@ document.addEventListener('DOMContentLoaded', () => {
                   <div class="num-card-desc">${descHtml}</div>
                 </div>
               `;
+            } else if (para.split('\n').every(l => /^\*\s+/.test(l.trim()))) {
+              const ul = document.createElement('ul');
+              ul.className = 'reader-bullet-list';
+              para.split('\n').forEach(l => {
+                const li = document.createElement('li');
+                const itemText = l.trim().replace(/^\*\s+/, '');
+                const bolded = itemText.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+                li.innerHTML = formatSmartItalicHtml(bolded);
+                ul.appendChild(li);
+              });
+              msCol.appendChild(ul);
+              return;
             } else {
               // Standard paragraph with markdown formatting (bold, italic)
               const bolded = para.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
