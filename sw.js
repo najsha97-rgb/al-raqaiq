@@ -1,12 +1,12 @@
-const CACHE_NAME = 'alraqaiq-v97-uiv2';
+const CACHE_NAME = 'alraqaiq-v98-uiv2r2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './manifest.json',
   './images/hero-bg.jpg',
   './images/hero-bg-dark.jpg',
-  './css/style.css?v=20261218_v97_uiv2',
-  './js/app.js?v=20261218_v97_uiv2',
+  './css/style.css?v=20261218_v98_uiv2r2',
+  './js/app.js?v=20261218_v98_uiv2r2',
   './data/alraqaiq_data.js?v=20261218_v96_smooth1',
   './data/alraqaiq_quiz.js?v=20261212_v94_fasaD',
   './data/alraqaiq_quotes.js?v=20261212_v94_fasaD',

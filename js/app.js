@@ -306,7 +306,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 2. Initialize Theme, Prose Font & Font Size
   if (!['dark', 'light', 'sepia'].includes(state.theme)) state.theme = 'dark';
-  document.documentElement.setAttribute('data-theme', state.theme);
+  function applyThemeAttrs(theme) {
+    if (theme === 'sepia') {
+      document.documentElement.setAttribute('data-theme', 'light');
+      document.documentElement.setAttribute('data-surface', 'sepia');
+    } else {
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.removeAttribute('data-surface');
+    }
+  }
+  applyThemeAttrs(state.theme);
   document.documentElement.setAttribute('data-prose-font', state.proseFont);
   updateThemeIcon();
   applyFontSize();
@@ -2115,7 +2124,7 @@ document.addEventListener('DOMContentLoaded', () => {
   themeToggleBtn.addEventListener('click', () => {
     const idx = THEME_CYCLE.indexOf(state.theme);
     state.theme = THEME_CYCLE[(idx + 1) % THEME_CYCLE.length];
-    document.documentElement.setAttribute('data-theme', state.theme);
+    applyThemeAttrs(state.theme);
     localStorage.setItem('alraqaiq_theme', state.theme);
     updateThemeIcon();
     showToast(`Tema ${THEME_LABELS[state.theme]} Diaktifkan`);
