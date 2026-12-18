@@ -1443,7 +1443,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <button class="summary-nav-btn" id="btnPrevSubSummary" ${state.currentSubtopic > 0 ? '' : 'disabled'} title="Pergi ke ringkasan subtajuk sebelumnya">
                 <span>«</span> Subtajuk Sebelumnya
               </button>
-              <button class="summary-jump-btn" id="btnJumpToFullText" title="Buka huraian penuh subtajuk ini dalam kitab">
+              <button class="summary-jump-btn" id="btnJumpToFullText" title="Buka huraian penuh subtajuk ini dalam buku">
                 <span>📖</span> Baca Teks Penuh Subtajuk Ini
               </button>
               <button class="summary-nav-btn" id="btnNextSubSummary" ${state.currentSubtopic < ch.subtopics.length - 1 ? '' : 'disabled'} title="Pergi ke ringkasan subtajuk seterusnya">
@@ -1914,7 +1914,7 @@ document.addEventListener('DOMContentLoaded', () => {
       prevSubBtn.innerHTML = `← ${prevCh.title}`;
     } else {
       prevSubBtn.disabled = true;
-      prevSubBtn.innerHTML = `← Permulaan Kitab`;
+      prevSubBtn.innerHTML = `← Permulaan Buku`;
     }
 
     // Check Next
@@ -1927,7 +1927,7 @@ document.addEventListener('DOMContentLoaded', () => {
       nextSubBtn.innerHTML = `${nextCh.title} →`;
     } else {
       nextSubBtn.disabled = true;
-      nextSubBtn.innerHTML = `Tamat Kitab →`;
+      nextSubBtn.innerHTML = `Tamat Buku →`;
     }
   }
 
@@ -3372,7 +3372,7 @@ document.addEventListener('DOMContentLoaded', () => {
       `${quoteText}\n\n` +
       `📚 Sumber: ${chNum} — ${chTitle}\n` +
       `📑 Topik: ${subTitle}\n` +
-      `🌟 Kitab Al-Raqā’iq — Syeikh Muḥammad Aḥmad al-Rāsyid\n` +
+      `🌟 Buku Al-Raqā’iq — Syeikh Muḥammad Aḥmad al-Rāsyid\n` +
       `🌐 https://najsha97-rgb.github.io/al-raqaiq-pwa/`;
 
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -4170,7 +4170,7 @@ document.addEventListener('DOMContentLoaded', () => {
     hero.className = 'extras-hero-card';
     hero.innerHTML = `
       <h3>🗺️ Peta Konsep, 6 Poster Infografik &amp; 14 Modul Bahagian</h3>
-      <p>Gambaran besar struktur kitab <em>Al-Raqā’iq</em> daripada Epigraf dan Mukadimah hingga Bab 12 merentasi fasa tazkiyah, ukhuwah, zikrul maut dan etos kesungguhan da‘ī. Klik poster untuk zum penuh atau tekan butang modul untuk terus membaca bab berkenaan.</p>
+      <p>Gambaran besar struktur buku <em>Al-Raqā’iq</em> daripada Epigraf dan Mukadimah hingga Bab 12 merentasi fasa tazkiyah, ukhuwah, zikrul maut dan etos kesungguhan da‘ī. Klik poster untuk zum penuh atau tekan butang modul untuk terus membaca bab berkenaan.</p>
     `;
     container.appendChild(hero);
 
@@ -4209,7 +4209,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const modHeading = document.createElement('div');
     modHeading.className = 'extras-section-title';
-    modHeading.innerHTML = '<span>📚 14 Modul Bahagian Kitab (Epigraf, Mukadimah &amp; Bab 1 – Bab 12)</span>';
+    modHeading.innerHTML = '<span>📚 14 Modul Bahagian Buku (Epigraf, Mukadimah &amp; Bab 1 – Bab 12)</span>';
     container.appendChild(modHeading);
 
     const filterBar = document.createElement('div');
@@ -4397,7 +4397,7 @@ document.addEventListener('DOMContentLoaded', () => {
     hero.className = 'extras-hero-card';
     hero.innerHTML = `
       <h3>🗂️ Nota Kaki Takhrij, Tokoh Ulama &amp; Bibliografi Rujukan</h3>
-      <p>Arkib sumber ilmiah lengkap kitab <em>Al-Raqā’iq</em>: ${allFootnotes.length} nota kaki rujukan teks, ${allScholars.length} profil tokoh klasik serta pemikir moden, dan ${allBib.length} kategori bibliografi kitab.</p>
+      <p>Arkib sumber ilmiah lengkap buku <em>Al-Raqā’iq</em>: ${allFootnotes.length} nota kaki rujukan teks, ${allScholars.length} profil tokoh klasik serta pemikir moden, dan ${allBib.length} kategori bibliografi kitab.</p>
     `;
     container.appendChild(hero);
 
@@ -4405,7 +4405,7 @@ document.addEventListener('DOMContentLoaded', () => {
     toolbar.className = 'extras-toolbar';
     toolbar.innerHTML = `
       <search class="extras-search-wrap">
-        <label for="arkibSearchInput" class="sr-only">Cari nota kaki, tokoh ulama, atau kitab rujukan</label>
+        <label for="arkibSearchInput" class="sr-only">Cari nota kaki, tokoh ulama, atau kitab/buku rujukan</label>
         <span class="extras-search-icon" aria-hidden="true">🔍</span>
         <input id="arkibSearchInput" type="search" class="hikmah-search-input" placeholder="Cari nombor nota, nama tokoh (cth: Ibnu al-Mubarak), atau kitab..." value="${escExtrasHtml(extrasState.arkibQuery)}" autocomplete="off" />
       </search>
@@ -4532,7 +4532,7 @@ document.addEventListener('DOMContentLoaded', () => {
       countEl.textContent = `Memaparkan ${totalBooks} karya rujukan merentas ${filteredCats.length} kategori`;
       box.className = 'extras-grid-2';
       if (!filteredCats.length) {
-        box.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:2rem;color:var(--text-muted);">Tiada kitab atau karya rujukan sepadan.</div>';
+        box.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:2rem;color:var(--text-muted);">Tiada kitab atau buku rujukan sepadan.</div>';
         return;
       }
       box.innerHTML = filteredCats.map(cat => `

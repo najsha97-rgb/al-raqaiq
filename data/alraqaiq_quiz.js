@@ -82,7 +82,7 @@ window.ALRAQAIQ_QUIZ = [
     "groupId": "g1",
     "type": "single",
     "topic": "Lukisan Epigraf \"Kepungan Angan-Angan\" (Hisar al-Amal)",
-    "q": "Apakah sumber ilham lukisan seni abstrak Islam bertajuk \"Kepungan Angan-Angan\" (Hisar al-Amal) yang membuka kitab Al-Raqā’iq?",
+    "q": "Apakah sumber ilham lukisan seni abstrak Islam bertajuk \"Kepungan Angan-Angan\" (Hisar al-Amal) yang membuka buku Al-Raqā’iq?",
     "opts": [
       "Teori seni lukis moden Eropah abad ke-20",
       "Hadis sahih riwayat Abdullah bin Mas’ud RA mengenai lakaran Nabi SAW: segi empat melambangkan ajal, garis tengah sebagai insan, dan garis-garis kecil sebagai musibah",
@@ -1828,7 +1828,7 @@ window.ALRAQAIQ_QUIZ = [
     "groupId": "g9",
     "type": "fill",
     "topic": "Lengkapkan Wasiat Umar bin Abdul Aziz Dalam Epilog",
-    "q": "Lengkapkan etos kerja di penghujung kitab Al-Raqā’iq:",
+    "q": "Lengkapkan etos kerja di penghujung buku Al-Raqā’iq:",
     "parts": [
       "Apabila masih ada urusan kaum muslimin yang belum selesai menjelang petang, Umar bin Abdul Aziz menyambung siangnya dengan [0], sambil melakar slogan: \"Tiada masa lapang lagi melainkan di sisi [1].\""
     ],

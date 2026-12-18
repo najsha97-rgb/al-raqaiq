@@ -1,4 +1,4 @@
-// Data Tambahan Bersepadu Kitab Al-Raqā’iq: Modul & Peta, Infografik, Glosari Istilah, Tokoh Ulama & Bibliografi Rujukan
+// Data Tambahan Bersepadu Buku Al-Raqā’iq: Modul & Peta, Infografik, Glosari Istilah, Tokoh Ulama & Bibliografi Rujukan
 window.ALRAQAIQ_EXTRAS = {
   "modules": [
     {
@@ -7,7 +7,7 @@ window.ALRAQAIQ_EXTRAS = {
       "title": "Epigraf: Kepungan Angan-Angan",
       "titleAr": "حِصَارُ الأَمَلِ — لَوْحَةٌ تَجْرِيدِيَّةٌ",
       "phase": "Fasa 1 · Munajat Jiwa & Nilai Waktu",
-      "desc": "Pembuka tirai kitab memaparkan hadis al-Bukhārī tentang lukisan garisan empat segi ajal dan angan-angan panjang manusia sebagai ‘lukisan abstrak Islam’ yang menginsafkan langkah pertama seorang da‘ī.",
+      "desc": "Pembuka tirai buku memaparkan hadis al-Bukhārī tentang lukisan garisan empat segi ajal dan angan-angan panjang manusia sebagai ‘lukisan abstrak Islam’ yang menginsafkan langkah pertama seorang da‘ī.",
       "targetCh": 0,
       "targetSt": 0
     },
@@ -146,7 +146,7 @@ window.ALRAQAIQ_EXTRAS = {
     {
       "id": "inf-01",
       "src": "./images/infografik-01.svg",
-      "title": "Peta Induk 4 Fasa Kitab Al-Raqā’iq",
+      "title": "Peta Induk 4 Fasa Buku Al-Raqā’iq",
       "caption": "Gambaran menyeluruh struktur <strong>Epigraf, Mukadimah &amp; 12 Bab</strong> dalam 4 fasa: Munajat Jiwa &amp; Waktu, Keikhlasan Permulaan, Ukhuwah &amp; Iman, serta Zikrul Maut &amp; Kemerdekaan Hati.",
       "targetCh": 0,
       "targetSt": 0
@@ -479,7 +479,7 @@ window.ALRAQAIQ_EXTRAS = {
       "field": "Ḥadīth Nabawī & Rijāl al-Ḥadīth",
       "mainWorks": "*Ṣaḥīḥ al-Bukhārī*, *Ṣaḥīḥ Muslim*, *Tahdhīb al-Tahdhīb*, *al-Iṣābah*",
       "bio": "Tonggak ilmu hadis dan biografi rijāl Islam yang memelihara ketulenan sabda Nabi SAW serta rekod perjuangan para sahabat.",
-      "contribution": "Hadis *Ḥiṣār al-Amal* (no. 6417), riwayat salat tengah malam, ketabahan Badar dan al-Qādisiyyah menjadi paksi dalil sepanjang kitab ini."
+      "contribution": "Hadis *Ḥiṣār al-Amal* (no. 6417), riwayat salat tengah malam, ketabahan Badar dan al-Qādisiyyah menjadi paksi dalil sepanjang buku ini."
     },
     {
       "era": "moden",

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alraqaiq-v99-pbi';
+const CACHE_NAME = 'alraqaiq-v99-pbi-pbi-buku';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
